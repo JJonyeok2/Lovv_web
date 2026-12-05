@@ -93,14 +93,14 @@ export function CityMapDetailPanel({
 
     if (detailStatusMessage || !selectedSmallCityDetail) {
       return (
-        <div data-testid={testId} className="mt-5 rounded-[18px] border border-white/70 bg-[#fffffa]/86 p-4 shadow-[0_14px_30px_-26px_rgba(51,39,30,0.2)] backdrop-blur-sm">
-          <p className="text-[12px] font-black uppercase tracking-[0.14em] text-[#A92B10]">
+        <div data-testid={testId} className="mt-5 rounded-[18px] border border-white/70 bg-[#FFFFFF]/86 p-4 shadow-[0_14px_30px_-26px_rgba(51,39,30,0.2)] backdrop-blur-sm">
+          <p className="text-[12px] font-black tracking-normal text-[#174A3A]">
             장소 정보
           </p>
-          <p className="mt-3 break-keep text-sm font-black leading-6 text-[#33271E]">
+          <p className="mt-3 break-keep text-sm font-black leading-6 text-[#1D2421]">
             {detailStatusMessage?.title ?? '장소 정보가 없습니다.'}
           </p>
-          <p className="mt-2 break-keep text-[12px] font-semibold leading-5 text-[#6E5A50]">
+          <p className="mt-2 break-keep text-[12px] font-semibold leading-5 text-[#5A635E]">
             {detailStatusMessage?.body ?? '선택한 소도시의 상세 후보가 준비되면 이 영역에 표시됩니다.'}
           </p>
         </div>
@@ -110,8 +110,8 @@ export function CityMapDetailPanel({
     const selectedCityFestivals = selectedSmallCityDetail.festivals
 
     return (
-      <div data-testid={testId} className="mt-5 rounded-[18px] border border-white/70 bg-[#fffffa]/86 p-4 shadow-[0_14px_30px_-26px_rgba(51,39,30,0.2)] backdrop-blur-sm">
-        <p className="text-[12px] font-black uppercase tracking-[0.14em] text-[#A92B10]">
+      <div data-testid={testId} className="mt-5 rounded-[18px] border border-white/70 bg-[#FFFFFF]/86 p-4 shadow-[0_14px_30px_-26px_rgba(51,39,30,0.2)] backdrop-blur-sm">
+        <p className="text-[12px] font-black tracking-normal text-[#174A3A]">
           장소 정보
         </p>
         <div className="mt-3 grid gap-3">
@@ -130,24 +130,24 @@ export function CityMapDetailPanel({
                 className="rounded-[14px] border border-white/70 bg-white/78 p-3 shadow-sm"
               >
                 <div className="flex items-center justify-between gap-3">
-                  <h4 className="break-keep text-[13px] font-black leading-5 text-[#33271E]">
+                  <h4 className="break-keep text-[13px] font-black leading-5 text-[#1D2421]">
                     {category}
                   </h4>
-                  <span className="rounded-[5px] border border-white/60 bg-[#fffffa]/60 px-2 py-1 text-[11px] font-black text-[#6E5A50] shadow-sm">
+                  <span className="rounded-[5px] border border-white/60 bg-[#FFFFFF]/60 px-2 py-1 text-[11px] font-black text-[#5A635E] shadow-sm">
                     {places.length}
                   </span>
                 </div>
                 {places.length > 0 ? (
                   <ul className="mt-2 grid gap-2">
                     {visiblePlaces.map((place) => (
-                      <li key={`${testId}-${place.id}`} className="break-keep text-[12px] leading-5 text-[#33271E]">
+                      <li key={`${testId}-${place.id}`} className="break-keep text-[12px] leading-5 text-[#1D2421]">
                         <p className="font-black">{place.name}</p>
                         {place.addressName ? (
-                          <p className="mt-1 font-bold text-[#8A7467]">{place.addressName}</p>
+                          <p className="mt-1 font-bold text-[#707A74]">{place.addressName}</p>
                         ) : null}
                         <div className="mt-2 flex flex-wrap gap-2">
                           {place.phone ? (
-                            <span className="rounded-[5px] border border-white/60 bg-[#fffffa]/60 px-2 py-1 text-[11px] font-black text-[#6E5A50] shadow-sm">
+                            <span className="rounded-[5px] border border-white/60 bg-[#FFFFFF]/60 px-2 py-1 text-[11px] font-black text-[#5A635E] shadow-sm">
                               {place.phone}
                             </span>
                           ) : null}
@@ -156,7 +156,7 @@ export function CityMapDetailPanel({
                               href={place.placeUrl}
                               target="_blank"
                               rel="noopener noreferrer"
-                              className="rounded-[5px] border border-white/60 bg-[#fffffa]/70 px-2 py-1 text-[11px] font-black text-[#A92B10] shadow-sm transition hover:bg-[#FFE0CA] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E]"
+                              className="rounded-[5px] border border-white/60 bg-[#FFFFFF]/70 px-2 py-1 text-[11px] font-black text-[#174A3A] shadow-sm transition hover:bg-[#DFE9E3] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421]"
                             >
                               Kakao 장소 보기
                             </a>
@@ -182,7 +182,7 @@ export function CityMapDetailPanel({
                               return nextGroups
                             })
                           }}
-                          className="inline-flex min-h-9 w-full items-center justify-center gap-1 rounded-[6px] border border-[#F3B489] bg-[#fffffa] px-3 text-[11px] font-black text-[#A92B10] transition hover:border-[#F36B12] hover:bg-[#FFE0CA] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E]"
+                          className="inline-flex min-h-9 w-full items-center justify-center gap-1 rounded-[6px] border border-[#C9D6CF] bg-[#FFFFFF] px-3 text-[11px] font-black text-[#174A3A] transition hover:border-[#1F5F4A] hover:bg-[#DFE9E3] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421]"
                         >
                           {isExpanded ? (
                             <>
@@ -198,7 +198,7 @@ export function CityMapDetailPanel({
                     ) : null}
                   </ul>
                 ) : (
-                  <p className="mt-2 break-keep text-[12px] font-semibold leading-5 text-[#6E5A50]">
+                  <p className="mt-2 break-keep text-[12px] font-semibold leading-5 text-[#5A635E]">
                     준비된 후보가 없습니다.
                   </p>
                 )}
@@ -212,10 +212,10 @@ export function CityMapDetailPanel({
             className="mt-4 rounded-[14px] border border-white/70 bg-white/78 p-3 shadow-sm"
           >
             <div className="flex items-center justify-between gap-3">
-              <h4 className="break-keep text-[13px] font-black leading-5 text-[#33271E]">
+              <h4 className="break-keep text-[13px] font-black leading-5 text-[#1D2421]">
                 축제 정보
               </h4>
-              <span className="rounded-[5px] border border-white/60 bg-[#fffffa]/60 px-2 py-1 text-[11px] font-black text-[#6E5A50] shadow-sm">
+              <span className="rounded-[5px] border border-white/60 bg-[#FFFFFF]/60 px-2 py-1 text-[11px] font-black text-[#5A635E] shadow-sm">
                 {selectedCityFestivals.length}
               </span>
             </div>
@@ -226,11 +226,11 @@ export function CityMapDetailPanel({
                 return (
                   <li
                     key={`${testId}-${festival.id}`}
-                    className="break-keep text-[12px] leading-5 text-[#33271E]"
+                    className="break-keep text-[12px] leading-5 text-[#1D2421]"
                   >
                     <p className="font-black">{festival.name}</p>
                     {festivalPeriod ? (
-                      <p className="mt-1 font-bold text-[#8A7467]">{festivalPeriod}</p>
+                      <p className="mt-1 font-bold text-[#707A74]">{festivalPeriod}</p>
                     ) : null}
                   </li>
                 )
@@ -249,7 +249,7 @@ export function CityMapDetailPanel({
           type="button"
           onClick={() => onSetPanelMode('list')}
           aria-label="← 목록으로"
-          className="inline-flex min-h-10 items-center justify-center rounded-full border border-white/70 bg-[#fffffa]/88 px-4 text-sm font-black text-[#33271E] shadow-sm transition hover:-translate-y-0.5 hover:border-[#F36B12] hover:bg-[#FFE0CA] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E]"
+          className="inline-flex min-h-10 items-center justify-center rounded-full border border-white/70 bg-[#FFFFFF]/88 px-4 text-sm font-black text-[#1D2421] shadow-sm transition hover:-translate-y-0.5 hover:border-[#1F5F4A] hover:bg-[#DFE9E3] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421]"
         >
           ← 목록
         </button>
@@ -257,22 +257,22 @@ export function CityMapDetailPanel({
           type="button"
           onClick={() => onOpenPlanner(selectedSmallCity)}
           aria-label="이 소도시로 AI 일정 짜기"
-          className="inline-flex min-h-10 items-center justify-center rounded-full border border-white/50 bg-gradient-to-tr from-[#F36B12] to-[#FF8A2A] px-4 text-sm font-black text-[#33271E] shadow-sm transition hover:scale-[1.01] hover:shadow-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E]"
+          className="inline-flex min-h-10 items-center justify-center rounded-full border border-white/50 bg-gradient-to-tr from-[#1F5F4A] to-[#2F7A60] px-4 text-sm font-black text-[#1D2421] shadow-sm transition hover:scale-[1.01] hover:shadow-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421]"
         >
           AI 일정 짜기
         </button>
       </div>
       <div className="mt-4 rounded-[24px] border border-white/70 bg-white/68 p-5 shadow-[0_16px_34px_-28px_rgba(51,39,30,0.24)] backdrop-blur-sm">
-        <p className="text-[12px] font-black uppercase tracking-[0.14em] text-[#A92B10]">
-          Selected city
+        <p className="text-[12px] font-black tracking-normal text-[#174A3A]">
+          선택한 도시
         </p>
         <h3
           id="city-map-selected-title"
-          className="mt-3 break-keep text-[30px] font-black leading-10 text-[#33271E] max-sm:text-2xl max-sm:leading-8"
+          className="mt-3 break-keep text-[30px] font-black leading-10 text-[#1D2421] max-sm:text-2xl max-sm:leading-8"
         >
           {selectedSmallCity.nameKo}
         </h3>
-        <p className="mt-2 break-keep text-sm font-black text-[#6E5A50]">
+        <p className="mt-2 break-keep text-sm font-black text-[#5A635E]">
           {selectedSmallCity.countryLabel} · {selectedSmallCity.region}
           {selectedSmallCity.nameLocal ? ` · ${selectedSmallCity.nameLocal}` : ''}
         </p>
@@ -280,45 +280,45 @@ export function CityMapDetailPanel({
           {selectedSmallCityVisibleThemes.map((theme) => (
             <span
               key={`${selectedSmallCity.id}-${theme}`}
-              className="rounded-full border border-white/70 bg-[#fffffa]/84 px-3 py-1 text-[12px] font-black text-[#33271E] shadow-sm"
+              className="rounded-full border border-white/70 bg-[#FFFFFF]/84 px-3 py-1 text-[12px] font-black text-[#1D2421] shadow-sm"
             >
-              #{theme}
+              {theme}
             </span>
           ))}
         </div>
-        <p className="mt-5 break-keep text-sm font-semibold leading-6 text-[#33271E]">
+        <p className="mt-5 break-keep text-sm font-semibold leading-6 text-[#1D2421]">
           {selectedSmallCity.summary}
         </p>
       </div>
-      <p className="mt-3 break-keep text-sm leading-6 text-[#33271E]">
+      <p className="mt-3 break-keep text-sm leading-6 text-[#1D2421]">
         {selectedSmallCity.detail}
       </p>
       <div className="mt-5 rounded-[18px] border border-white/70 bg-white/64 p-4 shadow-[0_14px_30px_-26px_rgba(51,39,30,0.18)] backdrop-blur-sm">
-        <p className="text-[12px] font-black uppercase tracking-[0.14em] text-[#A92B10]">
+        <p className="text-[12px] font-black tracking-normal text-[#174A3A]">
           추천 근거
         </p>
-        <p className="mt-2 break-keep text-sm font-black leading-6 text-[#33271E]">
+        <p className="mt-2 break-keep text-sm font-black leading-6 text-[#1D2421]">
           {selectedCityMatchedThemes.length > 0
             ? `선택 취향의 ${selectedCityMatchedThemes.join('·')} 테마와 겹쳐 먼저 볼 만합니다.`
             : `${selectedCityFallbackThemeText}가 뚜렷해서 새로운 후보로 비교하기 좋습니다.`}
         </p>
       </div>
       <div className="mt-5 rounded-[18px] border border-white/70 bg-white/64 p-4 shadow-[0_14px_30px_-26px_rgba(51,39,30,0.18)] backdrop-blur-sm">
-        <p className="text-[12px] font-black uppercase tracking-[0.14em] text-[#A92B10]">
-          First route note
+        <p className="text-[12px] font-black tracking-normal text-[#174A3A]">
+          첫 동선
         </p>
-        <p className="mt-2 break-keep text-sm font-black leading-6 text-[#33271E]">
+        <p className="mt-2 break-keep text-sm font-black leading-6 text-[#1D2421]">
           {selectedSmallCity.routeSeed.slice(0, 3).join(' · ')}
         </p>
       </div>
       {renderSelectedCityPlacePanel('city-map-detail-place-panel')}
       <div className="mt-5">
-        <p className="text-[12px] font-black text-[#33271E]">하이라이트</p>
+        <p className="text-[12px] font-black text-[#1D2421]">하이라이트</p>
         <ul className="mt-2 grid gap-2">
           {selectedSmallCity.highlights.slice(0, 4).map((highlight) => (
             <li
               key={`${selectedSmallCity.id}-${highlight}`}
-              className="break-keep rounded-[10px] border border-white/70 bg-[#fffffa]/86 px-3 py-2 text-[12px] font-bold leading-5 text-[#33271E] shadow-sm"
+              className="break-keep rounded-[10px] border border-white/70 bg-[#FFFFFF]/86 px-3 py-2 text-[12px] font-bold leading-5 text-[#1D2421] shadow-sm"
             >
               {highlight}
             </li>

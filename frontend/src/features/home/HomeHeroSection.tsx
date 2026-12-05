@@ -67,8 +67,8 @@ export function HomeHeroSection({
       <div className={`lovv-hero-theme-glow ${currentHeroTheme.glowClassName}`} aria-hidden="true" />
 
       <div className="relative z-10 mx-auto flex min-h-[600px] max-w-[880px] flex-col items-center justify-center text-center max-lg:min-h-[560px] max-sm:min-h-[510px]">
-        <div className="inline-flex min-h-[58px] items-center gap-3 rounded-full border border-white/60 bg-white/80 px-5 py-2 text-sm font-bold text-[#A92B10] shadow-[0_20px_46px_-30px_rgba(51,39,30,0.25)] backdrop-blur-md max-sm:min-h-[52px] max-sm:text-[12px]">
-          <span className="grid size-10 place-items-center overflow-hidden rounded-full bg-[#FFF0E4]">
+        <div className="inline-flex min-h-[58px] items-center gap-3 rounded-full border border-white/60 bg-white/80 px-5 py-2 text-sm font-bold text-[#174A3A] shadow-[0_20px_46px_-30px_rgba(51,39,30,0.25)] backdrop-blur-md max-sm:min-h-[52px] max-sm:text-[12px]">
+          <span className="grid size-10 place-items-center overflow-hidden rounded-full bg-[#EEF3F0]">
             <img
               src={foxFaceImage}
               alt=""
@@ -81,7 +81,7 @@ export function HomeHeroSection({
         <h1
           id="main-entry-title"
           aria-label={`${currentHeroTheme.lead} ${currentHeroTheme.accent}`}
-          className="mt-8 break-keep text-[56px] font-black leading-[1.08] tracking-normal text-[#1F1A17] drop-shadow-[0_2px_20px_rgba(255,255,255,0.75)] max-sm:mt-6 max-sm:text-[36px]"
+          className="mt-8 break-keep text-[56px] font-black leading-[1.08] tracking-normal text-[#141A17] drop-shadow-[0_2px_20px_rgba(255,255,255,0.75)] max-sm:mt-6 max-sm:text-[36px]"
         >
           <span className="block">{currentHeroTheme.lead}</span>
           <span
@@ -113,7 +113,7 @@ export function HomeHeroSection({
           {selectedThemeHashtags.map((tag) => (
             <span
               key={tag}
-              className="inline-flex min-h-[34px] items-center rounded-full border border-white/60 bg-[#fffffa]/80 px-4 py-1 break-keep text-sm font-bold leading-5 text-[#33271E] shadow-sm backdrop-blur-sm max-sm:text-[13px] hover:scale-[1.01] transition-transform duration-200"
+              className="inline-flex min-h-[34px] items-center rounded-full border border-white/60 bg-[#FFFFFF]/80 px-4 py-1 break-keep text-sm font-bold leading-5 text-[#1D2421] shadow-sm backdrop-blur-sm max-sm:text-[13px] hover:scale-[1.01] transition-transform duration-200"
             >
               {tag}
             </span>
@@ -124,14 +124,14 @@ export function HomeHeroSection({
           <a
             href="/map"
             onClick={openMap}
-            className="inline-flex min-h-[58px] min-w-[210px] items-center justify-center rounded-[20px] border border-white/40 bg-gradient-to-tr from-[#B64A00] to-[#F36B12] px-8 text-center text-base font-black text-white shadow-md transition hover:-translate-y-0.5 hover:scale-[1.01] hover:shadow-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E] max-sm:w-full"
+            className="inline-flex min-h-[58px] min-w-[210px] items-center justify-center rounded-[20px] border border-white/40 bg-gradient-to-tr from-[#174A3A] to-[#1F5F4A] px-8 text-center text-base font-black text-white shadow-md transition hover:-translate-y-0.5 hover:scale-[1.01] hover:shadow-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421] max-sm:w-full"
           >
             여행지 찾아보기
           </a>
           <a
             href="/planner"
             onClick={openChat}
-            className="inline-flex min-h-[58px] min-w-[190px] items-center justify-center rounded-[20px] border border-white/70 bg-white/80 px-8 text-center text-base font-black text-[#B64A00] shadow-sm transition hover:-translate-y-0.5 hover:scale-[1.01] hover:border-[#F3B489]/50 hover:bg-[#FFF0E4] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E] max-sm:w-full"
+            className="inline-flex min-h-[58px] min-w-[190px] items-center justify-center rounded-[20px] border border-white/70 bg-white/80 px-8 text-center text-base font-black text-[#174A3A] shadow-sm transition hover:-translate-y-0.5 hover:scale-[1.01] hover:border-[#C9D6CF]/50 hover:bg-[#EEF3F0] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421] max-sm:w-full"
           >
             AI 일정 짜기
           </a>
@@ -146,7 +146,7 @@ export function HomeHeroSection({
               key={theme.id}
               aria-current={theme.id === currentHeroTheme.id ? 'true' : undefined}
               className={`inline-flex h-2.5 w-8 rounded-full transition ${
-                theme.id === currentHeroTheme.id ? 'bg-[#F36B12]' : 'bg-white/70'
+                theme.id === currentHeroTheme.id ? 'bg-[#1F5F4A]' : 'bg-white/70'
               }`}
             />
           ))}

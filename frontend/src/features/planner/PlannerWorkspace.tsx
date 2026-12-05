@@ -161,16 +161,16 @@ export function PlannerWorkspace({
     <section
       aria-label="Planner State"
       data-testid="chat-planner-summary"
-      className="min-w-0 rounded-[18px] border border-white/60 bg-[#fffffa]/42 px-5 py-4 shadow-[0_14px_34px_-30px_rgba(51,39,30,0.14)] backdrop-blur-2xl"
+      className="min-w-0 rounded-[18px] border border-white/60 bg-[#FFFFFF]/42 px-5 py-4 shadow-[0_14px_34px_-30px_rgba(51,39,30,0.14)] backdrop-blur-2xl"
     >
       <div className="grid grid-cols-[minmax(180px,0.62fr)_minmax(0,1.75fr)] items-center gap-5 max-xl:grid-cols-1">
         <div className="min-w-0">
-          <p className="text-[12px] font-black uppercase tracking-[0.14em] text-[#A92B10]">
-            Lovv AI Planner
+          <p className="text-[12px] font-black tracking-normal text-[#174A3A]">
+            대화로 맡기기
           </p>
           <h2
             id="chat-title"
-            className="mt-2 break-keep text-[26px] font-black leading-8 text-[#33271E] max-sm:text-2xl max-sm:leading-8"
+            className="mt-2 break-keep text-[26px] font-black leading-8 text-[#1D2421] max-sm:text-2xl max-sm:leading-8"
           >
             일정 생성하기
           </h2>
@@ -195,17 +195,17 @@ export function PlannerWorkspace({
               {index > 0 ? (
                 <span
                   aria-hidden="true"
-                  className="absolute -left-3 top-5 h-px w-3 bg-[#F3B489]/70 max-md:hidden"
+                  className="absolute -left-3 top-5 h-px w-3 bg-[#C9D6CF]/70 max-md:hidden"
                 />
               ) : null}
               <div className="flex items-center gap-2.5">
                 <span
                   className={`flex size-7 shrink-0 items-center justify-center rounded-full border text-[11px] font-black ${
                     step.status === 'completed'
-                      ? 'border-[#F36B12] bg-[#F36B12] text-[#33271E]'
+                      ? 'border-white bg-white text-[#1F5F4A]'
                       : step.status === 'active'
-                        ? 'border-[#F36B12] bg-[#fffffa] text-[#A92B10]'
-                        : 'border-white/70 bg-white/50 text-[#6E5A50]'
+                        ? 'border-[#1F5F4A] bg-[#FFFFFF] text-[#174A3A]'
+                        : 'border-white/70 bg-white/50 text-[#5A635E]'
                   }`}
                   aria-hidden="true"
                 >
@@ -258,7 +258,7 @@ export function PlannerWorkspace({
         <button
           type="button"
           onClick={goHome}
-          className="inline-flex min-h-10 items-center justify-center rounded-full border border-white/60 bg-[#fffffa]/80 px-5 text-sm font-bold text-[#33271E] shadow-sm transition hover:border-[#F36B12] hover:bg-[#FFE0CA] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E]"
+          className="inline-flex min-h-10 items-center justify-center rounded-full border border-white/60 bg-[#FFFFFF]/80 px-5 text-sm font-bold text-[#1D2421] shadow-sm transition hover:border-[#1F5F4A] hover:bg-[#DFE9E3] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421]"
         >
           ← 이전으로 돌아가기
         </button>

@@ -11,31 +11,31 @@
 }
 
 @theme {
-  --color-lovv-primary: #ff7017;
-  --color-lovv-surface: #fff8f6;
-  --color-lovv-surface-container: #fff1eb;
+  --color-lovv-primary: #1F5F4A;
+  --color-lovv-surface: #F7F8F7;
+  --color-lovv-surface-container: #EEF3F0;
   --color-lovv-mountain: #2D5A27;
   --color-lovv-sea: #1E4D8C;
   --font-sans: "Pretendard", "Plus Jakarta Sans", sans-serif;
 }
 
 :root {
-  --lovv-color-primary: #ff7017;
-  --lovv-rgb-primary: 255 112 23;
+  --lovv-color-primary: #1F5F4A;
+  --lovv-rgb-primary: 31 95 74;
   --lovv-color-primary-contrast: #ffffff;
-  --lovv-color-surface: #fff8f6;
-  --lovv-color-surface-container: #fff1eb;
-  --lovv-color-canvas: #fffaf4;
+  --lovv-color-surface: #F7F8F7;
+  --lovv-color-surface-container: #EEF3F0;
+  --lovv-color-canvas: #F5F6F4;
   --lovv-color-canvas-mist: #edf7f2;
   --lovv-color-canvas-sky: #eef5ff;
   --lovv-color-theme-mountain: #2D5A27;
   --lovv-color-theme-sea: #1E4D8C;
-  --lovv-gradient-theme-festival: linear-gradient(to right, #FF7017, #FFD700, #4CAF50, #2196F3);
+  --lovv-gradient-theme-festival: linear-gradient(to right, #1F5F4A, #FFD700, #4CAF50, #2196F3);
   --lovv-font-pretendard: "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
   --lovv-font-suit: "SUIT", "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
   --lovv-font-numeric: "Manrope", "Pretendard", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
   --lovv-font-sans: var(--lovv-font-pretendard);
-  --lovv-color-text: #33271E;
+  --lovv-color-text: #1D2421;
   --lovv-focus-ring: 0 0 0 4px rgb(var(--lovv-rgb-primary) / 0.2);
   --lovv-duration-standard: 220ms;
   --lovv-duration-slow: 1500ms;
@@ -457,7 +457,7 @@ body {
 .lovv-footer-icon-button {
   align-items: center;
   background: var(--lovv-color-surface-container);
-  border: 1px solid #F3B489;
+  border: 1px solid #C9D6CF;
   border-radius: 9999px;
   color: var(--lovv-color-text);
   display: inline-flex;
@@ -475,7 +475,7 @@ body {
 }
 
 .lovv-footer-icon-button:hover {
-  background: #FFE0CA;
+  background: #DFE9E3;
   border-color: var(--lovv-color-primary);
   transform: translateY(-1px);
 }
@@ -808,7 +808,7 @@ body {
 
 .lovv-hero-glow-festival {
   background:
-    radial-gradient(circle at 28% 42%, rgb(255 112 23 / 0.25), transparent 34%),
+    radial-gradient(circle at 28% 42%, rgb(31 95 74 / 0.25), transparent 34%),
     radial-gradient(circle at 62% 38%, rgb(255 215 0 / 0.2), transparent 32%),
     radial-gradient(circle at 72% 62%, rgb(33 150 243 / 0.18), transparent 34%);
 }
@@ -1110,10 +1110,10 @@ body {
 
 .btn-google {
   background: #FFFFFF;
-  border: 1.5px solid #E8E4DC;
+  border: 1.5px solid #E1E5E2;
   color: #1A1A1A;
 }
-.btn-google:hover { border-color: #FF6B1A; }
+.btn-google:hover { border-color: #1F5F4A; }
 
 .btn-kakao {
   background: #FEE500;
@@ -1134,7 +1134,7 @@ body {
 
 .feature-card {
   background: white;
-  border: 1px solid #E8E4DC;
+  border: 1px solid #E1E5E2;
   border-radius: 24px;
   transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
   position: relative;
@@ -1147,7 +1147,7 @@ body {
   left: 0;
   right: 0;
   height: 3px;
-  background: linear-gradient(90deg, #FF6B1A, #FF8C42);
+  background: linear-gradient(90deg, #1F5F4A, #2F7A60);
   transform: scaleX(0);
   transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
 }
@@ -1165,11 +1165,11 @@ body {
   transition: all 0.3s ease;
 }
 .step-card:hover {
-  border-color: #FF6B1A;
+  border-color: #1F5F4A;
   box-shadow: 0 12px 32px rgba(255, 107, 26, 0.08);
 }
 .step-card-orange:hover {
-  border-color: #FF6B1A;
+  border-color: #1F5F4A;
   box-shadow: 0 12px 32px rgba(255, 107, 26, 0.08);
 }
 .step-card-green:hover {
@@ -1194,7 +1194,7 @@ body {
   font-family: var(--lovv-font-numeric);
 }
 .step-number-orange {
-  background: linear-gradient(135deg, #FF6B1A, #FF8C42);
+  background: linear-gradient(135deg, #1F5F4A, #2F7A60);
   box-shadow: 0 4px 12px rgba(255, 107, 26, 0.3);
 }
 .step-number-green {
@@ -1212,14 +1212,14 @@ body {
   gap: 6px;
   padding: 6px 16px;
   background: #FFF0E0;
-  color: #FF6B1A;
+  color: #1F5F4A;
   border-radius: 100px;
   font-size: 0.8rem;
   font-weight: 600;
 }
 
 .text-gradient {
-  background: linear-gradient(135deg, #FF6B1A, #FF8C42);
+  background: linear-gradient(135deg, #1F5F4A, #2F7A60);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -1336,6 +1336,61 @@ body {
 .divider {
   width: 48px;
   height: 3px;
-  background: linear-gradient(90deg, #FF6B1A, #C79A6F);
+  background: linear-gradient(90deg, #1F5F4A, #C79A6F);
   border-radius: 999px;
+}
+
+/* ---------------------------------------------------------------------------
+ * 2026.12 디자인 정리: 노선도 톤.
+ * 유리 질감, 번지는 그라데이션, 테마별 무지개 색을 걷어 내고
+ * 흰 면 + 얇은 선 + 짙은 초록 하나로 정리한다. 정보가 먼저 보이게 하려는 것.
+ * ------------------------------------------------------------------------- */
+:root {
+  --lovv-color-canvas: #f4f5f3;
+  --lovv-color-canvas-mist: #f4f5f3;
+  --lovv-color-canvas-sky: #f4f5f3;
+  --lovv-line: #dfe3e0;
+}
+
+body { background: var(--lovv-color-canvas); }
+
+.lovv-app-shell::before,
+.lovv-app-shell::after,
+.lovv-map-page::before,
+.lovv-liquid-panel::before,
+.lovv-planner-step-active::before,
+.lovv-hero-radial::before,
+.lovv-hero-radial::after {
+  display: none !important;
+}
+
+.lovv-liquid-panel,
+.lovv-liquid-pill,
+.lovv-liquid-card,
+.glass,
+.lovv-planner-brief,
+.lovv-chat-panel,
+.lovv-itinerary-panel,
+.lovv-map-shell,
+.lovv-map-side-panel,
+.lovv-city-map-overlay,
+.lovv-google-map-fallback {
+  background: #ffffff !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  box-shadow: none !important;
+  border-color: var(--lovv-line) !important;
+}
+
+.lovv-planner-step-tone-orange,
+.lovv-planner-step-tone-green,
+.lovv-planner-step-tone-brown,
+.lovv-planner-step-tone-teal,
+.lovv-planner-step-tone-blue,
+.lovv-planner-step-tone-purple {
+  --lovv-step-rgb: 31 95 74;
+}
+
+.lovv-planner-step-active {
+  background: rgb(31 95 74 / 0.06) !important;
 }

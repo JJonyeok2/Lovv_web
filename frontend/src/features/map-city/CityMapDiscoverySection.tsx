@@ -103,7 +103,7 @@ export function CityMapDiscoverySection({
           data-testid="city-map-layout-shell"
           className="grid grid-cols-[minmax(0,1.7fr)_minmax(380px,0.82fr)] gap-0 xl:h-[min(900px,calc(100vh-112px))] xl:min-h-[760px] xl:overflow-hidden max-xl:grid-cols-1"
         >
-          <div className="flex min-h-0 min-w-0 flex-col overflow-hidden bg-[#fffffa]/26 p-5 backdrop-blur-md max-xl:overflow-visible max-sm:p-4">
+          <div className="flex min-h-0 min-w-0 flex-col overflow-hidden bg-[#FFFFFF]/26 p-5 backdrop-blur-md max-xl:overflow-visible max-sm:p-4">
             <CityMapFilters
               cityMapCountry={cityMapCountry}
               cityMapQuery={cityMapQuery}
@@ -122,7 +122,7 @@ export function CityMapDiscoverySection({
               <div className="flex min-h-0 min-w-0 flex-1 flex-col">
                 <div
                   data-testid="city-map-marker-layer"
-                  className="lovv-city-map-surface relative min-h-[560px] flex-1 overflow-hidden rounded-[20px] border border-white/60 bg-[#fffffa]/40 shadow-[0_18px_48px_-36px_rgba(51,39,30,0.22)] backdrop-blur-sm xl:min-h-0 max-xl:h-[620px] max-sm:h-[440px] max-sm:min-h-[440px]"
+                  className="lovv-city-map-surface relative min-h-[560px] flex-1 overflow-hidden rounded-[20px] border border-white/60 bg-[#FFFFFF]/40 shadow-[0_18px_48px_-36px_rgba(51,39,30,0.22)] backdrop-blur-sm xl:min-h-0 max-xl:h-[620px] max-sm:h-[440px] max-sm:min-h-[440px]"
                   role="region"
                   aria-label={`${selectedCountryOption.label} 소도시 지도. 현재 조건에 맞는 도시명 마커 ${visibleSmallCityMapMarkers.length}개.`}
                 >
@@ -133,17 +133,17 @@ export function CityMapDiscoverySection({
                     selectedMarkerCityId={selectedSmallCity?.id ?? null}
                     onSelectMarker={onSelectMapMarker}
                   />
-                  <div className="absolute left-4 top-4 z-10 max-w-[280px] rounded-[12px] border border-white/70 bg-white/86 px-3 py-2 text-[11px] font-black text-[#33271E] shadow-[0_12px_24px_-20px_rgba(51,39,30,0.2)] backdrop-blur-md">
+                  <div className="absolute left-4 top-4 z-10 max-w-[280px] rounded-[12px] border border-white/70 bg-white/86 px-3 py-2 text-[11px] font-black text-[#1D2421] shadow-[0_12px_24px_-20px_rgba(51,39,30,0.2)] backdrop-blur-md">
                     <p>{selectedCountryOption.description}</p>
-                    <p className="mt-1 text-[#6E5A50]">도시명 마커 {visibleSmallCityMapMarkers.length}개</p>
+                    <p className="mt-1 text-[#5A635E]">도시명 마커 {visibleSmallCityMapMarkers.length}개</p>
                   </div>
                   {cityCatalogStatusMessage ? (
                     <div className="absolute inset-0 z-10 grid place-items-center px-6 text-center">
                       <div className="rounded-[12px] border border-transparent bg-white/90 px-5 py-4 shadow-[0_12px_28px_-20px_rgba(51,39,30,0.28)]">
-                        <p className="break-keep text-sm font-black text-[#33271E]">
+                        <p className="break-keep text-sm font-black text-[#1D2421]">
                           {cityCatalogStatusMessage.title}
                         </p>
-                        <p className="mt-2 break-keep text-[12px] font-semibold leading-5 text-[#6E5A50]">
+                        <p className="mt-2 break-keep text-[12px] font-semibold leading-5 text-[#5A635E]">
                           {cityCatalogStatusMessage.body}
                         </p>
                       </div>
@@ -151,10 +151,10 @@ export function CityMapDiscoverySection({
                   ) : filteredSmallCities.length === 0 ? (
                     <div className="absolute inset-0 z-10 grid place-items-center px-6 text-center">
                       <div className="rounded-[12px] border border-transparent bg-white/90 px-5 py-4 shadow-[0_12px_28px_-20px_rgba(51,39,30,0.28)]">
-                        <p className="break-keep text-sm font-black text-[#33271E]">
+                        <p className="break-keep text-sm font-black text-[#1D2421]">
                           조건에 맞는 소도시가 없습니다.
                         </p>
-                        <p className="mt-2 break-keep text-[12px] font-semibold leading-5 text-[#6E5A50]">
+                        <p className="mt-2 break-keep text-[12px] font-semibold leading-5 text-[#5A635E]">
                           검색어를 줄이거나 테마 필터를 초기화해 주세요.
                         </p>
                       </div>
@@ -176,7 +176,7 @@ export function CityMapDiscoverySection({
                   : undefined
             }
             aria-live="polite"
-            className="min-h-0 min-w-0 overflow-hidden border-l border-white/60 bg-[#FFF0E4]/54 p-6 backdrop-blur-xl max-xl:overflow-visible max-xl:rounded-b-[28px] max-xl:border-l-0 max-xl:border-t max-sm:p-5"
+            className="min-h-0 min-w-0 overflow-hidden border-l border-white/60 bg-[#EEF3F0]/54 p-6 backdrop-blur-xl max-xl:overflow-visible max-xl:rounded-b-[28px] max-xl:border-l-0 max-xl:border-t max-sm:p-5"
           >
             <div
               ref={cityMapDetailPanelRef}
@@ -203,10 +203,10 @@ export function CityMapDiscoverySection({
                 />
               ) : (
                 <div className="flex min-h-[320px] flex-col justify-center">
-                  <p className="break-keep text-lg font-black leading-7 text-[#33271E]">
+                  <p className="break-keep text-lg font-black leading-7 text-[#1D2421]">
                     선택할 수 있는 소도시가 없습니다.
                   </p>
-                  <p className="mt-2 break-keep text-sm font-semibold leading-6 text-[#6E5A50]">
+                  <p className="mt-2 break-keep text-sm font-semibold leading-6 text-[#5A635E]">
                     필터를 초기화하면 다시 상세 정보를 볼 수 있습니다.
                   </p>
                 </div>

@@ -4,7 +4,6 @@
  * @lastModified 2026-06-23
  */
 
-import logoImage from '../../assets/lovv-logo.png'
 import { useState, type MouseEvent } from 'react'
 import type { LovvUser } from '../types/app'
 import { useUiToggleStore } from '../store/uiToggleStore'
@@ -71,7 +70,7 @@ export function AppHeader({
             }}
             className="flex h-10 w-[74px] shrink-0 items-center overflow-hidden"
           >
-            <img src={logoImage} alt="Lovv" className="h-full w-full object-contain" />
+            <span className="text-[24px] font-black leading-none tracking-[-0.03em] text-[#1F5F4A]">Lovv</span>
           </a>
         </div>
 
@@ -80,43 +79,43 @@ export function AppHeader({
           <button
             type="button"
             onClick={openMap}
-            className={`min-h-10 text-sm font-bold transition-all relative py-1 whitespace-nowrap focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#F36B12] ${
+            className={`min-h-10 text-sm font-bold transition-all relative py-1 whitespace-nowrap focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#1F5F4A] ${
               activeView === 'map'
-                ? 'text-[#F36B12] font-black'
-                : 'text-[#33271E] hover:text-[#F36B12]'
+                ? 'text-[#1F5F4A] font-black'
+                : 'text-[#1D2421] hover:text-[#1F5F4A]'
             }`}
           >
             {t('common.search_cities')}
             {activeView === 'map' && (
-              <span className="absolute bottom-0 left-0 right-0 h-[3px] rounded-full bg-[#F36B12]" />
+              <span className="absolute bottom-0 left-0 right-0 h-[3px] rounded-full bg-[#1F5F4A]" />
             )}
           </button>
           <button
             type="button"
             onClick={openPlanner}
-            className={`min-h-10 text-sm font-bold transition-all relative py-1 whitespace-nowrap focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#F36B12] ${
+            className={`min-h-10 text-sm font-bold transition-all relative py-1 whitespace-nowrap focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#1F5F4A] ${
               activeView === 'planner' || activeView === 'chat'
-                ? 'text-[#F36B12] font-black'
-                : 'text-[#33271E] hover:text-[#F36B12]'
+                ? 'text-[#1F5F4A] font-black'
+                : 'text-[#1D2421] hover:text-[#1F5F4A]'
             }`}
           >
             {t('common.plan_itinerary')}
             {(activeView === 'planner' || activeView === 'chat') && (
-              <span className="absolute bottom-0 left-0 right-0 h-[3px] rounded-full bg-[#F36B12]" />
+              <span className="absolute bottom-0 left-0 right-0 h-[3px] rounded-full bg-[#1F5F4A]" />
             )}
           </button>
           <button
             type="button"
             onClick={openRecommendation}
-            className={`min-h-10 text-sm font-bold transition-all relative py-1 whitespace-nowrap focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#F36B12] ${
+            className={`min-h-10 text-sm font-bold transition-all relative py-1 whitespace-nowrap focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#1F5F4A] ${
               activeView === 'recommendation'
-                ? 'text-[#F36B12] font-black'
-                : 'text-[#33271E] hover:text-[#F36B12]'
+                ? 'text-[#1F5F4A] font-black'
+                : 'text-[#1D2421] hover:text-[#1F5F4A]'
             }`}
           >
             {t('common.recommendation')}
             {activeView === 'recommendation' && (
-              <span className="absolute bottom-0 left-0 right-0 h-[3px] rounded-full bg-[#F36B12]" />
+              <span className="absolute bottom-0 left-0 right-0 h-[3px] rounded-full bg-[#1F5F4A]" />
             )}
           </button>
         </nav>
@@ -133,9 +132,9 @@ export function AppHeader({
               aria-expanded={isSessionMenuOpen}
               aria-label={`현재 세션: ${currentProviderLabel} 메뉴 열기`}
               onClick={toggleSessionMenu}
-              className="flex size-10 shrink-0 items-center justify-center rounded-full border border-white/50 bg-[#F36B12] text-sm font-black text-[#33271E] shadow-[0_4px_14px_-4px_rgba(243,107,18,0.4)] transition-all duration-200 hover:scale-105 hover:bg-[#FF8A2A] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E]"
+              className="flex size-10 shrink-0 items-center justify-center rounded-full border border-white/50 bg-[#1F5F4A] text-sm font-black text-white shadow-[0_4px_14px_-4px_rgba(243,107,18,0.4)] transition-all duration-200 hover:scale-105 hover:bg-[#2F7A60] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421]"
             >
-              <span className="flex size-8 items-center justify-center rounded-full bg-[#fffffa]/95 text-[12px] font-black text-[#A92B10] shadow-sm">
+              <span className="flex size-8 items-center justify-center rounded-full bg-[#FFFFFF]/95 text-[12px] font-black text-[#174A3A] shadow-sm">
                 {currentUser?.avatarInitial ?? 'M'}
               </span>
             </button>
@@ -154,18 +153,18 @@ export function AppHeader({
                 type="button"
                 role="menuitem"
                 onClick={openMyPage}
-                className="inline-flex min-h-10 w-full items-center justify-start gap-2.5 rounded-[14px] px-3.5 text-sm font-bold text-[#33271E] transition-colors hover:bg-[#FFF0E4]/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#33271E]"
+                className="inline-flex min-h-10 w-full items-center justify-start gap-2.5 rounded-[14px] px-3.5 text-sm font-bold text-[#1D2421] transition-colors hover:bg-[#EEF3F0]/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#1D2421]"
               >
-                <User className="size-4 shrink-0 text-[#A92B10]" />
+                <User className="size-4 shrink-0 text-[#174A3A]" />
                 {t('common.mypage')}
               </button>
               <button
                 type="button"
                 role="menuitem"
                 onClick={signOut}
-                className="inline-flex min-h-10 w-full items-center justify-start gap-2.5 rounded-[14px] px-3.5 text-sm font-bold text-[#A92B10] transition-colors hover:bg-[#FFE0CA]/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#33271E]"
+                className="inline-flex min-h-10 w-full items-center justify-start gap-2.5 rounded-[14px] px-3.5 text-sm font-bold text-[#174A3A] transition-colors hover:bg-[#DFE9E3]/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#1D2421]"
               >
-                <LogOut className="size-4 shrink-0 text-[#A92B10]" />
+                <LogOut className="size-4 shrink-0 text-[#174A3A]" />
                 {t('common.logout')}
               </button>
             </div>
@@ -177,24 +176,24 @@ export function AppHeader({
             aria-expanded={isMobileMenuOpen}
             aria-label="모바일 내비게이션 토글"
             onClick={() => setIsMobileMenuOpen((prev) => !prev)}
-            className="inline-flex size-10 shrink-0 items-center justify-center rounded-full border border-white/50 bg-[#fffffa]/60 text-[#33271E] shadow-sm transition hover:border-[#F3B489] hover:bg-[#FFF0E4]/40 md:hidden focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E]"
+            className="inline-flex size-10 shrink-0 items-center justify-center rounded-full border border-white/50 bg-[#FFFFFF]/60 text-[#1D2421] shadow-sm transition hover:border-[#C9D6CF] hover:bg-[#EEF3F0]/40 md:hidden focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421]"
           >
-            {isMobileMenuOpen ? <X className="size-5 text-[#A92B10]" /> : <Menu className="size-5 text-[#A92B10]" />}
+            {isMobileMenuOpen ? <X className="size-5 text-[#174A3A]" /> : <Menu className="size-5 text-[#174A3A]" />}
           </button>
         </div>
       </div>
 
       {/* Mobile Drawer Overlay */}
       {isMobileMenuOpen && (
-        <div className="border-t border-white/30 bg-[#fffffa]/95 px-6 py-5 shadow-inner backdrop-blur-2xl md:hidden animate-[lovv-chip-in_0.2s_ease-out] flex flex-col gap-5">
+        <div className="border-t border-white/30 bg-[#FFFFFF]/95 px-6 py-5 shadow-inner backdrop-blur-2xl md:hidden animate-[lovv-chip-in_0.2s_ease-out] flex flex-col gap-5">
           <nav className="flex flex-col gap-1.5" role="navigation" aria-label="모바일 메인 메뉴">
             <button
               type="button"
               onClick={() => handleMobileNavClick(openMap)}
-              className={`flex min-h-12 w-full items-center rounded-[14px] px-4 text-base font-bold transition-all focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#F36B12] ${
+              className={`flex min-h-12 w-full items-center rounded-[14px] px-4 text-base font-bold transition-all focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#1F5F4A] ${
                 activeView === 'map'
-                  ? 'bg-[#FFF0E4] text-[#F36B12] font-black'
-                  : 'text-[#33271E] hover:bg-[#FFF0E4]/40'
+                  ? 'bg-[#EEF3F0] text-[#1F5F4A] font-black'
+                  : 'text-[#1D2421] hover:bg-[#EEF3F0]/40'
               }`}
             >
               {t('common.search_cities')}
@@ -202,10 +201,10 @@ export function AppHeader({
             <button
               type="button"
               onClick={() => handleMobileNavClick(openPlanner)}
-              className={`flex min-h-12 w-full items-center rounded-[14px] px-4 text-base font-bold transition-all focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#F36B12] ${
+              className={`flex min-h-12 w-full items-center rounded-[14px] px-4 text-base font-bold transition-all focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#1F5F4A] ${
                 activeView === 'planner' || activeView === 'chat'
-                  ? 'bg-[#FFF0E4] text-[#F36B12] font-black'
-                  : 'text-[#33271E] hover:bg-[#FFF0E4]/40'
+                  ? 'bg-[#EEF3F0] text-[#1F5F4A] font-black'
+                  : 'text-[#1D2421] hover:bg-[#EEF3F0]/40'
               }`}
             >
               {t('common.plan_itinerary')}
@@ -213,29 +212,29 @@ export function AppHeader({
             <button
               type="button"
               onClick={() => handleMobileNavClick(openRecommendation)}
-              className={`flex min-h-12 w-full items-center rounded-[14px] px-4 text-base font-bold transition-all focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#F36B12] ${
+              className={`flex min-h-12 w-full items-center rounded-[14px] px-4 text-base font-bold transition-all focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#1F5F4A] ${
                 activeView === 'recommendation'
-                  ? 'bg-[#FFF0E4] text-[#F36B12] font-black'
-                  : 'text-[#33271E] hover:bg-[#FFF0E4]/40'
+                  ? 'bg-[#EEF3F0] text-[#1F5F4A] font-black'
+                  : 'text-[#1D2421] hover:bg-[#EEF3F0]/40'
               }`}
             >
               {t('common.recommendation')}
             </button>
           </nav>
 
-          <hr className="border-t border-[#F3B489]/20" />
+          <hr className="border-t border-[#C9D6CF]/20" />
 
           {/* User Session Block on Mobile Drawer */}
           <div className="flex flex-col gap-2">
             <div className="flex items-center gap-3 px-4 py-2">
-              <span className="flex size-9 shrink-0 items-center justify-center rounded-full bg-[#F36B12] text-sm font-black text-[#fffffa]">
+              <span className="flex size-9 shrink-0 items-center justify-center rounded-full bg-[#1F5F4A] text-sm font-black text-[#FFFFFF]">
                 {currentUser?.avatarInitial ?? 'M'}
               </span>
               <div className="min-w-0 flex-1">
-                <p className="truncate text-sm font-black text-[#33271E]">
+                <p className="truncate text-sm font-black text-[#1D2421]">
                   {currentUser?.name ?? 'Guest User'}
                 </p>
-                <p className="truncate text-[11px] font-semibold text-[#6E5A50]/70">
+                <p className="truncate text-[11px] font-semibold text-[#5A635E]/70">
                   {currentProviderLabel} 계정
                 </p>
               </div>
@@ -245,17 +244,17 @@ export function AppHeader({
               <button
                 type="button"
                 onClick={() => handleMobileNavClick(openMyPage)}
-                className="flex min-h-11 items-center justify-center gap-2 rounded-[14px] border border-[#F3B489]/40 bg-[#fffffa] text-sm font-black text-[#33271E] transition hover:bg-[#FFF0E4]/40"
+                className="flex min-h-11 items-center justify-center gap-2 rounded-[14px] border border-[#C9D6CF]/40 bg-[#FFFFFF] text-sm font-black text-[#1D2421] transition hover:bg-[#EEF3F0]/40"
               >
-                <User className="size-4 text-[#A92B10]" />
+                <User className="size-4 text-[#174A3A]" />
                 {t('common.mypage')}
               </button>
               <button
                 type="button"
                 onClick={() => handleMobileNavClick(signOut)}
-                className="flex min-h-11 items-center justify-center gap-2 rounded-[14px] border border-[#F3B489]/40 bg-[#fffffa] text-sm font-black text-[#A92B10] transition hover:bg-[#FFE0CA]/40"
+                className="flex min-h-11 items-center justify-center gap-2 rounded-[14px] border border-[#C9D6CF]/40 bg-[#FFFFFF] text-sm font-black text-[#174A3A] transition hover:bg-[#DFE9E3]/40"
               >
-                <LogOut className="size-4 text-[#A92B10]" />
+                <LogOut className="size-4 text-[#174A3A]" />
                 {t('common.logout')}
               </button>
             </div>

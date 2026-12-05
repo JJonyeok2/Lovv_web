@@ -88,12 +88,12 @@ function LoadingBubble({ query }: { query: string }) {
   return (
     <span className="flex flex-col gap-2">
       <span className="flex items-center gap-1.5 py-0.5" aria-label="AI가 일정을 생성하고 있습니다">
-        <span className="size-2 rounded-full bg-[#F36B12] opacity-60" style={{ animation: 'lovv-bounce 1.2s ease-in-out infinite', animationDelay: '0ms' }} />
-        <span className="size-2 rounded-full bg-[#F36B12] opacity-60" style={{ animation: 'lovv-bounce 1.2s ease-in-out infinite', animationDelay: '200ms' }} />
-        <span className="size-2 rounded-full bg-[#F36B12] opacity-60" style={{ animation: 'lovv-bounce 1.2s ease-in-out infinite', animationDelay: '400ms' }} />
+        <span className="size-2 rounded-full bg-[#1F5F4A] opacity-60" style={{ animation: 'lovv-bounce 1.2s ease-in-out infinite', animationDelay: '0ms' }} />
+        <span className="size-2 rounded-full bg-[#1F5F4A] opacity-60" style={{ animation: 'lovv-bounce 1.2s ease-in-out infinite', animationDelay: '200ms' }} />
+        <span className="size-2 rounded-full bg-[#1F5F4A] opacity-60" style={{ animation: 'lovv-bounce 1.2s ease-in-out infinite', animationDelay: '400ms' }} />
       </span>
       <span
-        className="text-[13px] font-semibold text-[#6E5A50]"
+        className="text-[13px] font-semibold text-[#5A635E]"
         style={{ opacity: visible ? 1 : 0, transition: 'opacity 0.3s ease' }}
       >
         {messages[index]}
@@ -189,16 +189,16 @@ export function PlannerChatInterface({
     return (
       <div className="flex max-w-[820px] items-start gap-3 animate-[lovv-chip-in_0.3s_ease-out_both]">
         <span
-          className="mt-6 flex size-10 shrink-0 items-center justify-center overflow-hidden rounded-full border border-[#F3B489]/50 bg-[#FFF0E4] shadow-[0_8px_18px_-10px_rgba(51,39,30,0.35)]"
+          className="mt-6 flex size-10 shrink-0 items-center justify-center overflow-hidden rounded-full border border-[#C9D6CF]/50 bg-[#EEF3F0] shadow-[0_8px_18px_-10px_rgba(51,39,30,0.35)]"
           aria-hidden="true"
         >
           <img src={foxFaceImage} alt="" className="h-full w-full object-cover" />
         </span>
-        <div className="min-w-0 rounded-[22px] border border-white/60 bg-[#fffffa]/70 p-4 shadow-[0_18px_38px_-30px_rgba(51,39,30,0.22)] backdrop-blur-md">
-          <p className="mb-1 text-[11px] font-black uppercase tracking-[0.12em] text-[#315B3E]">
-            Lovv Planner
+        <div className="min-w-0 rounded-[22px] border border-white/60 bg-[#FFFFFF]/70 p-4 shadow-[0_18px_38px_-30px_rgba(51,39,30,0.22)] backdrop-blur-md">
+          <p className="mb-1 text-[11px] font-black tracking-normal text-[#315B3E]">
+            플래너
           </p>
-          <div className="rounded-[16px] border border-[#F3B489]/20 bg-white px-5 py-4 text-sm font-bold leading-6 text-[#33271E] shadow-sm max-sm:text-[13px] max-sm:leading-6">
+          <div className="rounded-[16px] border border-[#C9D6CF]/20 bg-white px-5 py-4 text-sm font-bold leading-6 text-[#1D2421] shadow-sm max-sm:text-[13px] max-sm:leading-6">
             {shouldAskFestivalTheme
               ? '여행 기간, 희망 월, 축제 포함 여부를 한 번에 골라주세요.'
               : '여행 기간과 희망 월을 한 번에 골라주세요.'}
@@ -206,7 +206,7 @@ export function PlannerChatInterface({
 
           <div className="mt-4 grid gap-4">
             <div>
-              <p className="text-[12px] font-black text-[#A92B10]">일정 기간</p>
+              <p className="text-[12px] font-black text-[#174A3A]">일정 기간</p>
               <div className="mt-2 flex flex-wrap gap-2">
                 {durationGuidePrompts.map((durationLabel) => (
                   <button
@@ -217,10 +217,10 @@ export function PlannerChatInterface({
                       setDraftDurationLabel(durationLabel)
                       maybeSubmitGuidedPlannerChoices({ durationLabel })
                     }}
-                    className={`inline-flex min-h-[38px] items-center rounded-full border px-4 py-1 text-[12px] font-bold leading-4 text-[#33271E] transition-all duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E] ${
+                    className={`inline-flex min-h-[38px] items-center rounded-full border px-4 py-1 text-[12px] font-bold leading-4 text-[#1D2421] transition-all duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421] ${
                       draftDurationLabel === durationLabel
-                        ? 'border-[#F36B12]/40 bg-gradient-to-tr from-[#F36B12] to-[#FF8A2A] font-black shadow-[0_8px_16px_-6px_rgba(243,107,18,0.3)]'
-                        : 'border-white/70 bg-white/70 shadow-sm hover:-translate-y-0.5 hover:border-[#F36B12]/40 hover:bg-[#FFF0E4]'
+                        ? 'border-[#1F5F4A]/40 bg-gradient-to-tr from-[#1F5F4A] to-[#2F7A60] font-black shadow-[0_8px_16px_-6px_rgba(243,107,18,0.3)]'
+                        : 'border-white/70 bg-white/70 shadow-sm hover:-translate-y-0.5 hover:border-[#1F5F4A]/40 hover:bg-[#EEF3F0]'
                     }`}
                   >
                     {durationLabel}
@@ -230,7 +230,7 @@ export function PlannerChatInterface({
             </div>
 
             <div>
-              <p className="text-[12px] font-black text-[#A92B10]">희망 월</p>
+              <p className="text-[12px] font-black text-[#174A3A]">희망 월</p>
               <div className="mt-2 grid grid-cols-6 gap-2 max-sm:grid-cols-4">
                 {travelMonthPrompts.map((month) => (
                   <button
@@ -241,10 +241,10 @@ export function PlannerChatInterface({
                       setDraftTravelMonth(month)
                       maybeSubmitGuidedPlannerChoices({ travelMonth: month })
                     }}
-                    className={`inline-flex min-h-[36px] items-center justify-center rounded-full border px-3 py-1 text-[12px] font-bold leading-4 text-[#33271E] transition-all duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E] ${
+                    className={`inline-flex min-h-[36px] items-center justify-center rounded-full border px-3 py-1 text-[12px] font-bold leading-4 text-[#1D2421] transition-all duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421] ${
                       draftTravelMonth === month
-                        ? 'border-[#F36B12]/40 bg-gradient-to-tr from-[#F36B12] to-[#FF8A2A] font-black shadow-[0_8px_16px_-6px_rgba(243,107,18,0.3)]'
-                        : 'border-white/70 bg-white/70 shadow-sm hover:-translate-y-0.5 hover:border-[#F36B12]/40 hover:bg-[#FFF0E4]'
+                        ? 'border-[#1F5F4A]/40 bg-gradient-to-tr from-[#1F5F4A] to-[#2F7A60] font-black shadow-[0_8px_16px_-6px_rgba(243,107,18,0.3)]'
+                        : 'border-white/70 bg-white/70 shadow-sm hover:-translate-y-0.5 hover:border-[#1F5F4A]/40 hover:bg-[#EEF3F0]'
                     }`}
                   >
                     {getTravelMonthLabel(month)}
@@ -255,7 +255,7 @@ export function PlannerChatInterface({
 
             {shouldAskFestivalTheme ? (
               <div>
-                <p className="text-[12px] font-black text-[#A92B10]">축제 포함 여부</p>
+                <p className="text-[12px] font-black text-[#174A3A]">축제 포함 여부</p>
                 <div className="mt-2 flex flex-wrap gap-2">
                   {festivalThemePrompts.map((prompt) => (
                     <button
@@ -267,10 +267,10 @@ export function PlannerChatInterface({
                         setDraftFestivalChoice(prompt.choice)
                         maybeSubmitGuidedPlannerChoices({ festivalChoice: prompt.choice })
                       }}
-                      className={`inline-flex min-h-[38px] items-center rounded-full border px-4 py-1 text-[12px] font-bold leading-4 text-[#33271E] transition-all duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E] ${
+                      className={`inline-flex min-h-[38px] items-center rounded-full border px-4 py-1 text-[12px] font-bold leading-4 text-[#1D2421] transition-all duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421] ${
                         draftFestivalChoice === prompt.choice
-                          ? 'border-[#F36B12]/40 bg-gradient-to-tr from-[#F36B12] to-[#FF8A2A] font-black shadow-[0_8px_16px_-6px_rgba(243,107,18,0.3)]'
-                          : 'border-white/70 bg-white/70 shadow-sm hover:-translate-y-0.5 hover:border-[#F36B12]/40 hover:bg-[#FFF0E4]'
+                          ? 'border-[#1F5F4A]/40 bg-gradient-to-tr from-[#1F5F4A] to-[#2F7A60] font-black shadow-[0_8px_16px_-6px_rgba(243,107,18,0.3)]'
+                          : 'border-white/70 bg-white/70 shadow-sm hover:-translate-y-0.5 hover:border-[#1F5F4A]/40 hover:bg-[#EEF3F0]'
                       }`}
                     >
                       {prompt.label}
@@ -291,12 +291,12 @@ export function PlannerChatInterface({
       data-testid="chat-conversation-panel"
       className="lovv-chat-panel flex h-full min-h-[680px] min-w-0 flex-col overflow-hidden rounded-[26px] border border-white/70 shadow-[0_28px_64px_-40px_rgba(51,39,30,0.34)] xl:min-h-0 max-xl:h-[600px] max-sm:h-[480px] max-sm:min-h-0"
     >
-      <header className="border-b border-white/60 bg-[#FFF8F6]/76 px-6 py-4 backdrop-blur-sm max-sm:px-4 max-sm:py-3">
+      <header className="border-b border-white/60 bg-[#F7F8F7]/76 px-6 py-4 backdrop-blur-sm max-sm:px-4 max-sm:py-3">
         <div className="flex items-center justify-between gap-5">
           <div>
             <h3
               aria-label="여행 조건을 대화로 정리하기"
-              className="break-keep text-xl font-black leading-7 text-[#33271E] max-sm:text-xl max-sm:leading-7"
+              className="break-keep text-xl font-black leading-7 text-[#1D2421] max-sm:text-xl max-sm:leading-7"
             >
               AI 일정 대화
             </h3>
@@ -304,9 +304,9 @@ export function PlannerChatInterface({
               대화에서 조건을 좁히고, 옆 요약 패널에서 일정 초안을 바로 확인합니다.
             </p>
           </div>
-          <div aria-label="Lovv Planner" className="flex shrink-0 items-center rounded-full border border-white/70 bg-[#fffffa]/85 p-1 shadow-sm backdrop-blur-sm">
+          <div aria-label="Lovv Planner" className="flex shrink-0 items-center rounded-full border border-white/70 bg-[#FFFFFF]/85 p-1 shadow-sm backdrop-blur-sm">
             <span
-              className="flex size-9 items-center justify-center overflow-hidden rounded-full border border-[#F3B489]/50 bg-[#FFF0E4]"
+              className="flex size-9 items-center justify-center overflow-hidden rounded-full border border-[#C9D6CF]/50 bg-[#EEF3F0]"
               aria-hidden="true"
             >
               <img src={foxFaceImage} alt="" className="h-full w-full object-cover" />
@@ -332,7 +332,7 @@ export function PlannerChatInterface({
             >
               {isAssistant ? (
                 <span
-                  className="mt-6 flex size-10 shrink-0 items-center justify-center overflow-hidden rounded-full border border-[#F3B489]/50 bg-[#FFF0E4] shadow-[0_8px_18px_-10px_rgba(51,39,30,0.35)] max-sm:mt-4 max-sm:size-8"
+                  className="mt-6 flex size-10 shrink-0 items-center justify-center overflow-hidden rounded-full border border-[#C9D6CF]/50 bg-[#EEF3F0] shadow-[0_8px_18px_-10px_rgba(51,39,30,0.35)] max-sm:mt-4 max-sm:size-8"
                   aria-hidden="true"
                 >
                   <img src={foxFaceImage} alt="" className="h-full w-full object-cover" />
@@ -347,10 +347,10 @@ export function PlannerChatInterface({
                   {isAssistant ? 'Lovv Planner' : '내 조건'}
                 </p>
                 <div
-                  className={`break-keep whitespace-pre-wrap rounded-[22px] border px-5 py-4 text-sm leading-6 text-[#33271E] shadow-sm max-sm:rounded-[18px] max-sm:px-4 max-sm:py-3 max-sm:text-[13px] max-sm:leading-5 ${
+                  className={`break-keep whitespace-pre-wrap rounded-[22px] border px-5 py-4 text-sm leading-6 text-[#1D2421] shadow-sm max-sm:rounded-[18px] max-sm:px-4 max-sm:py-3 max-sm:text-[13px] max-sm:leading-5 ${
                     isAssistant
                       ? 'lovv-chat-bubble-assistant border-white/70 bg-white/78 backdrop-blur-sm shadow-[0_12px_26px_-22px_rgba(51,39,30,0.3)]'
-                      : 'lovv-chat-bubble-user ml-auto border-[#E65E12]/25 bg-[#F36B12] text-[#33271E] font-bold shadow-[0_12px_24px_-10px_rgba(243,107,18,0.35)] transition-all duration-200 hover:scale-[1.01]'
+                      : 'lovv-chat-bubble-user ml-auto border-[#E65E12]/25 bg-[#1F5F4A] text-white font-bold shadow-[0_12px_24px_-10px_rgba(243,107,18,0.35)] transition-all duration-200 hover:scale-[1.01]'
                   }`}
                 >
                   {isLoading ? (
@@ -363,9 +363,9 @@ export function PlannerChatInterface({
                   <div
                     role="group"
                     aria-label="추가 확인 선택지"
-                    className="mt-3 rounded-[20px] border border-[#F3B489]/25 bg-[#FFF8F6]/88 p-4 shadow-[0_12px_28px_-24px_rgba(51,39,30,0.24)] backdrop-blur-sm max-sm:p-3"
+                    className="mt-3 rounded-[20px] border border-[#C9D6CF]/25 bg-[#F7F8F7]/88 p-4 shadow-[0_12px_28px_-24px_rgba(51,39,30,0.24)] backdrop-blur-sm max-sm:p-3"
                   >
-                    <p className="break-keep text-sm font-black leading-6 text-[#33271E] max-sm:text-[13px] max-sm:leading-5">
+                    <p className="break-keep text-sm font-black leading-6 text-[#1D2421] max-sm:text-[13px] max-sm:leading-5">
                       {message.clarification.prompt}
                     </p>
                     <div className="mt-3 grid gap-2">
@@ -380,17 +380,17 @@ export function PlannerChatInterface({
                             aria-pressed={isSelected}
                             disabled={isDisabled}
                             onClick={() => onSelectClarificationOption(message.id, option.optionId)}
-                            className={`group rounded-[14px] border px-4 py-3 text-left transition-all duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E] disabled:cursor-not-allowed ${
+                            className={`group rounded-[14px] border px-4 py-3 text-left transition-all duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421] disabled:cursor-not-allowed ${
                               isSelected
-                                ? 'border-[#F36B12]/50 bg-[#FFE0CA] shadow-[0_10px_20px_-16px_rgba(243,107,18,0.45)]'
-                                : 'border-white/70 bg-white/84 hover:border-[#F36B12]/40 hover:bg-white hover:shadow-[0_10px_18px_-15px_rgba(243,107,18,0.34)] disabled:opacity-60'
+                                ? 'border-[#1F5F4A]/50 bg-[#DFE9E3] shadow-[0_10px_20px_-16px_rgba(243,107,18,0.45)]'
+                                : 'border-white/70 bg-white/84 hover:border-[#1F5F4A]/40 hover:bg-white hover:shadow-[0_10px_18px_-15px_rgba(243,107,18,0.34)] disabled:opacity-60'
                             }`}
                           >
-                            <span className="block break-keep text-sm font-black leading-5 text-[#33271E] max-sm:text-[13px] max-sm:leading-4">
+                            <span className="block break-keep text-sm font-black leading-5 text-[#1D2421] max-sm:text-[13px] max-sm:leading-4">
                               {option.label}
                             </span>
                             {option.description || option.helperText ? (
-                              <span className="mt-1 block break-keep text-[12px] font-semibold leading-5 text-[#6E5A50] max-sm:text-[11px] max-sm:leading-4">
+                              <span className="mt-1 block break-keep text-[12px] font-semibold leading-5 text-[#5A635E] max-sm:text-[11px] max-sm:leading-4">
                                 {option.description || option.helperText}
                               </span>
                             ) : null}
@@ -409,27 +409,27 @@ export function PlannerChatInterface({
 
         {isPlannerReady &&
         (plannerConditionExtraction?.softPreferences.length || plannerConditionExtraction?.unsupportedConditions.length) ? (
-          <div aria-label="조건 해석 결과" className="rounded-[16px] border border-white/60 bg-[#FFF8F6]/84 px-4 py-3 shadow-sm backdrop-blur-sm">
+          <div aria-label="조건 해석 결과" className="rounded-[16px] border border-white/60 bg-[#F7F8F7]/84 px-4 py-3 shadow-sm backdrop-blur-sm">
             <div className="mb-2 flex flex-wrap items-center gap-1.5">
-              <span className="rounded-[5px] bg-white/80 px-2.5 py-1 text-[11px] font-bold text-[#33271E]">
+              <span className="rounded-[5px] bg-white/80 px-2.5 py-1 text-[11px] font-bold text-[#1D2421]">
                 {planDraft.durationLabel}
               </span>
               {plannerConditionExtraction?.activeRequiredThemes.map((themeId) => (
                 <span
                   key={`active-theme-${themeId}`}
-                  className="rounded-[5px] bg-white/80 px-2.5 py-1 text-[11px] font-bold text-[#33271E]"
+                  className="rounded-[5px] bg-white/80 px-2.5 py-1 text-[11px] font-bold text-[#1D2421]"
                 >
                   {getThemeDefinition(themeId).label}
                 </span>
               ))}
             </div>
             {plannerConditionExtraction?.softPreferences.length ? (
-              <p className="break-keep text-[12px] font-bold leading-5 text-[#6E5A50]">
+              <p className="break-keep text-[12px] font-bold leading-5 text-[#5A635E]">
                 추가 조건: {plannerConditionExtraction.softPreferences.join(' · ')}
               </p>
             ) : null}
             {plannerConditionExtraction?.unsupportedConditions.length ? (
-              <p className="mt-2 break-keep text-[12px] font-bold leading-5 text-[#A92B10]">
+              <p className="mt-2 break-keep text-[12px] font-bold leading-5 text-[#174A3A]">
                 아직 반영하지 않는 조건: {plannerConditionExtraction.unsupportedConditions.join(' · ')}
               </p>
             ) : null}
@@ -437,10 +437,10 @@ export function PlannerChatInterface({
         ) : null}
       </div>
 
-      <div className="border-t border-white/60 bg-[#FFF8F6]/72 p-5 backdrop-blur-md max-sm:p-3.5">
+      <div className="border-t border-white/60 bg-[#F7F8F7]/72 p-5 backdrop-blur-md max-sm:p-3.5">
         {isPlannerReady ? (
           <div className="mb-3">
-            <p className="text-[12px] font-black text-[#A92B10]">자주 쓰는 조건</p>
+            <p className="text-[12px] font-black text-[#174A3A]">자주 쓰는 조건</p>
             <div className="mt-2 flex flex-wrap gap-2">
               {followUpPrompts.map((prompt) => (
                 <button
@@ -448,7 +448,7 @@ export function PlannerChatInterface({
                   type="button"
                   onClick={() => submitChatMessage(prompt.query)}
                   disabled={isPlannerLoading}
-                  className="inline-flex min-h-9 items-center rounded-full border border-white/70 bg-white/70 px-4 text-[12px] font-bold text-[#33271E] transition-all duration-200 hover:border-[#F36B12]/40 hover:bg-[#FFF0E4] hover:translate-y-[-1px] hover:shadow-[0_8px_16px_-8px_rgba(243,107,18,0.25)] disabled:cursor-not-allowed disabled:opacity-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E]"
+                  className="inline-flex min-h-9 items-center rounded-full border border-white/70 bg-white/70 px-4 text-[12px] font-bold text-[#1D2421] transition-all duration-200 hover:border-[#1F5F4A]/40 hover:bg-[#EEF3F0] hover:translate-y-[-1px] hover:shadow-[0_8px_16px_-8px_rgba(243,107,18,0.25)] disabled:cursor-not-allowed disabled:opacity-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421]"
                 >
                   {prompt.label}
                 </button>
@@ -459,7 +459,7 @@ export function PlannerChatInterface({
         
         <form
           onSubmit={submitChatForm}
-          className="grid grid-cols-[1fr_auto] items-center gap-3 rounded-[24px] border border-white/70 bg-[#fffffa]/82 p-2 shadow-[0_18px_34px_-28px_rgba(51,39,30,0.22)] max-sm:gap-2 max-sm:p-1.5 max-sm:rounded-[20px] focus-within:border-[#F36B12]/40 focus-within:bg-white focus-within:shadow-[0_12px_24px_-10px_rgba(243,107,18,0.25)] focus-within:ring-2 focus-within:ring-[#F36B12]/10 transition-all duration-200 backdrop-blur-sm"
+          className="grid grid-cols-[1fr_auto] items-center gap-3 rounded-[24px] border border-white/70 bg-[#FFFFFF]/82 p-2 shadow-[0_18px_34px_-28px_rgba(51,39,30,0.22)] max-sm:gap-2 max-sm:p-1.5 max-sm:rounded-[20px] focus-within:border-[#1F5F4A]/40 focus-within:bg-white focus-within:shadow-[0_12px_24px_-10px_rgba(243,107,18,0.25)] focus-within:ring-2 focus-within:ring-[#1F5F4A]/10 transition-all duration-200 backdrop-blur-sm"
         >
           <div className="min-w-0">
             <input
@@ -482,11 +482,11 @@ export function PlannerChatInterface({
                     ? '여행 기간, 여행 월, 축제 포함 여부를 먼저 선택해 주세요'
                     : '여행 기간을 먼저 선택해 주세요'
               }
-              className="min-h-12 w-full min-w-0 rounded-[18px] border-0 bg-transparent px-4 py-2 break-keep text-sm leading-5 text-[#33271E] outline-none placeholder:text-[#8A7467] disabled:cursor-not-allowed disabled:opacity-65 transition-all focus:bg-transparent max-sm:px-2 max-sm:text-[13px] max-sm:placeholder:text-[12px]"
+              className="min-h-12 w-full min-w-0 rounded-[18px] border-0 bg-transparent px-4 py-2 break-keep text-sm leading-5 text-[#1D2421] outline-none placeholder:text-[#707A74] disabled:cursor-not-allowed disabled:opacity-65 transition-all focus:bg-transparent max-sm:px-2 max-sm:text-[13px] max-sm:placeholder:text-[12px]"
             />
             <p
               id="planner-chat-input-count"
-              className="min-h-4 px-4 text-right text-[10px] font-bold tabular-nums text-[#8A7467] max-sm:px-2"
+              className="min-h-4 px-4 text-right text-[10px] font-bold tabular-nums text-[#707A74] max-sm:px-2"
             >
               {chatInput.length} / {plannerNaturalLanguageMaxLength}
             </p>
@@ -495,7 +495,7 @@ export function PlannerChatInterface({
             type="submit"
             aria-label="메시지 보내기"
             disabled={!canSubmitChatInput}
-            className="inline-flex min-h-12 items-center justify-center rounded-[18px] border border-white/40 bg-gradient-to-tr from-[#F36B12] to-[#FF8A2A] px-6 text-sm font-black text-[#33271E] shadow-sm transition hover:scale-[1.02] hover:shadow-[0_8px_16px_-6px_rgba(243,107,18,0.45)] active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-45 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E]"
+            className="inline-flex min-h-12 items-center justify-center rounded-[18px] border border-white/40 bg-gradient-to-tr from-[#1F5F4A] to-[#2F7A60] px-6 text-sm font-black text-[#1D2421] shadow-sm transition hover:scale-[1.02] hover:shadow-[0_8px_16px_-6px_rgba(243,107,18,0.45)] active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-45 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421]"
           >
             보내기
           </button>

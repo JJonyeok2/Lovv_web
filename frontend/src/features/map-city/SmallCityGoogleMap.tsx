@@ -94,8 +94,8 @@ const createCityMarkerContent = (label: string, isSelected: boolean) => {
     'leading-none',
     'shadow-[0_14px_22px_-14px_rgba(51,39,30,0.55)]',
     isSelected
-      ? 'border-[#A92B10] bg-[#F36B12] text-[#33271E]'
-      : 'border-[#C92E18] bg-[#E73323] text-white',
+      ? 'border-[#174A3A] bg-[#1F5F4A] text-white'
+      : 'border-[#174A3A] bg-[#C2452D] text-[#1D2421]',
   ].join(' ')
   marker.textContent = label.slice(0, 2)
 
@@ -318,7 +318,7 @@ export function SmallCityGoogleMap({
       const marker = new GoogleMarker({
         clickable: true,
         label: {
-          color: isSelected ? '#33271E' : '#ffffff',
+          color: isSelected ? '#1D2421' : '#ffffff',
           fontSize: '11px',
           fontWeight: '900',
           text: cityMarker.label.slice(0, 2),
@@ -328,9 +328,9 @@ export function SmallCityGoogleMap({
         title: cityMarker.label,
         icon: {
           path: maps.SymbolPath?.CIRCLE ?? 0,
-          fillColor: isSelected ? '#F36B12' : '#E73323',
+          fillColor: isSelected ? '#1F5F4A' : '#C2452D',
           fillOpacity: 1.0,
-          strokeColor: isSelected ? '#A92B10' : '#ffffff',
+          strokeColor: isSelected ? '#174A3A' : '#ffffff',
           strokeWeight: 2,
           scale: 14,
         },
@@ -357,10 +357,10 @@ export function SmallCityGoogleMap({
       <div ref={mapContainerRef} className="absolute inset-0" aria-hidden={runtimeStatus !== 'ready'} />
       {runtimeStatus !== 'ready' ? (
         <div className="lovv-google-map-fallback absolute inset-0 flex flex-col gap-4 p-5">
-          <div className="max-w-[360px] rounded-[8px] bg-white/88 px-3 py-2 text-[12px] font-black leading-5 text-[#33271E] shadow-[0_12px_24px_-22px_rgba(51,39,30,0.35)] backdrop-blur">
+          <div className="max-w-[360px] rounded-[8px] bg-white/88 px-3 py-2 text-[12px] font-black leading-5 text-[#1D2421] shadow-[0_12px_24px_-22px_rgba(51,39,30,0.35)] backdrop-blur">
             <span>{runtimeStatus === 'loading' ? 'Google Maps loading' : 'Google Maps fallback'}</span>
-            <span className="ml-2 text-[#6E5A50]">{markers.length} markers</span>
-            {selectedMarkerLabel ? <span className="ml-2 text-[#A92B10]">{selectedMarkerLabel}</span> : null}
+            <span className="ml-2 text-[#5A635E]">{markers.length} markers</span>
+            {selectedMarkerLabel ? <span className="ml-2 text-[#174A3A]">{selectedMarkerLabel}</span> : null}
           </div>
           <div
             role="list"
@@ -379,10 +379,10 @@ export function SmallCityGoogleMap({
                     aria-pressed={isSelected}
                     onClick={() => onSelectMarker(marker)}
                     style={getFallbackMarkerPosition(marker, country)}
-                    className={`absolute inline-grid h-8 min-w-8 -translate-x-1/2 -translate-y-[38px] place-items-center rounded-full border px-2 text-[11px] font-black leading-none shadow-[0_14px_22px_-14px_rgba(51,39,30,0.55)] transition after:absolute after:left-1/2 after:top-[25px] after:size-3 after:-translate-x-1/2 after:rotate-45 after:border-b after:border-r after:content-[''] hover:-translate-y-[40px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E] ${
+                    className={`absolute inline-grid h-8 min-w-8 -translate-x-1/2 -translate-y-[38px] place-items-center rounded-full border px-2 text-[11px] font-black leading-none shadow-[0_14px_22px_-14px_rgba(51,39,30,0.55)] transition after:absolute after:left-1/2 after:top-[25px] after:size-3 after:-translate-x-1/2 after:rotate-45 after:border-b after:border-r after:content-[''] hover:-translate-y-[40px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421] ${
                       isSelected
-                        ? 'z-20 border-[#A92B10] bg-[#F36B12] text-[#33271E] after:border-[#A92B10] after:bg-[#F36B12]'
-                        : 'z-10 border-[#C92E18] bg-[#E73323] text-white after:border-[#C92E18] after:bg-[#E73323] hover:bg-[#F36B12] hover:after:bg-[#F36B12]'
+                        ? 'z-20 border-[#174A3A] bg-[#1F5F4A] text-white after:border-[#174A3A] after:bg-[#1F5F4A]'
+                        : 'z-10 border-[#174A3A] bg-[#C2452D] text-[#1D2421] after:border-[#174A3A] after:bg-[#C2452D] hover:bg-[#1F5F4A] hover:after:bg-[#1F5F4A]'
                     }`}
                   >
                     <span className="relative z-10">{marker.label.slice(0, 2)}</span>
@@ -390,7 +390,7 @@ export function SmallCityGoogleMap({
                 )
               })
             ) : (
-              <div className="absolute inset-0 grid place-items-center px-5 text-center text-[12px] font-black text-[#6E5A50]">
+              <div className="absolute inset-0 grid place-items-center px-5 text-center text-[12px] font-black text-[#5A635E]">
                 표시할 소도시 마커가 없습니다.
               </div>
             )}
@@ -413,10 +413,10 @@ export function SmallCityGoogleMap({
                 aria-label={`지도 마커: ${marker.label}`}
                 aria-pressed={isSelected}
                 onClick={() => onSelectMarker(marker)}
-                className={`inline-flex min-h-9 items-center justify-center rounded-[8px] border px-3 text-[12px] font-black transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E] ${
+                className={`inline-flex min-h-9 items-center justify-center rounded-[8px] border px-3 text-[12px] font-black transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421] ${
                   isSelected
-                    ? 'border-[#A92B10] bg-[#F36B12] text-[#33271E]'
-                    : 'border-[#F3B489] bg-[#fffffa] text-[#33271E] hover:border-[#F36B12] hover:bg-[#FFE0CA]'
+                    ? 'border-[#174A3A] bg-[#1F5F4A] text-white'
+                    : 'border-[#C9D6CF] bg-[#FFFFFF] text-[#1D2421] hover:border-[#1F5F4A] hover:bg-[#DFE9E3]'
                 }`}
               >
                 {marker.label}

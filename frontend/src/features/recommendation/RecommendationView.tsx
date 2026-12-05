@@ -176,14 +176,14 @@ export function RecommendationView({ onOpenDestinationOnMap }: RecommendationVie
   return (
     <div className="mx-auto min-h-screen max-w-[1440px] bg-gradient-to-b from-transparent to-[#FDFBF9] px-9 py-10 max-lg:px-8 max-sm:px-5">
       <div className="mb-12 text-center">
-        <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-[#FFD9C0] bg-[#FFF2EA] px-4 py-1.5 text-xs font-black text-[#F36B12] shadow-sm">
-          <Sparkles className="size-3.5 fill-[#F36B12]" />
+        <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-[#FFD9C0] bg-[#F2F5F3] px-4 py-1.5 text-xs font-black text-[#1F5F4A] shadow-sm">
+          <Sparkles className="size-3.5 fill-[#1F5F4A]" />
           <span>POPULAR AREAS</span>
         </div>
-        <h1 className="break-keep text-4xl font-black tracking-tight text-[#33271E] max-sm:text-3xl">
+        <h1 className="break-keep text-4xl font-black tracking-tight text-[#1D2421] max-sm:text-3xl">
            Lovv 인기 일정
         </h1>
-        <p className="mx-auto mt-3 max-w-[680px] break-keep text-sm font-semibold leading-6 text-[#7A5A45] max-sm:text-xs">
+        <p className="mx-auto mt-3 max-w-[680px] break-keep text-sm font-semibold leading-6 text-[#4F5A54] max-sm:text-xs">
           저장 일정에 남겨진 반응을 지역별로 합산한 인기 랭킹
          
         </p>
@@ -195,19 +195,19 @@ export function RecommendationView({ onOpenDestinationOnMap }: RecommendationVie
       >
         <div className="mb-6 flex items-center justify-between gap-4 max-md:flex-col max-md:items-start">
           <div className="flex items-center gap-3">
-            <div className="flex size-9 items-center justify-center rounded-lg bg-gradient-to-tr from-[#F36B12] to-[#FF8A2A] text-white">
+            <div className="flex size-9 items-center justify-center rounded-lg bg-gradient-to-tr from-[#1F5F4A] to-[#2F7A60] text-white">
               <TrendingUp className="size-5" />
             </div>
             <div>
-              <h2 id="reaction-picks-title" className="text-xl font-black text-[#33271E]">
+              <h2 id="reaction-picks-title" className="text-xl font-black text-[#1D2421]">
                 실시간 인기 랭킹
               </h2>
-              <p className="text-xs font-semibold text-[#7A5A45]">
+              <p className="text-xs font-semibold text-[#4F5A54]">
                 반응 남은 일정 {totalReactedPlanCount}개 · 총 반응 {totalReactionCount}개
               </p>
             </div>
           </div>
-          <span className="rounded-full border border-white/70 bg-[#fffffa]/80 px-4 py-2 text-[12px] font-black text-[#A92B10] shadow-sm">
+          <span className="rounded-full border border-white/70 bg-[#FFFFFF]/80 px-4 py-2 text-[12px] font-black text-[#174A3A] shadow-sm">
             전체 반응 집계 기준
           </span>
         </div>
@@ -218,8 +218,8 @@ export function RecommendationView({ onOpenDestinationOnMap }: RecommendationVie
             <RankingListSkeleton title="나이대별 인기" />
           </div>
         ) : isPopularDestinationsError ? (
-          <div className="flex min-h-[220px] items-center justify-center rounded-2xl border border-dashed border-[#F3B489] bg-[#fffffa]/40 p-8 text-center">
-            <p className="break-keep text-sm font-bold text-[#A92B10]">
+          <div className="flex min-h-[220px] items-center justify-center rounded-2xl border border-dashed border-[#C9D6CF] bg-[#FFFFFF]/40 p-8 text-center">
+            <p className="break-keep text-sm font-bold text-[#174A3A]">
               인기 지역 랭킹을 불러오지 못했습니다. 잠시 후 다시 시도해 주세요.
             </p>
           </div>
@@ -250,35 +250,35 @@ export function RecommendationView({ onOpenDestinationOnMap }: RecommendationVie
         )}
       </section>
 
-      <section className="mt-16 mb-10 border-t border-[#F4EBE3] pt-12" aria-labelledby="public-plans-title">
+      <section className="mt-16 mb-10 border-t border-[#E6EAE7] pt-12" aria-labelledby="public-plans-title">
         <div className="mb-8 flex items-center gap-3">
-          <div className="flex size-9 items-center justify-center rounded-lg bg-gradient-to-tr from-[#A92B10] to-[#F36B12] text-white">
+          <div className="flex size-9 items-center justify-center rounded-lg bg-gradient-to-tr from-[#174A3A] to-[#1F5F4A] text-white">
             <Compass className="size-5" />
           </div>
           <div>
-            <h2 id="public-plans-title" className="text-2xl font-black text-[#33271E]">
+            <h2 id="public-plans-title" className="text-2xl font-black text-[#1D2421]">
               다른 Lovver가 게시한 일정
             </h2>
-            <p className="text-sm text-[#7A5A45]">인기 지역 랭킹의 기준이 되는 공개 일정입니다.</p>
+            <p className="text-sm text-[#4F5A54]">인기 지역 랭킹의 기준이 되는 공개 일정입니다.</p>
           </div>
         </div>
 
         {isPublicPlansLoading ? (
           <div className="flex min-h-[200px] items-center justify-center">
             <div className="flex flex-col items-center gap-3">
-              <div className="size-8 animate-spin rounded-full border-4 border-[#F3B489] border-t-[#F36B12]" />
-              <p className="text-sm font-semibold text-[#7A5A45]">공유된 일정을 불러오고 있어요...</p>
+              <div className="size-8 animate-spin rounded-full border-4 border-[#C9D6CF] border-t-[#1F5F4A]" />
+              <p className="text-sm font-semibold text-[#4F5A54]">공유된 일정을 불러오고 있어요...</p>
             </div>
           </div>
         ) : isPublicPlansError ? (
-          <div className="flex min-h-[200px] items-center justify-center rounded-2xl border border-dashed border-[#F3B489] bg-[#fffffa]/40 p-8 text-center">
-            <p className="text-sm font-bold text-[#A92B10]">공유 일정을 불러오지 못했습니다. 잠시 후 다시 시도해 주세요.</p>
+          <div className="flex min-h-[200px] items-center justify-center rounded-2xl border border-dashed border-[#C9D6CF] bg-[#FFFFFF]/40 p-8 text-center">
+            <p className="text-sm font-bold text-[#174A3A]">공유 일정을 불러오지 못했습니다. 잠시 후 다시 시도해 주세요.</p>
           </div>
         ) : publicPlans.length === 0 ? (
-          <div className="flex min-h-[200px] items-center justify-center rounded-2xl border border-dashed border-[#F3B489] bg-[#fffffa]/40 p-8 text-center">
+          <div className="flex min-h-[200px] items-center justify-center rounded-2xl border border-dashed border-[#C9D6CF] bg-[#FFFFFF]/40 p-8 text-center">
             <div className="max-w-md">
-              <p className="mb-2 text-base font-black text-[#33271E]">아직 공개된 일정이 없어요</p>
-              <p className="text-xs text-[#7A5A45]">내가 직접 짠 일정을 마이페이지에서 공개 처리하면 첫 주인공이 될 수 있습니다.</p>
+              <p className="mb-2 text-base font-black text-[#1D2421]">아직 공개된 일정이 없어요</p>
+              <p className="text-xs text-[#4F5A54]">내가 직접 짠 일정을 마이페이지에서 공개 처리하면 첫 주인공이 될 수 있습니다.</p>
             </div>
           </div>
         ) : (
@@ -289,30 +289,30 @@ export function RecommendationView({ onOpenDestinationOnMap }: RecommendationVie
                   key={plan.id}
                   type="button"
                   onClick={() => navigate(`/plans/${encodeURIComponent(plan.id)}`)}
-                  className="group flex flex-col justify-between overflow-hidden rounded-2xl border border-white/80 bg-white/50 p-6 text-left shadow-[0_8px_30px_rgb(0,0,0,0.03)] backdrop-blur-md transition-all duration-300 hover:-translate-y-1 hover:border-[#F36B12]/30 hover:bg-white/90 hover:shadow-[0_12px_40px_rgba(51,39,30,0.08)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#F36B12]"
+                  className="group flex flex-col justify-between overflow-hidden rounded-2xl border border-white/80 bg-white/50 p-6 text-left shadow-[0_8px_30px_rgb(0,0,0,0.03)] backdrop-blur-md transition-all duration-300 hover:-translate-y-1 hover:border-[#1F5F4A]/30 hover:bg-white/90 hover:shadow-[0_12px_40px_rgba(51,39,30,0.08)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#1F5F4A]"
                 >
                   <div>
                     <div className="mb-3 flex items-center justify-between gap-3">
-                      <span className="inline-block rounded-md bg-[#FFF2EA] px-2.5 py-0.5 text-[10px] font-black text-[#F36B12]">
+                      <span className="inline-block rounded-md bg-[#F2F5F3] px-2.5 py-0.5 text-[10px] font-black text-[#1F5F4A]">
                         {plan.durationLabel}
                       </span>
-                      <span className="text-[10px] font-bold text-[#7A5A45]">{plan.themeTag}</span>
+                      <span className="text-[10px] font-bold text-[#4F5A54]">{plan.themeTag}</span>
                     </div>
-                    <h3 className="truncate text-lg font-black text-[#33271E] transition-colors group-hover:text-[#F36B12]">
+                    <h3 className="truncate text-lg font-black text-[#1D2421] transition-colors group-hover:text-[#1F5F4A]">
                       {plan.title}
                     </h3>
-                    <p className="mt-1 truncate text-xs font-semibold text-[#7A5A45]">{plan.cityPair}</p>
-                    <p className="mt-3 line-clamp-3 break-keep text-xs font-medium leading-relaxed text-[#6E5A50]">
+                    <p className="mt-1 truncate text-xs font-semibold text-[#4F5A54]">{plan.cityPair}</p>
+                    <p className="mt-3 line-clamp-3 break-keep text-xs font-medium leading-relaxed text-[#5A635E]">
                       {plan.summary}
                     </p>
                   </div>
 
-                  <div className="mt-6 flex items-center justify-between border-t border-[#F4EBE3] pt-4">
-                    <span className="text-[11px] font-bold text-[#7A5A45]/80">
+                  <div className="mt-6 flex items-center justify-between border-t border-[#E6EAE7] pt-4">
+                    <span className="text-[11px] font-bold text-[#4F5A54]/80">
                       작성자: {plan.ownerId ? `${plan.ownerId.slice(0, 4)}***` : '여행자'}
                     </span>
-                    <div className="flex items-center gap-1.5 text-xs font-bold text-[#F36B12]">
-                      <Heart className={`size-3.5 ${plan.isLiked ? 'fill-[#F36B12]' : ''}`} />
+                    <div className="flex items-center gap-1.5 text-xs font-bold text-[#1F5F4A]">
+                      <Heart className={`size-3.5 ${plan.isLiked ? 'fill-[#1F5F4A]' : ''}`} />
                       <span>반응 {plan.likeCount ?? 0}</span>
                     </div>
                   </div>
@@ -329,13 +329,13 @@ export function RecommendationView({ onOpenDestinationOnMap }: RecommendationVie
                   aria-label="이전 게시 일정 페이지"
                   disabled={currentPublicPlansPage === 1}
                   onClick={() => setPublicPlansPage((page) => Math.max(1, page - 1))}
-                  className="inline-flex size-10 shrink-0 items-center justify-center rounded-full border border-[#F3B489] bg-[#fffffa] text-[#33271E] transition hover:border-[#F36B12] hover:bg-[#FFE0CA] disabled:cursor-not-allowed disabled:opacity-40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E]"
+                  className="inline-flex size-10 shrink-0 items-center justify-center rounded-full border border-[#C9D6CF] bg-[#FFFFFF] text-[#1D2421] transition hover:border-[#1F5F4A] hover:bg-[#DFE9E3] disabled:cursor-not-allowed disabled:opacity-40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421]"
                 >
                   <ChevronLeft aria-hidden="true" size={18} strokeWidth={2.5} />
                 </button>
                 <span
                   aria-live="polite"
-                  className="min-w-16 text-center text-sm font-black tabular-nums text-[#33271E]"
+                  className="min-w-16 text-center text-sm font-black tabular-nums text-[#1D2421]"
                 >
                   {currentPublicPlansPage} / {publicPlansPageCount}
                 </span>
@@ -346,7 +346,7 @@ export function RecommendationView({ onOpenDestinationOnMap }: RecommendationVie
                   onClick={() =>
                     setPublicPlansPage((page) => Math.min(publicPlansPageCount, page + 1))
                   }
-                  className="inline-flex size-10 shrink-0 items-center justify-center rounded-full border border-[#F3B489] bg-[#fffffa] text-[#33271E] transition hover:border-[#F36B12] hover:bg-[#FFE0CA] disabled:cursor-not-allowed disabled:opacity-40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E]"
+                  className="inline-flex size-10 shrink-0 items-center justify-center rounded-full border border-[#C9D6CF] bg-[#FFFFFF] text-[#1D2421] transition hover:border-[#1F5F4A] hover:bg-[#DFE9E3] disabled:cursor-not-allowed disabled:opacity-40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421]"
                 >
                   <ChevronRight aria-hidden="true" size={18} strokeWidth={2.5} />
                 </button>
@@ -379,16 +379,16 @@ function RankingListPanel({
   onOpenDestinationOnMap?: (destination: RecommendationDestinationTarget) => void
 }) {
   return (
-    <section className="rounded-[24px] border border-white/75 bg-[#fffffa]/62 p-4 shadow-[0_18px_44px_-38px_rgba(51,39,30,0.28)]">
+    <section className="rounded-[24px] border border-white/75 bg-[#FFFFFF]/62 p-4 shadow-[0_18px_44px_-38px_rgba(51,39,30,0.28)]">
       <div className="mb-4 flex items-start justify-between gap-3">
         <div>
           <div className="flex items-center gap-2">
-            <h3 className="text-lg font-black text-[#33271E]">{title}</h3>
-            <span className="rounded-full bg-[#FFF2EA] px-2.5 py-1 text-[11px] font-black text-[#A92B10]">
+            <h3 className="text-lg font-black text-[#1D2421]">{title}</h3>
+            <span className="rounded-full bg-[#F2F5F3] px-2.5 py-1 text-[11px] font-black text-[#174A3A]">
               {badge}
             </span>
           </div>
-          <p className="mt-1 break-keep text-xs font-semibold leading-5 text-[#7A5A45]">
+          <p className="mt-1 break-keep text-xs font-semibold leading-5 text-[#4F5A54]">
             {description}
           </p>
         </div>
@@ -405,10 +405,10 @@ function RankingListPanel({
                 role="tab"
                 aria-selected={isSelected}
                 onClick={() => onSelectAgeGroup(group.ageGroup)}
-                className={`min-h-8 rounded-full px-3 text-[11px] font-black transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#F36B12] ${
+                className={`min-h-8 rounded-full px-3 text-[11px] font-black transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#1F5F4A] ${
                   isSelected
                     ? 'bg-[#2F6F4E] text-white'
-                    : 'border border-white/70 bg-white/78 text-[#6E5A50] hover:bg-[#EFF8F1]'
+                    : 'border border-white/70 bg-white/78 text-[#5A635E] hover:bg-[#EFF8F1]'
                 }`}
               >
                 {group.label}
@@ -459,9 +459,9 @@ function RankingListItem({
         })
       }
       aria-label={`${destination.name} 여행지 찾아보기에서 보기`}
-      className="group flex min-h-[116px] w-full gap-3 rounded-[20px] border border-white/80 bg-white/70 p-3 text-left shadow-[0_12px_28px_-24px_rgba(51,39,30,0.36)] transition hover:-translate-y-0.5 hover:border-[#F3B489] hover:bg-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F36B12] max-sm:min-h-0"
+      className="group flex min-h-[116px] w-full gap-3 rounded-[20px] border border-white/80 bg-white/70 p-3 text-left shadow-[0_12px_28px_-24px_rgba(51,39,30,0.36)] transition hover:-translate-y-0.5 hover:border-[#C9D6CF] hover:bg-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F5F4A] max-sm:min-h-0"
     >
-      <div className="relative h-24 w-24 shrink-0 overflow-hidden rounded-[16px] bg-[#FFF2EA] max-sm:h-20 max-sm:w-20">
+      <div className="relative h-24 w-24 shrink-0 overflow-hidden rounded-[16px] bg-[#F2F5F3] max-sm:h-20 max-sm:w-20">
         {destination.imageUrl ? (
           <img
             src={destination.imageUrl}
@@ -470,12 +470,12 @@ function RankingListItem({
             loading="lazy"
           />
         ) : (
-          <div className="flex size-full flex-col items-center justify-center gap-1 text-[#A92B10]">
+          <div className="flex size-full flex-col items-center justify-center gap-1 text-[#174A3A]">
             <ImageIcon className="size-5" aria-hidden="true" />
             <span className="text-[10px] font-black">준비 중</span>
           </div>
         )}
-        <span className="absolute left-2 top-2 rounded-full bg-[#F36B12] px-2 py-0.5 text-[10px] font-black text-[#33271E] shadow-sm">
+        <span className="absolute left-2 top-2 rounded-full bg-[#1F5F4A] px-2 py-0.5 text-[10px] font-black text-white shadow-sm">
           Rank {rank}
         </span>
       </div>
@@ -483,20 +483,20 @@ function RankingListItem({
       <div className="min-w-0 flex-1 py-1">
         <div className="flex items-start justify-between gap-3">
           <div className="min-w-0">
-            <p className="truncate text-[11px] font-black text-[#A92B10]">
+            <p className="truncate text-[11px] font-black text-[#174A3A]">
               {locationLabel || '지역 집계'}
             </p>
-            <h4 className="mt-1 truncate text-base font-black text-[#33271E]">
+            <h4 className="mt-1 truncate text-base font-black text-[#1D2421]">
               {destination.name}
             </h4>
           </div>
           <div className="shrink-0 text-right max-sm:hidden">
-            <p className="text-sm font-black text-[#F36B12]">{destination.reactionCount}</p>
-            <p className="text-[10px] font-black text-[#7A5A45]">반응</p>
+            <p className="text-sm font-black text-[#1F5F4A]">{destination.reactionCount}</p>
+            <p className="text-[10px] font-black text-[#4F5A54]">반응</p>
           </div>
         </div>
 
-        <p className="mt-2 line-clamp-1 break-keep text-xs font-semibold leading-5 text-[#6E5A50]">
+        <p className="mt-2 line-clamp-1 break-keep text-xs font-semibold leading-5 text-[#5A635E]">
           {destination.summary || '여행자들이 저장하고 반응을 남긴 소도시입니다.'}
         </p>
 
@@ -504,7 +504,7 @@ function RankingListItem({
           {destination.themeLabels.slice(0, 2).map((theme) => (
             <span
               key={theme}
-              className="rounded-full border border-[#F4EBE3] bg-[#fffffa] px-2.5 py-1 text-[10px] font-black text-[#6E5A50]"
+              className="rounded-full border border-[#E6EAE7] bg-[#FFFFFF] px-2.5 py-1 text-[10px] font-black text-[#5A635E]"
             >
               {theme}
             </span>
@@ -512,7 +512,7 @@ function RankingListItem({
           <span className="rounded-full bg-[#EFF8F1] px-2.5 py-1 text-[10px] font-black text-[#2F6F4E]">
             일정 {destination.count}개
           </span>
-          <span className="hidden rounded-full bg-[#FFF2EA] px-2.5 py-1 text-[10px] font-black text-[#A92B10] max-sm:inline-flex">
+          <span className="hidden rounded-full bg-[#F2F5F3] px-2.5 py-1 text-[10px] font-black text-[#174A3A] max-sm:inline-flex">
             반응 {destination.reactionCount}개
           </span>
         </div>
@@ -523,13 +523,13 @@ function RankingListItem({
 
 function RankingEmptyItem({ rank }: { rank: number }) {
   return (
-    <div className="flex min-h-[116px] items-center gap-3 rounded-[20px] border border-dashed border-[#F3B489]/70 bg-[#fffffa]/35 p-3">
-      <div className="flex h-20 w-20 shrink-0 items-center justify-center rounded-[16px] bg-[#FFF2EA]">
+    <div className="flex min-h-[116px] items-center gap-3 rounded-[20px] border border-dashed border-[#C9D6CF]/70 bg-[#FFFFFF]/35 p-3">
+      <div className="flex h-20 w-20 shrink-0 items-center justify-center rounded-[16px] bg-[#F2F5F3]">
         <span className="text-[11px] font-black text-[#C07A50]">Rank {rank}</span>
       </div>
       <div>
-        <p className="text-sm font-black text-[#33271E]">아직 비어 있어요</p>
-        <p className="mt-1 break-keep text-xs font-semibold leading-5 text-[#7A5A45]">
+        <p className="text-sm font-black text-[#1D2421]">아직 비어 있어요</p>
+        <p className="mt-1 break-keep text-xs font-semibold leading-5 text-[#4F5A54]">
           일정에 반응이 쌓이면 이 순위가 채워집니다.
         </p>
       </div>
@@ -539,9 +539,9 @@ function RankingEmptyItem({ rank }: { rank: number }) {
 
 function RankingListSkeleton({ title }: { title: string }) {
   return (
-    <section className="rounded-[24px] border border-white/75 bg-[#fffffa]/62 p-4">
+    <section className="rounded-[24px] border border-white/75 bg-[#FFFFFF]/62 p-4">
       <div className="mb-4">
-        <div className="h-5 w-24 rounded-full bg-[#FFE0CA]" aria-hidden="true" />
+        <div className="h-5 w-24 rounded-full bg-[#DFE9E3]" aria-hidden="true" />
         <p className="sr-only">{title} 불러오는 중</p>
       </div>
       <div className="grid gap-3">
@@ -550,11 +550,11 @@ function RankingListSkeleton({ title }: { title: string }) {
             key={`${title}-loading-${index}`}
             className="flex min-h-[116px] animate-pulse gap-3 rounded-[20px] border border-white/80 bg-white/55 p-3"
           >
-            <div className="h-24 w-24 rounded-[16px] bg-[#FFE0CA]" />
+            <div className="h-24 w-24 rounded-[16px] bg-[#DFE9E3]" />
             <div className="flex-1 py-2">
-              <div className="h-3 w-20 rounded-full bg-[#F4EBE3]" />
-              <div className="mt-3 h-5 w-2/5 rounded-full bg-[#F4EBE3]" />
-              <div className="mt-3 h-3 w-3/4 rounded-full bg-[#F4EBE3]" />
+              <div className="h-3 w-20 rounded-full bg-[#E6EAE7]" />
+              <div className="mt-3 h-5 w-2/5 rounded-full bg-[#E6EAE7]" />
+              <div className="mt-3 h-3 w-3/4 rounded-full bg-[#E6EAE7]" />
             </div>
           </div>
         ))}

@@ -100,24 +100,24 @@ export function PlannerTimelineView({
       aria-busy="true"
       className="lovv-itinerary-panel flex h-full min-h-[680px] flex-col overflow-hidden rounded-[26px] border border-white/70 shadow-[0_24px_58px_-38px_rgba(33,46,33,0.24)] xl:min-h-0"
     >
-      <div className="shrink-0 border-b border-white/60 bg-[#FFF0E4]/60 px-6 py-6 backdrop-blur-md">
+      <div className="shrink-0 border-b border-white/60 bg-[#EEF3F0]/60 px-6 py-6 backdrop-blur-md">
         <div className="grid grid-cols-[1fr_auto] items-start gap-5 max-md:grid-cols-1">
           <div className="min-w-0">
-            <p className="text-sm font-semibold text-[#33271E]">AI가 맞춤 일정을 짜는 중…</p>
-            <h3 className="mt-2 break-keep text-2xl font-bold leading-8 text-[#33271E] max-sm:text-xl max-sm:leading-7">
+            <p className="text-sm font-semibold text-[#1D2421]">AI가 맞춤 일정을 짜는 중…</p>
+            <h3 className="mt-2 break-keep text-2xl font-bold leading-8 text-[#1D2421] max-sm:text-xl max-sm:leading-7">
               {planDestinationName ?? plannerCityContext?.cityName ?? (
                 <span
-                  className="inline-block h-7 w-40 rounded-md bg-[#F3B489]/40 align-middle"
+                  className="inline-block h-7 w-40 rounded-md bg-[#C9D6CF]/40 align-middle"
                   style={{ animation: 'lovv-pulse 1.6s ease-in-out infinite' }}
                   aria-label="추천 도시를 찾는 중"
                 />
               )}
             </h3>
-            <p className="mt-2 break-keep text-sm leading-6 text-[#33271E] max-sm:text-[13px]">
+            <p className="mt-2 break-keep text-sm leading-6 text-[#1D2421] max-sm:text-[13px]">
               고른 조건을 바탕으로 핵심 흐름을 정리하고 있어요.
             </p>
           </div>
-          <span className="inline-flex h-10 items-center justify-center rounded-full border border-white/40 bg-gradient-to-tr from-[#F36B12] to-[#FF8A2A] px-5 text-[12px] font-bold text-[#33271E] shadow-sm">
+          <span className="inline-flex h-10 items-center justify-center rounded-full border border-white/40 bg-gradient-to-tr from-[#1F5F4A] to-[#2F7A60] px-5 text-[12px] font-bold text-[#1D2421] shadow-sm">
             {Math.max(1, planDraft.dayCount)}일 구성
           </span>
         </div>
@@ -129,7 +129,7 @@ export function PlannerTimelineView({
           ].map((item, index) => (
             <span
               key={item}
-              className="inline-flex min-h-11 min-w-0 items-center rounded-[14px] border border-white/50 bg-[#fffffa]/80 px-4 py-2 break-keep text-sm font-bold leading-5 text-[#33271E] shadow-sm max-sm:text-[13px]"
+              className="inline-flex min-h-11 min-w-0 items-center rounded-[14px] border border-white/50 bg-[#FFFFFF]/80 px-4 py-2 break-keep text-sm font-bold leading-5 text-[#1D2421] shadow-sm max-sm:text-[13px]"
               style={{ animation: 'lovv-chip-in 0.34s ease-out both', animationDelay: `${index * 160}ms` }}
             >
               {item}
@@ -141,19 +141,19 @@ export function PlannerTimelineView({
       <div className="min-h-0 flex-1 overflow-y-auto px-6 py-6">
         <h4 className="sr-only break-keep max-sm:text-lg max-sm:leading-6">{currentPlanTitle}</h4>
 
-        <div className="mt-4 rounded-[16px] border border-white/40 bg-[#FFF8F6]/75 p-4 shadow-sm backdrop-blur-sm">
-          <p className="text-[12px] font-black uppercase tracking-[0.12em] text-[#A92B10]">핵심 추천 기준</p>
-          <div className="mt-2 h-4 w-full rounded-md bg-[#F3B489]/30" style={{ animation: 'lovv-pulse 1.6s ease-in-out infinite', animationDelay: '80ms' }} />
-          <div className="mt-1 h-4 w-3/4 rounded-md bg-[#F3B489]/30" style={{ animation: 'lovv-pulse 1.6s ease-in-out infinite', animationDelay: '160ms' }} />
+        <div className="mt-4 rounded-[16px] border border-white/40 bg-[#F7F8F7]/75 p-4 shadow-sm backdrop-blur-sm">
+          <p className="text-[12px] font-black tracking-normal text-[#174A3A]">핵심 추천 기준</p>
+          <div className="mt-2 h-4 w-full rounded-md bg-[#C9D6CF]/30" style={{ animation: 'lovv-pulse 1.6s ease-in-out infinite', animationDelay: '80ms' }} />
+          <div className="mt-1 h-4 w-3/4 rounded-md bg-[#C9D6CF]/30" style={{ animation: 'lovv-pulse 1.6s ease-in-out infinite', animationDelay: '160ms' }} />
         </div>
 
-        <section className="mt-6 rounded-[22px] border border-white/60 bg-[#FFF7F0]/82 p-5 shadow-[0_16px_34px_-28px_rgba(51,39,30,0.2)] backdrop-blur-sm">
+        <section className="mt-6 rounded-[22px] border border-white/60 bg-[#F6F8F7]/82 p-5 shadow-[0_16px_34px_-28px_rgba(51,39,30,0.2)] backdrop-blur-sm">
           <div className="flex flex-wrap items-center justify-between gap-3">
             <div>
-              <p className="text-[12px] font-black uppercase tracking-[0.14em] text-[#F36B12]">Summary</p>
-              <h5 className="mt-2 break-keep text-lg font-black leading-7 text-[#33271E]">일차별 핵심 흐름</h5>
+              <p className="text-[12px] font-black tracking-normal text-[#1F5F4A]">Summary</p>
+              <h5 className="mt-2 break-keep text-lg font-black leading-7 text-[#1D2421]">일차별 핵심 흐름</h5>
             </div>
-            <span className="rounded-full border border-white/60 bg-[#fffffa]/80 px-4 py-2 text-[12px] font-bold text-[#33271E] shadow-sm">
+            <span className="rounded-full border border-white/60 bg-[#FFFFFF]/80 px-4 py-2 text-[12px] font-bold text-[#1D2421] shadow-sm">
               {Math.max(1, planDraft.dayCount)}일 요약
             </span>
           </div>
@@ -162,17 +162,17 @@ export function PlannerTimelineView({
             {Array.from({ length: Math.max(1, planDraft.dayCount) }, (_, i) => i + 1).map((day) => (
               <li
                 key={day}
-                className="grid grid-cols-[42px_minmax(0,1fr)_auto] items-start gap-3 rounded-[16px] border border-white/40 bg-[#fffffa]/80 px-4 py-3 max-sm:grid-cols-[38px_minmax(0,1fr)] shadow-sm"
+                className="grid grid-cols-[42px_minmax(0,1fr)_auto] items-start gap-3 rounded-[16px] border border-white/40 bg-[#FFFFFF]/80 px-4 py-3 max-sm:grid-cols-[38px_minmax(0,1fr)] shadow-sm"
               >
-                <span className="flex size-9 items-center justify-center rounded-full bg-gradient-to-tr from-[#F36B12] to-[#FF8A2A] text-sm font-black text-[#33271E]">
+                <span className="flex size-9 items-center justify-center rounded-full bg-gradient-to-tr from-[#1F5F4A] to-[#2F7A60] text-sm font-black text-[#1D2421]">
                   {day}
                 </span>
                 <div className="min-w-0">
-                  <div className="h-4 w-32 rounded-md bg-[#F3B489]/40" style={{ animation: 'lovv-pulse 1.6s ease-in-out infinite', animationDelay: `${day * 100 + 50}ms` }} />
-                  <div className="mt-2 h-3 w-48 rounded-md bg-[#F3B489]/25" style={{ animation: 'lovv-pulse 1.6s ease-in-out infinite', animationDelay: `${day * 100 + 100}ms` }} />
+                  <div className="h-4 w-32 rounded-md bg-[#C9D6CF]/40" style={{ animation: 'lovv-pulse 1.6s ease-in-out infinite', animationDelay: `${day * 100 + 50}ms` }} />
+                  <div className="mt-2 h-3 w-48 rounded-md bg-[#C9D6CF]/25" style={{ animation: 'lovv-pulse 1.6s ease-in-out infinite', animationDelay: `${day * 100 + 100}ms` }} />
                 </div>
                 <span
-                  className="h-6 w-14 rounded-full bg-[#F3B489]/30 max-sm:col-start-2 max-sm:w-fit"
+                  className="h-6 w-14 rounded-full bg-[#C9D6CF]/30 max-sm:col-start-2 max-sm:w-fit"
                   style={{ animation: 'lovv-pulse 1.6s ease-in-out infinite', animationDelay: `${day * 100 + 150}ms` }}
                 />
               </li>
@@ -194,11 +194,11 @@ export function PlannerTimelineView({
         className="lovv-itinerary-panel flex h-full min-h-[680px] flex-col justify-between overflow-hidden rounded-[26px] border border-white/70 p-6 shadow-[0_24px_58px_-38px_rgba(33,46,33,0.24)] xl:min-h-0"
       >
         <div>
-          <p className="text-sm font-semibold text-[#33271E]">맞춤 일정 결과</p>
-          <h3 className="mt-2 break-keep text-2xl font-bold leading-8 text-[#33271E] max-sm:text-xl max-sm:leading-7">
+          <p className="text-sm font-semibold text-[#1D2421]">맞춤 일정 결과</p>
+          <h3 className="mt-2 break-keep text-2xl font-bold leading-8 text-[#1D2421] max-sm:text-xl max-sm:leading-7">
             아직 일정이 생성되지 않았어요
           </h3>
-          <p className="mt-3 break-keep text-sm leading-6 text-[#33271E] max-sm:text-[13px]">
+          <p className="mt-3 break-keep text-sm leading-6 text-[#1D2421] max-sm:text-[13px]">
             아래 조건을 고르면 일정이 표시됩니다.
           </p>
           <p className="sr-only">
@@ -209,9 +209,9 @@ export function PlannerTimelineView({
                 : '여행 기간을 고른 뒤 해당 소도시의 동선 단서를 기준으로 일정 초안이 여기에 표시됩니다.'}
           </p>
         </div>
-        <div className="mt-8 rounded-[18px] border border-white/45 bg-[#FFF0E4]/75 p-5 shadow-sm backdrop-blur-sm">
-          <p className="text-[12px] font-bold text-[#33271E]">다음 입력</p>
-          <p className="mt-2 break-keep text-sm leading-6 text-[#33271E] max-sm:text-[13px]">
+        <div className="mt-8 rounded-[18px] border border-white/45 bg-[#EEF3F0]/75 p-5 shadow-sm backdrop-blur-sm">
+          <p className="text-[12px] font-bold text-[#1D2421]">다음 입력</p>
+          <p className="mt-2 break-keep text-sm leading-6 text-[#1D2421] max-sm:text-[13px]">
             {shouldShowFestivalPrompt
               ? '축제 테마를 포함할지 먼저 골라주세요.'
               : shouldShowDurationPrompt
@@ -231,19 +231,19 @@ export function PlannerTimelineView({
       aria-labelledby="generated-plan-title"
       className="lovv-itinerary-panel flex h-full min-h-[680px] flex-col overflow-hidden rounded-[26px] border border-white/70 shadow-[0_24px_58px_-38px_rgba(33,46,33,0.24)] xl:min-h-0"
     >
-      <div className="shrink-0 border-b border-white/60 bg-[#FFF0E4]/60 px-6 py-6 backdrop-blur-md">
+      <div className="shrink-0 border-b border-white/60 bg-[#EEF3F0]/60 px-6 py-6 backdrop-blur-md">
         <div className="grid grid-cols-[1fr_auto] items-start gap-5 max-md:grid-cols-1">
           <div>
-            <p className="text-sm font-semibold text-[#33271E]">맞춤 일정 결과</p>
+            <p className="text-sm font-semibold text-[#1D2421]">맞춤 일정 결과</p>
             <h3
               id="generated-plan-title"
-              className="mt-2 break-keep text-2xl font-bold leading-8 text-[#33271E] max-sm:text-xl max-sm:leading-7"
+              className="mt-2 break-keep text-2xl font-bold leading-8 text-[#1D2421] max-sm:text-xl max-sm:leading-7"
             >
               {planDestinationName ?? '생성된 일정 요약'}
             </h3>
-            <p className="sr-only break-keep text-sm leading-6 text-[#33271E] max-sm:text-[13px]">챗봇에서 정리된 조건을 바탕으로, 핵심 흐름만 압축해서 보여줍니다.</p>
+            <p className="sr-only break-keep text-sm leading-6 text-[#1D2421] max-sm:text-[13px]">챗봇에서 정리된 조건을 바탕으로, 핵심 흐름만 압축해서 보여줍니다.</p>
           </div>
-          <span className="inline-flex h-10 items-center justify-center rounded-full border border-white/40 bg-gradient-to-tr from-[#F36B12] to-[#FF8A2A] px-5 text-[12px] font-bold text-[#33271E] shadow-sm">
+          <span className="inline-flex h-10 items-center justify-center rounded-full border border-white/40 bg-gradient-to-tr from-[#1F5F4A] to-[#2F7A60] px-5 text-[12px] font-bold text-[#1D2421] shadow-sm">
             {planDraft.dayCount}일 구성
           </span>
         </div>
@@ -259,7 +259,7 @@ export function PlannerTimelineView({
           ].filter((item): item is string => Boolean(item)).map((item) => (
             <span
               key={item}
-              className="inline-flex min-h-8 min-w-0 items-center rounded-full border border-white/50 bg-[#fffffa]/80 px-3 py-1 break-keep text-[12px] font-bold leading-4 text-[#33271E] shadow-sm"
+              className="inline-flex min-h-8 min-w-0 items-center rounded-full border border-white/50 bg-[#FFFFFF]/80 px-3 py-1 break-keep text-[12px] font-bold leading-4 text-[#1D2421] shadow-sm"
             >
               {item}
             </span>
@@ -279,29 +279,29 @@ export function PlannerTimelineView({
         <h4 className="sr-only break-keep max-sm:text-lg max-sm:leading-6">{currentPlanTitle}</h4>
         <span className="sr-only">총 {planDraft.stops.length}개 코스</span>
 
-        <details className="mt-2 rounded-[14px] border border-white/60 bg-[#FFF8F6]/85 px-4 py-3 shadow-sm backdrop-blur-sm">
-          <summary className="cursor-pointer text-[12px] font-black text-[#A92B10] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E]">
+        <details className="mt-2 rounded-[14px] border border-white/60 bg-[#F7F8F7]/85 px-4 py-3 shadow-sm backdrop-blur-sm">
+          <summary className="cursor-pointer text-[12px] font-black text-[#174A3A] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421]">
             추천 기준 보기
           </summary>
-          <p className="mt-2 break-keep text-sm font-semibold leading-6 text-[#33271E] max-sm:text-[13px]">
+          <p className="mt-2 break-keep text-sm font-semibold leading-6 text-[#1D2421] max-sm:text-[13px]">
             {planDraft.summary}
           </p>
         </details>
 
         <section
           aria-labelledby="generated-plan-summary-title"
-          className="mt-6 rounded-[22px] border border-white/60 bg-[#FFF7F0]/85 p-5 shadow-[0_16px_34px_-28px_rgba(51,39,30,0.2)] backdrop-blur-sm"
+          className="mt-6 rounded-[22px] border border-white/60 bg-[#F6F8F7]/85 p-5 shadow-[0_16px_34px_-28px_rgba(51,39,30,0.2)] backdrop-blur-sm"
         >
           <div className="flex flex-wrap items-center justify-between gap-3">
             <div>
               <h5
                 id="generated-plan-summary-title"
-                className="break-keep text-lg font-black leading-7 text-[#33271E]"
+                className="break-keep text-lg font-black leading-7 text-[#1D2421]"
               >
                 일차별 핵심 흐름
               </h5>
             </div>
-            <span className="rounded-full border border-white/60 bg-[#fffffa]/80 px-4 py-2 text-[12px] font-bold text-[#33271E] shadow-sm">
+            <span className="rounded-full border border-white/60 bg-[#FFFFFF]/80 px-4 py-2 text-[12px] font-bold text-[#1D2421] shadow-sm">
               {planDraft.dayCount}일 요약
             </span>
           </div>
@@ -310,25 +310,25 @@ export function PlannerTimelineView({
             {planDraft.days.map((day) => (
               <li
                 key={day.day}
-                className="grid grid-cols-[42px_minmax(0,1fr)_auto] items-start gap-3 rounded-[18px] border border-white/60 bg-[#fffffa]/88 px-4 py-3 shadow-sm transition hover:-translate-y-0.5 hover:border-[#F3B489]/70 hover:shadow-[0_16px_30px_-26px_rgba(51,39,30,0.24)] max-sm:grid-cols-[38px_minmax(0,1fr)]"
+                className="grid grid-cols-[42px_minmax(0,1fr)_auto] items-start gap-3 rounded-[18px] border border-white/60 bg-[#FFFFFF]/88 px-4 py-3 shadow-sm transition hover:-translate-y-0.5 hover:border-[#C9D6CF]/70 hover:shadow-[0_16px_30px_-26px_rgba(51,39,30,0.24)] max-sm:grid-cols-[38px_minmax(0,1fr)]"
               >
-                <span className="flex size-9 items-center justify-center rounded-full bg-gradient-to-tr from-[#F36B12] to-[#FF8A2A] text-sm font-black text-[#33271E]">
+                <span className="flex size-9 items-center justify-center rounded-full bg-gradient-to-tr from-[#1F5F4A] to-[#2F7A60] text-sm font-black text-[#1D2421]">
                   {day.day}
                 </span>
                 <div className="min-w-0">
-                  <p className="break-keep text-sm font-black leading-6 text-[#33271E]">
+                  <p className="break-keep text-sm font-black leading-6 text-[#1D2421]">
                     {day.title}
                   </p>
                   <details className="mt-1">
-                    <summary className="cursor-pointer text-[12px] font-bold leading-5 text-[#6E5A50] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E]">
+                    <summary className="cursor-pointer text-[12px] font-bold leading-5 text-[#5A635E] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421]">
                       흐름 보기
                     </summary>
-                    <p className="mt-1 break-keep text-[13px] font-semibold leading-5 text-[#6E5A50]">
+                    <p className="mt-1 break-keep text-[13px] font-semibold leading-5 text-[#5A635E]">
                       {day.summary}
                     </p>
                   </details>
                 </div>
-                <span className="rounded-full border border-white/60 bg-[#fffffa]/80 px-3 py-1 text-[12px] font-bold text-[#33271E] max-sm:col-start-2 max-sm:w-fit shadow-sm">
+                <span className="rounded-full border border-white/60 bg-[#FFFFFF]/80 px-3 py-1 text-[12px] font-bold text-[#1D2421] max-sm:col-start-2 max-sm:w-fit shadow-sm">
                   {day.stops.length}개 코스
                 </span>
               </li>
@@ -338,7 +338,7 @@ export function PlannerTimelineView({
           <button
             type="button"
             onClick={openPlanDetailView}
-            className="mt-5 inline-flex min-h-12 w-full items-center justify-center rounded-full border border-white/40 bg-gradient-to-tr from-[#F36B12] to-[#FF8A2A] px-5 text-sm font-black text-[#33271E] shadow-sm transition hover:scale-[1.01] hover:shadow-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E]"
+            className="mt-5 inline-flex min-h-12 w-full items-center justify-center rounded-full border border-white/40 bg-gradient-to-tr from-[#1F5F4A] to-[#2F7A60] px-5 text-sm font-black text-[#1D2421] shadow-sm transition hover:scale-[1.01] hover:shadow-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421]"
           >
             세부 일정 보기
           </button>
@@ -346,8 +346,8 @@ export function PlannerTimelineView({
 
         <div className="sr-only">
           {/* Feedback Card */}
-          <div className="mt-6 rounded-[20px] border border-white/50 bg-[#FFF7F0]/70 p-5 backdrop-blur-sm">
-            <p className="break-keep text-sm font-black text-[#33271E]">
+          <div className="mt-6 rounded-[20px] border border-white/50 bg-[#F6F8F7]/70 p-5 backdrop-blur-sm">
+            <p className="break-keep text-sm font-black text-[#1D2421]">
               {t('feedback.title')}
             </p>
             <div className="mt-3 grid grid-cols-2 gap-2 max-sm:grid-cols-1">
@@ -360,8 +360,8 @@ export function PlannerTimelineView({
                     onClick={() => handleChipClick(chip.id as ThemeId)}
                     className={`inline-flex min-h-10 items-center justify-center rounded-[8px] border px-3 text-[12px] font-bold transition focus-visible:outline focus-visible:outline-2 ${
                       isSelected
-                        ? 'border-[#F36B12] bg-[#FFE0CA] text-[#33271E] shadow-sm'
-                        : 'border-[#F3B489] bg-[#fffffa] text-[#33271E]/80 hover:bg-[#FFE0CA] shadow-sm'
+                        ? 'border-[#1F5F4A] bg-[#DFE9E3] text-[#1D2421] shadow-sm'
+                        : 'border-[#C9D6CF] bg-[#FFFFFF] text-[#1D2421]/80 hover:bg-[#DFE9E3] shadow-sm'
                     }`}
                   >
                     {chip.label}
@@ -373,16 +373,16 @@ export function PlannerTimelineView({
               <button
                 type="button"
                 onClick={handleNegativeClick}
-                className="inline-flex min-h-10 w-full items-center justify-center rounded-[8px] border border-gray-200 bg-[#fffffa] px-3 text-[12px] font-bold text-gray-500 hover:bg-gray-100 hover:text-gray-700 transition focus-visible:outline focus-visible:outline-2"
+                className="inline-flex min-h-10 w-full items-center justify-center rounded-[8px] border border-gray-200 bg-[#FFFFFF] px-3 text-[12px] font-bold text-gray-500 hover:bg-gray-100 hover:text-gray-700 transition focus-visible:outline focus-visible:outline-2"
               >
                 {t('feedback.chip_negative')}
               </button>
             </div>
-            <p className="mt-2 break-keep text-[10px] font-semibold leading-4 text-[#6E5A50]">
+            <p className="mt-2 break-keep text-[10px] font-semibold leading-4 text-[#5A635E]">
               {t('feedback.guide_note')}
             </p>
             {feedbackNotice && (
-              <p aria-live="polite" className="mt-2 text-[11px] font-bold text-[#A92B10]">
+              <p aria-live="polite" className="mt-2 text-[11px] font-bold text-[#174A3A]">
                 {feedbackNotice}
               </p>
             )}
@@ -393,10 +393,10 @@ export function PlannerTimelineView({
               type="button"
               aria-pressed={isCurrentPlanLiked}
               onClick={toggleGeneratedPlanLike}
-              className={`inline-flex min-h-12 items-center justify-center rounded-full border px-5 text-sm font-bold text-[#33271E] transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E] ${
+              className={`inline-flex min-h-12 items-center justify-center rounded-full border px-5 text-sm font-bold text-[#1D2421] transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421] ${
                 isCurrentPlanLiked
-                  ? 'border-white/40 bg-gradient-to-tr from-[#F36B12] to-[#FF8A2A] text-[#33271E] shadow-sm hover:scale-[1.01]'
-                  : 'border-white/60 bg-[#fffffa]/80 hover:border-[#F36B12] hover:bg-[#FFE0CA] shadow-sm hover:scale-[1.01]'
+                  ? 'border-white/40 bg-gradient-to-tr from-[#1F5F4A] to-[#2F7A60] text-[#1D2421] shadow-sm hover:scale-[1.01]'
+                  : 'border-white/60 bg-[#FFFFFF]/80 hover:border-[#1F5F4A] hover:bg-[#DFE9E3] shadow-sm hover:scale-[1.01]'
               }`}
             >
               {isCurrentPlanLiked ? '좋아요 취소' : '좋아요'}
@@ -405,14 +405,14 @@ export function PlannerTimelineView({
               type="button"
               onClick={isCurrentPlanSaved ? openMyPage : saveGeneratedPlan}
               disabled={isPlanSaving}
-              className={`inline-flex min-h-12 items-center justify-center rounded-full border border-white/40 bg-gradient-to-tr from-[#F36B12] to-[#FF8A2A] px-5 text-sm font-black text-[#33271E] shadow-sm transition hover:scale-[1.01] hover:shadow-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E] ${
+              className={`inline-flex min-h-12 items-center justify-center rounded-full border border-white/40 bg-gradient-to-tr from-[#1F5F4A] to-[#2F7A60] px-5 text-sm font-black text-[#1D2421] shadow-sm transition hover:scale-[1.01] hover:shadow-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421] ${
                 isPlanSaving
                   ? 'disabled:cursor-wait disabled:opacity-75'
                   : ''
               }`}
             >
               {isPlanSaving && (
-                <svg className="animate-spin -ml-1 mr-2 h-4 w-4 text-[#33271E]" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                <svg className="animate-spin -ml-1 mr-2 h-4 w-4 text-[#1D2421]" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
                   <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4"></circle>
                   <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
                 </svg>
@@ -422,14 +422,14 @@ export function PlannerTimelineView({
             <button
               type="button"
               onClick={() => resetPlannerFlow()}
-              className="inline-flex min-h-12 items-center justify-center rounded-full border border-white/60 bg-[#fffffa]/80 px-5 text-sm font-bold text-[#33271E] shadow-sm transition hover:border-[#F36B12] hover:bg-[#FFE0CA] hover:scale-[1.01] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E] max-md:col-span-1 md:col-span-2"
+              className="inline-flex min-h-12 items-center justify-center rounded-full border border-white/60 bg-[#FFFFFF]/80 px-5 text-sm font-bold text-[#1D2421] shadow-sm transition hover:border-[#1F5F4A] hover:bg-[#DFE9E3] hover:scale-[1.01] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421] max-md:col-span-1 md:col-span-2"
             >
               일정 다시짜기
             </button>
           </div>
 
           {savedPlanNotice ? (
-            <p aria-live="polite" className="mt-4 break-keep text-sm font-bold leading-6 text-[#33271E]">
+            <p aria-live="polite" className="mt-4 break-keep text-sm font-bold leading-6 text-[#1D2421]">
               {savedPlanNotice}
             </p>
           ) : null}

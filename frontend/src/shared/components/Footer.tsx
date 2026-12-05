@@ -21,36 +21,36 @@ export function Footer() {
       <div className="grid gap-6 rounded-[24px] border border-white/70 bg-white/20 px-8 py-6 shadow-[0_22px_56px_-32px_rgba(51,39,30,0.15)] backdrop-blur-xl md:grid-cols-[minmax(0,1fr)_auto] md:items-center">
         <div className="min-w-0">
           <div className="flex items-center gap-2">
-            <span className="text-xl font-black tracking-wider text-[#33271E]">Lovv</span>
+            <span className="text-xl font-black tracking-wider text-[#1D2421]">Lovv</span>
           </div>
-          <p className="mt-2.5 break-keep text-[11px] font-semibold leading-5 text-[#33271E]/60">
+          <p className="mt-2.5 break-keep text-[11px] font-semibold leading-5 text-[#1D2421]/60">
             {t('common.copyright')} {t('common.tagline')}
           </p>
         </div>
 
-        <nav aria-label="Lovv footer links" className="flex flex-wrap gap-x-6 gap-y-3 text-xs font-bold text-[#33271E]/90">
+        <nav aria-label="Lovv footer links" className="flex flex-wrap gap-x-6 gap-y-3 text-xs font-bold text-[#1D2421]/90">
           <button
             type="button"
             onClick={() => onOpenLegalNotice('terms')}
-            className="inline-flex items-center gap-1.5 rounded-full transition-colors hover:text-[#F36B12] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#33271E]"
+            className="inline-flex items-center gap-1.5 rounded-full transition-colors hover:text-[#1F5F4A] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1D2421]"
           >
-            <FileText className="size-3.5 text-[#33271E]/50" />
+            <FileText className="size-3.5 text-[#1D2421]/50" />
             {t('common.terms')}
           </button>
           <button
             type="button"
             onClick={() => onOpenLegalNotice('privacy')}
-            className="inline-flex items-center gap-1.5 rounded-full transition-colors hover:text-[#F36B12] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#33271E]"
+            className="inline-flex items-center gap-1.5 rounded-full transition-colors hover:text-[#1F5F4A] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1D2421]"
           >
-            <ShieldCheck className="size-3.5 text-[#33271E]/50" />
+            <ShieldCheck className="size-3.5 text-[#1D2421]/50" />
             {t('common.privacy')}
           </button>
           <button
             type="button"
             onClick={() => onOpenLegalNotice('contact')}
-            className="inline-flex items-center gap-1.5 rounded-full transition-colors hover:text-[#F36B12] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#33271E]"
+            className="inline-flex items-center gap-1.5 rounded-full transition-colors hover:text-[#1F5F4A] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1D2421]"
           >
-            <Mail className="size-3.5 text-[#33271E]/50" />
+            <Mail className="size-3.5 text-[#1D2421]/50" />
             {t('common.contact')}
           </button>
         </nav>

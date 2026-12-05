@@ -141,7 +141,7 @@ const addPlaceLookupValue = <T,>(
 const AttractionImageFallback = () => (
   <div
     aria-label="이미지 준비 중"
-    className="flex h-full w-full flex-col items-center justify-center gap-2 bg-[#FFF0E4]"
+    className="flex h-full w-full flex-col items-center justify-center gap-2 bg-[#EEF3F0]"
   >
     <svg
       xmlns="http://www.w3.org/2000/svg"
@@ -149,7 +149,7 @@ const AttractionImageFallback = () => (
       height="40"
       viewBox="0 0 24 24"
       fill="none"
-      stroke="#F3B489"
+      stroke="#C9D6CF"
       strokeWidth="1.5"
       strokeLinecap="round"
       strokeLinejoin="round"
@@ -159,7 +159,7 @@ const AttractionImageFallback = () => (
       <circle cx="8.5" cy="8.5" r="1.5" />
       <polyline points="21 15 16 10 5 21" />
     </svg>
-    <span className="text-[11px] font-bold text-[#F3B489]">이미지 준비 중</span>
+    <span className="text-[11px] font-bold text-[#C9D6CF]">이미지 준비 중</span>
   </div>
 )
 
@@ -189,8 +189,8 @@ const AttractionImage = ({ src, alt, fallbackSrc }: AttractionImageProps) => {
   return (
     <>
       {!isLoaded && (
-        <div className="flex h-full w-full animate-pulse items-center justify-center bg-[#FFF0E4]">
-          <span className="text-[11px] font-bold text-[#F3B489]">로딩 중…</span>
+        <div className="flex h-full w-full animate-pulse items-center justify-center bg-[#EEF3F0]">
+          <span className="text-[11px] font-bold text-[#C9D6CF]">로딩 중…</span>
         </div>
       )}
       <img
@@ -838,18 +838,18 @@ export function PlanDetailView({
           aria-live="polite"
           className="mx-auto min-h-dvh max-w-[1120px] px-16 pb-16 pt-28 max-lg:px-8 max-sm:px-5"
         >
-          <div className="rounded-[22px] border border-transparent bg-[#fffffa] p-8 shadow-[0_14px_36px_-24px_rgba(51,39,30,0.28)]">
+          <div className="rounded-[22px] border border-transparent bg-[#FFFFFF] p-8 shadow-[0_14px_36px_-24px_rgba(51,39,30,0.28)]">
             <span
               aria-hidden="true"
-              className="block size-9 animate-spin rounded-full border-4 border-[#F3B489]/45 border-t-[#F36B12]"
+              className="block size-9 animate-spin rounded-full border-4 border-[#C9D6CF]/45 border-t-[#1F5F4A]"
             />
-            <p className="mt-6 text-sm font-black uppercase tracking-[0.18em] text-[#F36B12]">
-              Plan detail
+            <p className="mt-6 text-sm font-black tracking-normal text-[#1F5F4A]">
+              일정
             </p>
-            <h1 className="mt-4 break-keep text-[36px] font-black leading-[46px] text-[#33271E] max-sm:text-[28px] max-sm:leading-9">
+            <h1 className="mt-4 break-keep text-[36px] font-black leading-[46px] text-[#1D2421] max-sm:text-[28px] max-sm:leading-9">
               일정 상세를 불러오고 있어요
             </h1>
-            <p className="mt-5 break-keep text-sm font-semibold leading-6 text-[#33271E]">
+            <p className="mt-5 break-keep text-sm font-semibold leading-6 text-[#1D2421]">
               잠시만 기다려 주세요.
             </p>
           </div>
@@ -860,17 +860,17 @@ export function PlanDetailView({
     if (!isPlannerReady) {
       return (
         <section className="mx-auto min-h-dvh max-w-[1120px] px-16 pb-16 pt-28 max-lg:px-8 max-sm:px-5">
-          <div className="rounded-[22px] border border-transparent bg-[#fffffa] p-8 shadow-[0_14px_36px_-24px_rgba(51,39,30,0.28)]">
-            <p className="text-sm font-black uppercase tracking-[0.18em] text-[#F36B12]">
-              Plan detail
+          <div className="rounded-[22px] border border-transparent bg-[#FFFFFF] p-8 shadow-[0_14px_36px_-24px_rgba(51,39,30,0.28)]">
+            <p className="text-sm font-black tracking-normal text-[#1F5F4A]">
+              일정
             </p>
             <h1
               id="plan-detail-title"
-              className="mt-4 break-keep text-[36px] font-black leading-[46px] text-[#33271E] max-sm:text-[28px] max-sm:leading-9"
+              className="mt-4 break-keep text-[36px] font-black leading-[46px] text-[#1D2421] max-sm:text-[28px] max-sm:leading-9"
             >
               세부 일정 상세
             </h1>
-            <p className="mt-5 break-keep text-sm font-semibold leading-6 text-[#33271E]">
+            <p className="mt-5 break-keep text-sm font-semibold leading-6 text-[#1D2421]">
               {shouldAskFestivalTheme
                 ? '아직 확정된 일정 초안이 없어요. 챗봇에서 축제 포함 여부와 여행 기간을 먼저 골라주세요.'
                 : '아직 확정된 일정 초안이 없어요. 챗봇에서 여행 기간을 먼저 골라주세요.'}
@@ -878,7 +878,7 @@ export function PlanDetailView({
             <button
               type="button"
               onClick={returnToChatWorkspace}
-              className="mt-7 inline-flex min-h-11 items-center justify-center rounded-full border border-[#A92B10] bg-[#F36B12] px-5 text-sm font-black text-[#33271E] transition hover:bg-[#FF8A2A] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E]"
+              className="mt-7 inline-flex min-h-11 items-center justify-center rounded-full border border-[#174A3A] bg-[#1F5F4A] px-5 text-sm font-black text-white transition hover:bg-[#2F7A60] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421]"
             >
               채팅으로 돌아가기
             </button>
@@ -1275,14 +1275,14 @@ export function PlanDetailView({
           }}
           onDragOver={(e) => {
             e.preventDefault()
-            e.currentTarget.classList.add('border-[#F36B12]', 'bg-[#FFF0E4]')
+            e.currentTarget.classList.add('border-[#1F5F4A]', 'bg-[#EEF3F0]')
           }}
           onDragLeave={(e) => {
-            e.currentTarget.classList.remove('border-[#F36B12]', 'bg-[#FFF0E4]')
+            e.currentTarget.classList.remove('border-[#1F5F4A]', 'bg-[#EEF3F0]')
           }}
           onDrop={(e) => {
             e.preventDefault()
-            e.currentTarget.classList.remove('border-[#F36B12]', 'bg-[#FFF0E4]')
+            e.currentTarget.classList.remove('border-[#1F5F4A]', 'bg-[#EEF3F0]')
             try {
               const data = e.dataTransfer.getData('text/plain')
               if (!data) return
@@ -1299,14 +1299,14 @@ export function PlanDetailView({
               ? `${selectedWishlistRestaurant.placeName}을(를) ${dropIndex + 1}번째 위치에 추가`
               : `${dropIndex + 1}번째 위치에 맛집 드롭 또는 선택 후 추가`
           }
-          className={`my-3 flex min-h-14 w-full items-center justify-center rounded-[16px] border border-dashed px-4 text-center transition-all duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E] ${
+          className={`my-3 flex min-h-14 w-full items-center justify-center rounded-[16px] border border-dashed px-4 text-center transition-all duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421] ${
             isDragging || selectedWishlistRestaurant
-              ? 'border-[#F36B12] bg-[#FFF0E4] shadow-[0_12px_28px_-24px_rgba(51,39,30,0.3)]'
-              : 'border-[#F3B489]/55 bg-[#fffffa]/70'
+              ? 'border-[#1F5F4A] bg-[#EEF3F0] shadow-[0_12px_28px_-24px_rgba(51,39,30,0.3)]'
+              : 'border-[#C9D6CF]/55 bg-[#FFFFFF]/70'
           }`}
         >
           <span
-            className={`break-keep text-[12px] font-black text-[#A92B10] transition-opacity duration-200 ${
+            className={`break-keep text-[12px] font-black text-[#174A3A] transition-opacity duration-200 ${
               isDragging || selectedWishlistRestaurant ? 'opacity-100' : 'opacity-70'
             }`}
           >
@@ -1375,7 +1375,7 @@ export function PlanDetailView({
         <div
           role="region"
           aria-labelledby="plan-detail-title"
-          className="rounded-[24px] border border-transparent bg-[#fffffa] shadow-[0_18px_48px_-32px_rgba(51,39,30,0.35)]"
+          className="rounded-[24px] border border-transparent bg-[#FFFFFF] shadow-[0_18px_48px_-32px_rgba(51,39,30,0.35)]"
         >
           {planHeroImageUrl && (
             <div className="relative h-52 w-full overflow-hidden max-sm:h-36">
@@ -1384,24 +1384,24 @@ export function PlanDetailView({
                 alt={currentPlanTitle}
                 className="h-full w-full object-cover"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#33271E]/40 to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#1D2421]/40 to-transparent" />
             </div>
           )}
-          <div className="bg-[#FFF0E4] px-8 py-7 max-sm:px-5">
+          <div className="bg-[#EEF3F0] px-8 py-7 max-sm:px-5">
             <div className="grid grid-cols-[1fr_auto] items-start gap-5 max-md:grid-cols-1">
               <div className="min-w-0">
-                <p className="text-sm font-black uppercase tracking-[0.18em] text-[#F36B12]">
-                  Plan detail
+                <p className="text-sm font-black tracking-normal text-[#1F5F4A]">
+                  일정
                 </p>
                 {destinationName ? (
                   <>
                     <h1
                       id="plan-detail-title"
-                      className="mt-4 break-keep text-[34px] font-black leading-[44px] text-[#33271E] max-sm:text-[28px] max-sm:leading-9"
+                      className="mt-4 break-keep text-[34px] font-black leading-[44px] text-[#1D2421] max-sm:text-[28px] max-sm:leading-9"
                     >
                       {destinationName}
                     </h1>
-                    <h2 className="mt-2 break-keep text-xl font-bold leading-8 text-[#33271E]/70 max-sm:text-lg">
+                    <h2 className="mt-2 break-keep text-xl font-bold leading-8 text-[#1D2421]/70 max-sm:text-lg">
                       {planHeroSubtitle}
                     </h2>
                   </>
@@ -1409,16 +1409,16 @@ export function PlanDetailView({
                   <>
                     <h1
                       id="plan-detail-title"
-                      className="mt-4 break-keep text-[34px] font-black leading-[44px] text-[#33271E] max-sm:text-[28px] max-sm:leading-9"
+                      className="mt-4 break-keep text-[34px] font-black leading-[44px] text-[#1D2421] max-sm:text-[28px] max-sm:leading-9"
                     >
                       세부 일정 상세
                     </h1>
-                    <h2 className="mt-3 break-keep text-[30px] font-black leading-10 text-[#33271E] max-sm:text-2xl max-sm:leading-8">
+                    <h2 className="mt-3 break-keep text-[30px] font-black leading-10 text-[#1D2421] max-sm:text-2xl max-sm:leading-8">
                       {currentPlanTitle}
                     </h2>
                   </>
                 )}
-                <p className="mt-3 line-clamp-2 max-w-[760px] break-keep text-sm font-semibold leading-6 text-[#33271E]">
+                <p className="mt-3 line-clamp-2 max-w-[760px] break-keep text-sm font-semibold leading-6 text-[#1D2421]">
                   {planDraft.summary}
                 </p>
               </div>
@@ -1431,7 +1431,7 @@ export function PlanDetailView({
                 ].filter((item): item is string => Boolean(item)).map((item) => (
                   <span
                     key={item}
-                    className="inline-flex min-h-9 items-center rounded-full bg-[#fffffa] px-4 py-1 text-[12px] font-black leading-4 text-[#33271E]"
+                    className="inline-flex min-h-9 items-center rounded-full bg-[#FFFFFF] px-4 py-1 text-[12px] font-black leading-4 text-[#1D2421]"
                   >
                     {item}
                   </span>
@@ -1444,8 +1444,8 @@ export function PlanDetailView({
             {/* Left Column: Timeline Flow */}
             <div className="min-w-0">
               <div className="flex flex-wrap items-center justify-between gap-3">
-                <p className="text-sm font-black text-[#33271E]">일차별 일정</p>
-                <span className="rounded-full border border-[#A92B10] bg-[#F36B12] px-4 py-2 text-[12px] font-black text-[#33271E]">
+                <p className="text-sm font-black text-[#1D2421]">일차별 일정</p>
+                <span className="rounded-full border border-[#174A3A] bg-[#1F5F4A] px-4 py-2 text-[12px] font-black text-white">
                   {planDraft.dayCount}일 구성
                 </span>
               </div>
@@ -1461,10 +1461,10 @@ export function PlanDetailView({
                       aria-selected={isActive}
                       aria-controls={`day-panel-${day.day}`}
                       onClick={() => setActiveDayIndex(index)}
-                      className={`inline-flex min-h-10 items-center rounded-full px-5 text-sm font-black transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E] ${
+                      className={`inline-flex min-h-10 items-center rounded-full px-5 text-sm font-black transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421] ${
                         isActive
-                          ? 'border border-[#A92B10] bg-[#F36B12] text-[#33271E]'
-                          : 'border border-[#F3B489] bg-[#fffffa] text-[#33271E] hover:border-[#F36B12] hover:bg-[#FFE0CA]'
+                          ? 'border border-[#174A3A] bg-[#1F5F4A] text-white'
+                          : 'border border-[#C9D6CF] bg-[#FFFFFF] text-[#1D2421] hover:border-[#1F5F4A] hover:bg-[#DFE9E3]'
                       }`}
                     >
                       {dayTabLabel(day.day)}
@@ -1480,32 +1480,32 @@ export function PlanDetailView({
                   aria-labelledby={`day-tab-${activeDay.day}`}
                   className="mt-6"
                 >
-                  <div className="flex flex-wrap items-start justify-between gap-3 rounded-[18px] bg-[#FFF7F0] px-5 py-4">
+                  <div className="flex flex-wrap items-start justify-between gap-3 rounded-[18px] bg-[#F6F8F7] px-5 py-4">
                     <div className="min-w-0">
                       <h3
                         id={`plan-detail-day-heading-${activeDay.day}`}
-                        className="break-keep text-lg font-black leading-7 text-[#33271E]"
+                        className="break-keep text-lg font-black leading-7 text-[#1D2421]"
                       >
                         {activeDay.title}
                       </h3>
                       <details className="mt-1">
-                        <summary className="cursor-pointer text-[12px] font-bold leading-5 text-[#6E5A50] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E]">
+                        <summary className="cursor-pointer text-[12px] font-bold leading-5 text-[#5A635E] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421]">
                           일차 흐름 보기
                         </summary>
-                        <p className="mt-1 break-keep text-sm font-semibold leading-6 text-[#33271E]/75">
+                        <p className="mt-1 break-keep text-sm font-semibold leading-6 text-[#1D2421]/75">
                           {activeDay.summary}
                         </p>
                       </details>
                     </div>
                     <div className="flex flex-wrap justify-end gap-2">
-                      <span className="inline-flex min-h-8 items-center rounded-full bg-[#fffffa] px-3 py-1 text-[12px] font-black leading-4 text-[#33271E]">
+                      <span className="inline-flex min-h-8 items-center rounded-full bg-[#FFFFFF] px-3 py-1 text-[12px] font-black leading-4 text-[#1D2421]">
                         {activeDay.stops.length}개 코스
                       </span>
                       {canEditPlan ? (
                         <button
                           type="button"
                           onClick={() => openDayReplacementConfirmation(activeDay.day)}
-                          className="inline-flex min-h-8 items-center rounded-full border border-[#F3B489] bg-[#fffffa] px-3 py-1 text-[12px] font-black leading-4 text-[#A92B10] transition hover:border-[#F36B12] hover:bg-[#FFE0CA] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E]"
+                          className="inline-flex min-h-8 items-center rounded-full border border-[#C9D6CF] bg-[#FFFFFF] px-3 py-1 text-[12px] font-black leading-4 text-[#174A3A] transition hover:border-[#1F5F4A] hover:bg-[#DFE9E3] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421]"
                         >
                           이 일차 바꾸기
                         </button>
@@ -1517,14 +1517,14 @@ export function PlanDetailView({
                     <div
                       role="status"
                       aria-live="polite"
-                      className="mt-4 rounded-[18px] border border-[#F3B489] bg-[#fffffa] p-5 shadow-[0_16px_32px_-28px_rgba(51,39,30,0.25)]"
+                      className="mt-4 rounded-[18px] border border-[#C9D6CF] bg-[#FFFFFF] p-5 shadow-[0_16px_32px_-28px_rgba(51,39,30,0.25)]"
                     >
                       {pendingEdit.kind === 'day-confirm' ? (
                         <>
-                          <p className="text-sm font-black text-[#33271E]">
+                          <p className="text-sm font-black text-[#1D2421]">
                             {pendingEdit.dayNumber}일차 전체를 바꿀까요, 특정 시간대만 바꿀까요?
                           </p>
-                          <p className="mt-2 break-keep text-[13px] font-semibold leading-6 text-[#6E5A50]">
+                          <p className="mt-2 break-keep text-[13px] font-semibold leading-6 text-[#5A635E]">
                             전체 일정은 건드리지 않고 선택한 일차만 수정합니다.
                           </p>
                           <div className="mt-4 flex flex-wrap gap-2">
@@ -1532,7 +1532,7 @@ export function PlanDetailView({
                               type="button"
                               onClick={() => requestDayReplacementCandidate(pendingEdit.dayNumber)}
                               disabled={pendingModificationRequest?.kind === 'day' && pendingModificationRequest.dayNumber === pendingEdit.dayNumber}
-                              className="inline-flex min-h-10 items-center rounded-full border border-[#A92B10] bg-[#F36B12] px-4 text-[12px] font-black text-[#33271E] transition hover:bg-[#FF8A2A] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E]"
+                              className="inline-flex min-h-10 items-center rounded-full border border-[#174A3A] bg-[#1F5F4A] px-4 text-[12px] font-black text-white transition hover:bg-[#2F7A60] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421]"
                             >
                               {pendingModificationRequest?.kind === 'day' && pendingModificationRequest.dayNumber === pendingEdit.dayNumber
                                 ? '에이전트 확인 중'
@@ -1556,7 +1556,7 @@ export function PlanDetailView({
                                       pendingModificationRequest.dayNumber === activeDay.day &&
                                       pendingModificationRequest.stopIndex === stopIndex
                                     }
-                                    className="inline-flex min-h-10 items-center rounded-full border border-[#F3B489] bg-[#FFF8F6] px-4 text-[12px] font-black text-[#33271E] transition hover:border-[#F36B12] hover:bg-[#FFE0CA] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E]"
+                                    className="inline-flex min-h-10 items-center rounded-full border border-[#C9D6CF] bg-[#F7F8F7] px-4 text-[12px] font-black text-[#1D2421] transition hover:border-[#1F5F4A] hover:bg-[#DFE9E3] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421]"
                                   >
                                     {pendingModificationRequest?.kind === 'stop' &&
                                     pendingModificationRequest.dayNumber === activeDay.day &&
@@ -1569,7 +1569,7 @@ export function PlanDetailView({
                             <button
                               type="button"
                               onClick={() => setPendingEdit(null)}
-                              className="inline-flex min-h-10 items-center rounded-full border border-[#F3B489] bg-[#fffffa] px-4 text-[12px] font-black text-[#6E5A50] transition hover:border-[#F36B12] hover:bg-[#FFE0CA] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E]"
+                              className="inline-flex min-h-10 items-center rounded-full border border-[#C9D6CF] bg-[#FFFFFF] px-4 text-[12px] font-black text-[#5A635E] transition hover:border-[#1F5F4A] hover:bg-[#DFE9E3] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421]"
                             >
                               취소
                             </button>
@@ -1577,14 +1577,14 @@ export function PlanDetailView({
                         </>
                       ) : (
                         <>
-                          <p className="text-sm font-black text-[#33271E]">
+                          <p className="text-sm font-black text-[#1D2421]">
                             {pendingEdit.dayNumber}일차만 대체 일정으로 바꿀까요?
                           </p>
-                          <div className="mt-3 rounded-[14px] bg-[#FFF0E4] px-4 py-3">
-                            <p className="break-keep text-sm font-black leading-6 text-[#33271E]">
+                          <div className="mt-3 rounded-[14px] bg-[#EEF3F0] px-4 py-3">
+                            <p className="break-keep text-sm font-black leading-6 text-[#1D2421]">
                               {pendingEdit.candidate.title}
                             </p>
-                            <p className="mt-1 break-keep text-[13px] font-semibold leading-6 text-[#6E5A50]">
+                            <p className="mt-1 break-keep text-[13px] font-semibold leading-6 text-[#5A635E]">
                               {pendingEdit.candidate.summary}
                             </p>
                           </div>
@@ -1592,14 +1592,14 @@ export function PlanDetailView({
                             <button
                               type="button"
                               onClick={applyPendingEdit}
-                              className="inline-flex min-h-10 items-center rounded-full border border-[#A92B10] bg-[#F36B12] px-4 text-[12px] font-black text-[#33271E] transition hover:bg-[#FF8A2A] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E]"
+                              className="inline-flex min-h-10 items-center rounded-full border border-[#174A3A] bg-[#1F5F4A] px-4 text-[12px] font-black text-white transition hover:bg-[#2F7A60] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421]"
                             >
                               이 후보로 변경
                             </button>
                             <button
                               type="button"
                               onClick={() => setPendingEdit(null)}
-                              className="inline-flex min-h-10 items-center rounded-full border border-[#F3B489] bg-[#fffffa] px-4 text-[12px] font-black text-[#6E5A50] transition hover:border-[#F36B12] hover:bg-[#FFE0CA] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E]"
+                              className="inline-flex min-h-10 items-center rounded-full border border-[#C9D6CF] bg-[#FFFFFF] px-4 text-[12px] font-black text-[#5A635E] transition hover:border-[#1F5F4A] hover:bg-[#DFE9E3] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421]"
                             >
                               취소
                             </button>
@@ -1674,7 +1674,7 @@ export function PlanDetailView({
                         >
                           <div
                             className={`space-y-3 p-2 rounded-[22px] transition-all duration-200 ${
-                              isStopActive ? 'ring-2 ring-[#F36B12]/40 bg-[#FFF7F0]/40 shadow-sm' : ''
+                              isStopActive ? 'ring-2 ring-[#1F5F4A]/40 bg-[#F6F8F7]/40 shadow-sm' : ''
                             } ${
                               draggingStopKey === stopDragKey ? 'opacity-65' : ''
                             }`}
@@ -1682,19 +1682,19 @@ export function PlanDetailView({
                           >
                             <article className="grid grid-cols-[42px_minmax(0,1fr)] gap-4">
                               <div className="flex flex-col items-center">
-                                <span className="flex size-10 items-center justify-center rounded-full bg-[#F36B12] text-sm font-black text-[#33271E] shadow-[0_8px_18px_-14px_rgba(51,39,30,0.5)]">
+                                <span className="flex size-10 items-center justify-center rounded-full bg-[#1F5F4A] text-sm font-black text-white shadow-[0_8px_18px_-14px_rgba(51,39,30,0.5)]">
                                   {index + 1}
                                 </span>
                                 {!isLastVisibleStop ? (
-                                  <span className="mt-2 h-full min-h-8 w-px bg-[#F3B489]/45" />
+                                  <span className="mt-2 h-full min-h-8 w-px bg-[#C9D6CF]/45" />
                                 ) : null}
                               </div>
-                              <div className="relative min-w-0 overflow-hidden rounded-[20px] border border-transparent bg-[#FFF0E4]">
+                              <div className="relative min-w-0 overflow-hidden rounded-[20px] border border-transparent bg-[#EEF3F0]">
                                 <button
                                   type="button"
                                   onClick={() => toggleStopCollapse(activeDay.day, index)}
                                   aria-label={`${item.title} ${isStopCollapsed ? '이미지와 설명 펼치기' : '이미지와 설명 접기'}`}
-                                  className="absolute right-3 top-3 z-10 inline-flex min-h-8 items-center rounded-full border border-white/70 bg-[#fffffa]/90 px-3 py-1 text-[12px] font-black leading-4 text-[#33271E] shadow-sm backdrop-blur-sm transition hover:border-[#F36B12] hover:bg-[#FFE0CA] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E]"
+                                  className="absolute right-3 top-3 z-10 inline-flex min-h-8 items-center rounded-full border border-white/70 bg-[#FFFFFF]/90 px-3 py-1 text-[12px] font-black leading-4 text-[#1D2421] shadow-sm backdrop-blur-sm transition hover:border-[#1F5F4A] hover:bg-[#DFE9E3] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421]"
                                 >
                                   {isStopCollapsed ? '펼치기 ▼' : '접기 ▲'}
                                 </button>
@@ -1710,15 +1710,15 @@ export function PlanDetailView({
                                 )}
 
                                 <div className="p-5">
-                                  <h4 className="pr-20 break-keep text-xl font-black leading-8 text-[#33271E] max-sm:text-lg max-sm:leading-7">
+                                  <h4 className="pr-20 break-keep text-xl font-black leading-8 text-[#1D2421] max-sm:text-lg max-sm:leading-7">
                                     {item.title}
                                   </h4>
                                   <div className="mt-3 flex flex-wrap items-center gap-2">
-                                    <span className="rounded-full bg-[#fffffa] px-3 py-1 text-[12px] font-black leading-4 text-[#33271E]">
+                                    <span className="rounded-full bg-[#FFFFFF] px-3 py-1 text-[12px] font-black leading-4 text-[#1D2421]">
                                       {displayTime}
                                     </span>
                                     {!isLastVisibleStop ? (
-                                      <span className="rounded-full bg-[#fffffa] px-3 py-1 text-[12px] font-bold leading-4 text-[#33271E]">
+                                      <span className="rounded-full bg-[#FFFFFF] px-3 py-1 text-[12px] font-bold leading-4 text-[#1D2421]">
                                         다음 장소까지 {item.move}
                                       </span>
                                     ) : null}
@@ -1742,7 +1742,7 @@ export function PlanDetailView({
                                           pendingModificationRequest.dayNumber === activeDay.day &&
                                           pendingModificationRequest.stopIndex === stopIndex
                                         }
-                                        className="inline-flex min-h-8 items-center justify-center rounded-full border border-[#F3B489] bg-[#fffffa] px-3 py-1 text-center text-[12px] font-black leading-4 text-[#A92B10] transition hover:border-[#F36B12] hover:bg-[#FFE0CA] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E]"
+                                        className="inline-flex min-h-8 items-center justify-center rounded-full border border-[#C9D6CF] bg-[#FFFFFF] px-3 py-1 text-center text-[12px] font-black leading-4 text-[#174A3A] transition hover:border-[#1F5F4A] hover:bg-[#DFE9E3] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421]"
                                       >
                                         {wishlistRestaurantId
                                           ? '제거'
@@ -1756,12 +1756,12 @@ export function PlanDetailView({
                                   </div>
                                   {!isStopCollapsed && (
                                     <>
-                                      <p className="mt-3 line-clamp-2 break-keep text-sm font-semibold leading-6 text-[#33271E]">
+                                      <p className="mt-3 line-clamp-2 break-keep text-sm font-semibold leading-6 text-[#1D2421]">
                                         {item.body}
                                       </p>
-                                      <details className="mt-3 rounded-[14px] border border-transparent bg-[#fffffa] px-4 py-3">
-                                        <summary className="cursor-pointer text-[12px] font-black text-[#A92B10] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E]">추천 이유</summary>
-                                        <p className="mt-1 break-keep text-sm font-semibold leading-6 text-[#33271E]">
+                                      <details className="mt-3 rounded-[14px] border border-transparent bg-[#FFFFFF] px-4 py-3">
+                                        <summary className="cursor-pointer text-[12px] font-black text-[#174A3A] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421]">추천 이유</summary>
+                                        <p className="mt-1 break-keep text-sm font-semibold leading-6 text-[#1D2421]">
                                           {item.reason}
                                         </p>
                                       </details>
@@ -1784,11 +1784,11 @@ export function PlanDetailView({
             {/* Right Column: actions stay at the top of the detail card; map and wishlist are sticky inside the card. */}
             <div className="flex min-w-0 flex-col gap-5">
               {/* Itinerary Actions Panel */}
-              <aside className="shrink-0 rounded-[20px] border border-transparent bg-[#FFF0E4] p-5 shadow-[0_16px_42px_-30px_rgba(51,39,30,0.22)] lg:max-h-[34dvh] lg:overflow-y-auto">
-                <p className="text-sm font-black text-[#33271E]">
+              <aside className="shrink-0 rounded-[20px] border border-transparent bg-[#EEF3F0] p-5 shadow-[0_16px_42px_-30px_rgba(51,39,30,0.22)] lg:max-h-[34dvh] lg:overflow-y-auto">
+                <p className="text-sm font-black text-[#1D2421]">
                   {canUseSavedPlanActions ? '일정 액션' : isReadOnly ? '공유 일정 담기' : '일정 저장'}
                 </p>
-                <p className="mt-2 break-keep text-sm font-semibold leading-6 text-[#33271E]/80">
+                <p className="mt-2 break-keep text-sm font-semibold leading-6 text-[#1D2421]/80">
                   {canUseSavedPlanActions
                     ? '저장된 일정에 반응을 남기고 공유 설정을 관리할 수 있습니다.'
                     : isReadOnly
@@ -1796,8 +1796,8 @@ export function PlanDetailView({
                       : '마이페이지에 저장하고 일정을 다시 볼 수 있습니다.'}
                 </p>
                 {canUseSavedPlanActions ? (
-                  <div className="mt-5 rounded-[14px] border border-transparent bg-[#fffffa] p-4">
-                    <p className="break-keep text-sm font-black text-[#33271E]">
+                  <div className="mt-5 rounded-[14px] border border-transparent bg-[#FFFFFF] p-4">
+                    <p className="break-keep text-sm font-black text-[#1D2421]">
                       {t('feedback.title')}
                     </p>
                     <div className="mt-3 grid grid-cols-2 gap-2">
@@ -1810,8 +1810,8 @@ export function PlanDetailView({
                             onClick={() => handleChipClick(chip.id as ThemeId)}
                             className={`inline-flex min-h-10 items-center justify-center rounded-[8px] border px-3 text-[12px] font-bold transition focus-visible:outline focus-visible:outline-2 ${
                               isSelected
-                                ? 'border-[#F36B12] bg-[#FFE0CA] text-[#33271E]'
-                                : 'border-[#F3B489] bg-[#fffffa] text-[#33271E]/80 hover:bg-[#FFE0CA]'
+                                ? 'border-[#1F5F4A] bg-[#DFE9E3] text-[#1D2421]'
+                                : 'border-[#C9D6CF] bg-[#FFFFFF] text-[#1D2421]/80 hover:bg-[#DFE9E3]'
                             }`}
                           >
                             {chip.label}
@@ -1823,16 +1823,16 @@ export function PlanDetailView({
                       <button
                         type="button"
                         onClick={handleNegativeClick}
-                        className="inline-flex min-h-10 w-full items-center justify-center rounded-[8px] border border-gray-200 bg-[#fffffa] px-3 text-[12px] font-bold text-gray-500 hover:bg-gray-100 hover:text-gray-700 transition focus-visible:outline focus-visible:outline-2"
+                        className="inline-flex min-h-10 w-full items-center justify-center rounded-[8px] border border-gray-200 bg-[#FFFFFF] px-3 text-[12px] font-bold text-gray-500 hover:bg-gray-100 hover:text-gray-700 transition focus-visible:outline focus-visible:outline-2"
                       >
                         {t('feedback.chip_negative')}
                       </button>
                     </div>
-                    <p className="mt-2 break-keep text-[10px] font-semibold leading-4 text-[#6E5A50]">
+                    <p className="mt-2 break-keep text-[10px] font-semibold leading-4 text-[#5A635E]">
                       {t('feedback.guide_note')}
                     </p>
                     {feedbackNotice && (
-                      <p aria-live="polite" className="mt-2 text-[11px] font-bold text-[#A92B10]">
+                      <p aria-live="polite" className="mt-2 text-[11px] font-bold text-[#174A3A]">
                         {feedbackNotice}
                       </p>
                     )}
@@ -1853,10 +1853,10 @@ export function PlanDetailView({
                           cloneSavedPlan?.(planId)
                         }
                       }}
-                      className="inline-flex min-h-12 items-center justify-center rounded-full border border-[#A92B10] bg-[#F36B12] px-5 text-sm font-black text-[#33271E] transition hover:bg-[#FF8A2A] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E] disabled:cursor-wait disabled:opacity-75"
+                      className="inline-flex min-h-12 items-center justify-center rounded-full border border-[#174A3A] bg-[#1F5F4A] px-5 text-sm font-black text-white transition hover:bg-[#2F7A60] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421] disabled:cursor-wait disabled:opacity-75"
                     >
                       {isPlanCloning && (
-                        <svg className="animate-spin -ml-1 mr-2 h-4 w-4 text-[#33271E]" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                        <svg className="animate-spin -ml-1 mr-2 h-4 w-4 text-[#1D2421]" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
                           <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4"></circle>
                           <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
                         </svg>
@@ -1870,14 +1870,14 @@ export function PlanDetailView({
                         type="button"
                         onClick={handleSaveGeneratedPlanClick}
                         disabled={isPlanSaving}
-                        className={`inline-flex min-h-12 items-center justify-center rounded-full border border-[#A92B10] bg-[#F36B12] px-5 text-sm font-black text-[#33271E] transition hover:bg-[#FF8A2A] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E] ${
+                        className={`inline-flex min-h-12 items-center justify-center rounded-full border border-[#174A3A] bg-[#1F5F4A] px-5 text-sm font-black text-white transition hover:bg-[#2F7A60] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421] ${
                           isPlanSaving
                             ? 'disabled:cursor-wait disabled:opacity-75'
                             : ''
                         }`}
                       >
                         {isPlanSaving && (
-                          <svg className="animate-spin -ml-1 mr-2 h-4 w-4 text-[#33271E]" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                          <svg className="animate-spin -ml-1 mr-2 h-4 w-4 text-[#1D2421]" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
                             <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4"></circle>
                             <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
                           </svg>
@@ -1892,7 +1892,7 @@ export function PlanDetailView({
                             type="button"
                             disabled={isShareStatusUpdating}
                             onClick={() => toggleSavedPlanShareStatus?.(planId, !isPublic)}
-                            className="inline-flex min-h-12 items-center justify-center rounded-full border border-[#F3B489] bg-[#fffffa] px-5 text-sm font-black text-[#33271E] transition hover:border-[#F36B12] hover:bg-[#FFE0CA] disabled:cursor-wait disabled:opacity-65 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E]"
+                            className="inline-flex min-h-12 items-center justify-center rounded-full border border-[#C9D6CF] bg-[#FFFFFF] px-5 text-sm font-black text-[#1D2421] transition hover:border-[#1F5F4A] hover:bg-[#DFE9E3] disabled:cursor-wait disabled:opacity-65 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421]"
                           >
                             {isShareStatusUpdating
                               ? '설정 변경 중...'
@@ -1912,7 +1912,7 @@ export function PlanDetailView({
                                 alert('링크 복사에 실패했습니다. 주소창의 URL을 직접 복사해 주세요.')
                               })
                             }}
-                            className="inline-flex min-h-12 items-center justify-center rounded-full border border-[#F3B489] bg-[#fffffa] px-5 text-sm font-black text-[#33271E] transition hover:border-[#F36B12] hover:bg-[#FFE0CA] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E]"
+                            className="inline-flex min-h-12 items-center justify-center rounded-full border border-[#C9D6CF] bg-[#FFFFFF] px-5 text-sm font-black text-[#1D2421] transition hover:border-[#1F5F4A] hover:bg-[#DFE9E3] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421]"
                           >
                             공유 링크 복사
                           </button>
@@ -1923,7 +1923,7 @@ export function PlanDetailView({
                             aria-label="저장 일정 삭제"
                             onClick={() => onDeleteSavedPlan(planId, { navigateToMyPage: true })}
                             disabled={savedPlanDeletePending}
-                            className="inline-flex min-h-12 items-center justify-center rounded-full border border-[#F3B489] bg-[#fffffa] px-5 text-sm font-black text-[#A92B10] transition hover:border-[#A92B10] hover:bg-[#FFE0CA] disabled:cursor-wait disabled:opacity-65 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E]"
+                            className="inline-flex min-h-12 items-center justify-center rounded-full border border-[#C9D6CF] bg-[#FFFFFF] px-5 text-sm font-black text-[#174A3A] transition hover:border-[#174A3A] hover:bg-[#DFE9E3] disabled:cursor-wait disabled:opacity-65 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421]"
                           >
                             {savedPlanDeletePending ? '삭제 중' : '저장 일정 삭제'}
                           </button>
@@ -1935,13 +1935,13 @@ export function PlanDetailView({
                   <button
                     type="button"
                     onClick={() => requestSavedPlanExit(returnToChatWorkspace)}
-                    className="inline-flex min-h-12 items-center justify-center rounded-full border border-[#F3B489] bg-[#fffffa] px-5 text-sm font-black text-[#33271E] transition hover:border-[#F36B12] hover:bg-[#FFE0CA] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E]"
+                    className="inline-flex min-h-12 items-center justify-center rounded-full border border-[#C9D6CF] bg-[#FFFFFF] px-5 text-sm font-black text-[#1D2421] transition hover:border-[#1F5F4A] hover:bg-[#DFE9E3] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421]"
                   >
                     채팅으로 돌아가기
                   </button>
                 </div>
                 {savedPlanNotice ? (
-                  <p aria-live="polite" className="mt-4 break-keep text-sm font-black leading-6 text-[#33271E]">
+                  <p aria-live="polite" className="mt-4 break-keep text-sm font-black leading-6 text-[#1D2421]">
                     {savedPlanNotice}
                   </p>
                 ) : null}
@@ -1949,7 +1949,7 @@ export function PlanDetailView({
 
               <div className="grid min-h-0 grid-rows-[minmax(220px,1fr)_auto] gap-5 lg:sticky lg:top-[96px] lg:max-h-[calc(100dvh-7rem)] lg:min-h-[520px] max-lg:grid-rows-none">
                 {/* Interactive Route Map Panel */}
-                <div className="relative min-h-[220px] overflow-hidden rounded-[24px] border border-white/50 bg-[#fffffa]/30 shadow-[0_16px_42px_-28px_rgba(51,39,30,0.2)] backdrop-blur-sm max-lg:h-[420px] max-lg:min-h-[280px]">
+                <div className="relative min-h-[220px] overflow-hidden rounded-[24px] border border-white/50 bg-[#FFFFFF]/30 shadow-[0_16px_42px_-28px_rgba(51,39,30,0.2)] backdrop-blur-sm max-lg:h-[420px] max-lg:min-h-[280px]">
                   <PlanDetailGoogleMap
                     stops={activeMapStops}
                     wishlistRestaurants={activeDayWishlistRestaurants}
@@ -1960,7 +1960,7 @@ export function PlanDetailView({
                     routePath={displayedRoutePath}
                   />
                   {routeStatusLabel ? (
-                    <span className="pointer-events-none absolute left-4 top-4 z-10 rounded-full border border-white/70 bg-[#fffffa]/90 px-3 py-1 text-[11px] font-black text-[#A92B10] shadow-[0_10px_28px_-20px_rgba(51,39,30,0.4)] backdrop-blur">
+                    <span className="pointer-events-none absolute left-4 top-4 z-10 rounded-full border border-white/70 bg-[#FFFFFF]/90 px-3 py-1 text-[11px] font-black text-[#174A3A] shadow-[0_10px_28px_-20px_rgba(51,39,30,0.4)] backdrop-blur">
                       {routeStatusLabel}
                     </span>
                   ) : null}
@@ -1968,20 +1968,20 @@ export function PlanDetailView({
 
                 {/* 나의 맛집 위시리스트 (Pocket) */}
                 {canUseMealWishlist ? (
-                  <div className="flex min-h-0 flex-col overflow-hidden rounded-[22px] border border-[#F3B489] bg-[#fffffa] p-5 shadow-[0_14px_36px_-24px_rgba(51,39,30,0.2)] lg:h-[400px] max-lg:max-h-[420px]">
+                  <div className="flex min-h-0 flex-col overflow-hidden rounded-[22px] border border-[#C9D6CF] bg-[#FFFFFF] p-5 shadow-[0_14px_36px_-24px_rgba(51,39,30,0.2)] lg:h-[400px] max-lg:max-h-[420px]">
                   <div className="shrink-0 flex flex-wrap items-center justify-between gap-3">
                     <div>
-                      <h4 className="flex items-center gap-2 text-base font-black text-[#33271E]">
+                      <h4 className="flex items-center gap-2 text-base font-black text-[#1D2421]">
                         <span>위시리스트</span>
                       </h4>
-                      <p className="mt-1 break-keep text-[11px] font-semibold leading-5 text-[#6E5A50]">
+                      <p className="mt-1 break-keep text-[11px] font-semibold leading-5 text-[#5A635E]">
                         맛집을 선택한 뒤 왼쪽 코스 사이를 클릭하거나, 직접 드래그해서 끼워 넣으세요.
                       </p>
                     </div>
                     <button
                       type="button"
                       onClick={openRestaurantSearch}
-                      className="inline-flex min-h-9 items-center rounded-full border border-[#A92B10] bg-[#F36B12] px-4 text-[12px] font-black text-[#33271E] transition hover:bg-[#FF8A2A] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E]"
+                      className="inline-flex min-h-9 items-center rounded-full border border-[#174A3A] bg-[#1F5F4A] px-4 text-[12px] font-black text-white transition hover:bg-[#2F7A60] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421]"
                     >
                       검색 및 추가
                     </button>
@@ -1990,7 +1990,7 @@ export function PlanDetailView({
                   {restaurantPlacementNotice ? (
                     <p
                       role="status"
-                      className="mt-4 break-keep rounded-[14px] border border-[#F3B489]/35 bg-[#FFF0E4] px-3 py-2 text-[12px] font-black leading-5 text-[#A92B10]"
+                      className="mt-4 break-keep rounded-[14px] border border-[#C9D6CF]/35 bg-[#EEF3F0] px-3 py-2 text-[12px] font-black leading-5 text-[#174A3A]"
                     >
                       {restaurantPlacementNotice}
                     </p>
@@ -2014,8 +2014,8 @@ export function PlanDetailView({
                             }}
                             className={`flex shrink-0 cursor-grab flex-wrap items-start justify-between gap-4 rounded-[18px] border p-4 transition-colors active:cursor-grabbing ${
                               isSelectedForPlacement
-                                ? 'border-[#F36B12] bg-[#FFF0E4] shadow-[0_12px_28px_-24px_rgba(51,39,30,0.3)]'
-                                : 'border-[#F3B489]/30 bg-[#FFF8F6] hover:border-[#F36B12]'
+                                ? 'border-[#1F5F4A] bg-[#EEF3F0] shadow-[0_12px_28px_-24px_rgba(51,39,30,0.3)]'
+                                : 'border-[#C9D6CF]/30 bg-[#F7F8F7] hover:border-[#1F5F4A]'
                             }`}
                           >
                             {restaurant.imageUrl ? (
@@ -2027,14 +2027,14 @@ export function PlanDetailView({
                               />
                             ) : null}
                             <div className="min-w-0 flex-1">
-                              <h5 className="break-keep text-sm font-black leading-6 text-[#33271E]">
+                              <h5 className="break-keep text-sm font-black leading-6 text-[#1D2421]">
                                 {restaurant.placeName}
                               </h5>
-                              <p className="mt-1 line-clamp-2 break-keep text-[12px] font-semibold leading-5 text-[#6E5A50]">
+                              <p className="mt-1 line-clamp-2 break-keep text-[12px] font-semibold leading-5 text-[#5A635E]">
                                 {restaurant.roadAddressName ?? restaurant.addressName ?? '주소 정보 없음'}
                               </p>
                               {restaurant.phone ? (
-                                <p className="mt-0.5 text-[11px] font-semibold text-[#6E5A50]/80">
+                                <p className="mt-0.5 text-[11px] font-semibold text-[#5A635E]/80">
                                   전화: {restaurant.phone}
                                 </p>
                               ) : null}
@@ -2043,7 +2043,7 @@ export function PlanDetailView({
                                   href={restaurant.placeUrl}
                                   target="_blank"
                                   rel="noopener noreferrer"
-                                  className="mt-2 inline-flex text-[11px] font-black text-[#A92B10] underline-offset-4 hover:underline"
+                                  className="mt-2 inline-flex text-[11px] font-black text-[#174A3A] underline-offset-4 hover:underline"
                                 >
                                   상세 보기
                                 </a>
@@ -2058,10 +2058,10 @@ export function PlanDetailView({
                                     currentId === restaurant.id ? null : restaurant.id,
                                   )
                                 }}
-                                className={`inline-flex min-h-8 items-center rounded-full border px-3 text-[11px] font-black transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E] ${
+                                className={`inline-flex min-h-8 items-center rounded-full border px-3 text-[11px] font-black transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421] ${
                                   isSelectedForPlacement
-                                    ? 'border-[#A92B10] bg-[#F36B12] text-[#33271E] hover:bg-[#FF8A2A]'
-                                    : 'border-[#F3B489] bg-[#fffffa] text-[#33271E] hover:border-[#F36B12] hover:bg-[#FFE0CA]'
+                                    ? 'border-[#174A3A] bg-[#1F5F4A] text-white hover:bg-[#2F7A60]'
+                                    : 'border-[#C9D6CF] bg-[#FFFFFF] text-[#1D2421] hover:border-[#1F5F4A] hover:bg-[#DFE9E3]'
                                 }`}
                               >
                                 {isSelectedForPlacement ? '선택됨' : '위치 선택'}
@@ -2069,7 +2069,7 @@ export function PlanDetailView({
                               <button
                                 type="button"
                                 onClick={() => removeWishlistRestaurant?.(restaurant.id)}
-                                className="inline-flex min-h-8 items-center justify-center rounded-full border border-[#F3B489] bg-[#fffffa] px-3 text-center text-[11px] font-black text-[#A92B10] transition hover:border-[#A92B10] hover:bg-[#FFE0CA] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E]"
+                                className="inline-flex min-h-8 items-center justify-center rounded-full border border-[#C9D6CF] bg-[#FFFFFF] px-3 text-center text-[11px] font-black text-[#174A3A] transition hover:border-[#174A3A] hover:bg-[#DFE9E3] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421]"
                               >
                                 제거
                               </button>
@@ -2079,8 +2079,8 @@ export function PlanDetailView({
                       })}
                     </ul>
                   ) : (
-                    <div className="mt-4 rounded-[18px] border border-dashed border-[#F3B489]/50 bg-[#FFF8F6]/30 py-7 text-center">
-                      <p className="break-keep text-xs font-semibold leading-5 text-[#6E5A50]">
+                    <div className="mt-4 rounded-[18px] border border-dashed border-[#C9D6CF]/50 bg-[#F7F8F7]/30 py-7 text-center">
+                      <p className="break-keep text-xs font-semibold leading-5 text-[#5A635E]">
                         아직 담긴 장소가 없습니다.
                       </p>
                     </div>
@@ -2094,14 +2094,14 @@ export function PlanDetailView({
         {restaurantSearchOpen && canUseMealWishlist ? (
           <section
             aria-label="맛집 검색 및 추가"
-            className="fixed bottom-24 right-6 z-40 w-[420px] max-w-[calc(100vw-2rem)] overflow-hidden rounded-[22px] border border-white/65 bg-[#fffffa]/95 shadow-[0_24px_56px_-28px_rgba(51,39,30,0.3)] backdrop-blur-2xl max-sm:bottom-20 max-sm:right-4"
+            className="fixed bottom-24 right-6 z-40 w-[420px] max-w-[calc(100vw-2rem)] overflow-hidden rounded-[22px] border border-white/65 bg-[#FFFFFF]/95 shadow-[0_24px_56px_-28px_rgba(51,39,30,0.3)] backdrop-blur-2xl max-sm:bottom-20 max-sm:right-4"
           >
-            <header className="flex items-start justify-between gap-3 border-b border-[#F3B489]/35 bg-[#FFF0E4]/80 px-5 py-4">
+            <header className="flex items-start justify-between gap-3 border-b border-[#C9D6CF]/35 bg-[#EEF3F0]/80 px-5 py-4">
               <div>
-                <p className="text-[11px] font-black uppercase tracking-[0.16em] text-[#A92B10]">
-                  Restaurant Wishlist
+                <p className="text-[11px] font-black tracking-normal text-[#174A3A]">
+                  가고 싶은 맛집
                 </p>
-                <h3 className="mt-1 break-keep text-lg font-black leading-7 text-[#33271E]">
+                <h3 className="mt-1 break-keep text-lg font-black leading-7 text-[#1D2421]">
                   맛집 검색 및 추가
                 </h3>
               </div>
@@ -2109,7 +2109,7 @@ export function PlanDetailView({
                 type="button"
                 onClick={() => setRestaurantSearchOpen(false)}
                 aria-label="맛집 검색 닫기"
-                className="inline-flex size-9 items-center justify-center rounded-full border border-[#F3B489] bg-[#fffffa] text-sm font-black text-[#33271E] transition hover:border-[#F36B12] hover:bg-[#FFE0CA] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E]"
+                className="inline-flex size-9 items-center justify-center rounded-full border border-[#C9D6CF] bg-[#FFFFFF] text-sm font-black text-[#1D2421] transition hover:border-[#1F5F4A] hover:bg-[#DFE9E3] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421]"
               >
                 ×
               </button>
@@ -2129,12 +2129,12 @@ export function PlanDetailView({
                   id="restaurant-place-query"
                   value={restaurantSearchQuery}
                   onChange={(event) => setRestaurantSearchQuery(event.target.value)}
-                  className="min-h-11 rounded-full border border-[#F3B489] bg-[#fffffa] px-4 text-sm font-semibold text-[#33271E] outline-none transition placeholder:text-[#6E5A50]/65 focus:border-[#F36B12] focus:ring-2 focus:ring-[#F36B12]/20"
+                  className="min-h-11 rounded-full border border-[#C9D6CF] bg-[#FFFFFF] px-4 text-sm font-semibold text-[#1D2421] outline-none transition placeholder:text-[#5A635E]/65 focus:border-[#1F5F4A] focus:ring-2 focus:ring-[#1F5F4A]/20"
                 />
                 <button
                   type="submit"
                   disabled={restaurantSearchStatus === 'loading'}
-                  className="inline-flex min-h-11 items-center justify-center rounded-full border border-[#A92B10] bg-[#F36B12] px-4 text-sm font-black text-[#33271E] transition hover:bg-[#FF8A2A] disabled:cursor-wait disabled:opacity-65 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E]"
+                  className="inline-flex min-h-11 items-center justify-center rounded-full border border-[#174A3A] bg-[#1F5F4A] px-4 text-sm font-black text-white transition hover:bg-[#2F7A60] disabled:cursor-wait disabled:opacity-65 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421]"
                 >
                   {restaurantSearchStatus === 'loading' ? '검색 중' : '검색'}
                 </button>
@@ -2144,39 +2144,39 @@ export function PlanDetailView({
                 href={createKakaoMapSearchUrl(restaurantSearchQuery)}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="mt-3 inline-flex text-[12px] font-black text-[#A92B10] underline-offset-4 hover:underline"
+                className="mt-3 inline-flex text-[12px] font-black text-[#174A3A] underline-offset-4 hover:underline"
               >
                 카카오맵에서 직접 검색하기
               </a>
 
               {restaurantSearchStatus === 'idle' ? (
-                <p className="mt-4 break-keep rounded-[14px] bg-[#FFF0E4] px-3 py-2 text-[12px] font-semibold leading-5 text-[#6E5A50]">
+                <p className="mt-4 break-keep rounded-[14px] bg-[#EEF3F0] px-3 py-2 text-[12px] font-semibold leading-5 text-[#5A635E]">
                   검색 버튼을 누르면 Kakao Places 후보를 불러옵니다. 키가 없거나 실패하면 위 링크로 직접 확인할 수 있어요.
                 </p>
               ) : null}
               {restaurantSearchStatus === 'missing-key' || restaurantSearchStatus === 'unavailable' ? (
-                <p className="mt-4 break-keep rounded-[14px] bg-[#FFF0E4] px-3 py-2 text-[12px] font-semibold leading-5 text-[#6E5A50]">
+                <p className="mt-4 break-keep rounded-[14px] bg-[#EEF3F0] px-3 py-2 text-[12px] font-semibold leading-5 text-[#5A635E]">
                   현재 브라우저에서 Kakao Places 검색을 사용할 수 없어 링크 검색으로 확인해 주세요.
                 </p>
               ) : null}
               {restaurantSearchStatus === 'zero-result' ? (
-                <p className="mt-4 break-keep rounded-[14px] bg-[#FFF0E4] px-3 py-2 text-[12px] font-semibold leading-5 text-[#6E5A50]">
+                <p className="mt-4 break-keep rounded-[14px] bg-[#EEF3F0] px-3 py-2 text-[12px] font-semibold leading-5 text-[#5A635E]">
                   검색 결과가 없습니다. 장소명이나 지역명을 조금 바꿔 검색해 주세요.
                 </p>
               ) : null}
               {restaurantSearchResults.length > 0 ? (
                 <ol className="mt-4 grid max-h-[300px] gap-2 overflow-y-auto" aria-label="식사 장소 후보">
                   {restaurantSearchResults.map((place) => (
-                    <li key={place.id} className="rounded-[14px] border border-[#F3B489]/45 bg-[#FFF8F6] p-3">
+                    <li key={place.id} className="rounded-[14px] border border-[#C9D6CF]/45 bg-[#F7F8F7] p-3">
                       <div className="flex items-start justify-between gap-3">
                         <div className="min-w-0">
-                          <p className="break-keep text-sm font-black leading-6 text-[#33271E]">
+                          <p className="break-keep text-sm font-black leading-6 text-[#1D2421]">
                             {place.placeName}
                           </p>
-                          <p className="mt-1 break-keep text-[12px] font-semibold leading-5 text-[#6E5A50]">
+                          <p className="mt-1 break-keep text-[12px] font-semibold leading-5 text-[#5A635E]">
                             {place.roadAddressName ?? place.addressName ?? '주소 정보 없음'}
                           </p>
-                          <p className="mt-1 break-keep text-[12px] font-semibold leading-5 text-[#6E5A50]">
+                          <p className="mt-1 break-keep text-[12px] font-semibold leading-5 text-[#5A635E]">
                             {place.phone ? `전화 ${place.phone}` : '영업 정보는 카카오맵 상세에서 확인'}
                           </p>
                         </div>
@@ -2184,7 +2184,7 @@ export function PlanDetailView({
                           type="button"
                           onClick={() => void selectRestaurant(place)}
                           disabled={restaurantImageLoadingId !== null}
-                          className="inline-flex min-h-9 shrink-0 items-center rounded-full border border-[#A92B10] bg-[#F36B12] px-3 text-[12px] font-black text-[#33271E] transition hover:bg-[#FF8A2A] disabled:cursor-wait disabled:opacity-65 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E]"
+                          className="inline-flex min-h-9 shrink-0 items-center rounded-full border border-[#174A3A] bg-[#1F5F4A] px-3 text-[12px] font-black text-white transition hover:bg-[#2F7A60] disabled:cursor-wait disabled:opacity-65 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421]"
                         >
                           {restaurantImageLoadingId === place.id ? '사진 확인 중' : '추가'}
                         </button>
@@ -2201,19 +2201,19 @@ export function PlanDetailView({
             role="dialog"
             aria-modal="true"
             aria-labelledby="distant-restaurant-title"
-            className="fixed inset-0 z-50 flex items-center justify-center bg-[#33271E]/35 px-5 backdrop-blur-sm"
+            className="fixed inset-0 z-50 flex items-center justify-center bg-[#1D2421]/35 px-5 backdrop-blur-sm"
           >
-            <div className="w-full max-w-[460px] rounded-[24px] border border-white/65 bg-[#fffffa]/95 p-6 shadow-[0_26px_64px_-30px_rgba(51,39,30,0.35)] backdrop-blur-2xl">
-              <p className="text-[11px] font-black uppercase tracking-[0.16em] text-[#A92B10]">
-                Distance check
+            <div className="w-full max-w-[460px] rounded-[24px] border border-white/65 bg-[#FFFFFF]/95 p-6 shadow-[0_26px_64px_-30px_rgba(51,39,30,0.35)] backdrop-blur-2xl">
+              <p className="text-[11px] font-black tracking-normal text-[#174A3A]">
+                이동 거리
               </p>
               <h3
                 id="distant-restaurant-title"
-                className="mt-3 break-keep text-2xl font-black leading-8 text-[#33271E]"
+                className="mt-3 break-keep text-2xl font-black leading-8 text-[#1D2421]"
               >
                 현재 동선에서 조금 멀어요
               </h3>
-              <p className="mt-4 break-keep text-sm font-semibold leading-7 text-[#6E5A50]">
+              <p className="mt-4 break-keep text-sm font-semibold leading-7 text-[#5A635E]">
                 {pendingDistantRestaurant.restaurant.placeName}은 현재 코스의 가장 가까운 장소와 약{' '}
                 {formatDistanceKm(pendingDistantRestaurant.nearestDistanceMeters)} 떨어져 있어요. 그래도 이 위치에 추가할까요?
               </p>
@@ -2225,7 +2225,7 @@ export function PlanDetailView({
                     setPendingDistantRestaurant(null)
                     handleDropRestaurant(pending.restaurant, pending.targetIndex, { allowDistant: true })
                   }}
-                  className="inline-flex min-h-11 items-center justify-center rounded-full border border-[#A92B10] bg-[#F36B12] px-5 text-sm font-black text-[#33271E] transition hover:bg-[#FF8A2A] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E]"
+                  className="inline-flex min-h-11 items-center justify-center rounded-full border border-[#174A3A] bg-[#1F5F4A] px-5 text-sm font-black text-white transition hover:bg-[#2F7A60] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421]"
                 >
                   그래도 추가
                 </button>
@@ -2235,7 +2235,7 @@ export function PlanDetailView({
                     setPendingDistantRestaurant(null)
                     setRestaurantPlacementNotice('여행지 근처 장소를 다시 선택해 주세요.')
                   }}
-                  className="inline-flex min-h-11 items-center justify-center rounded-full border border-[#F3B489] bg-[#fffffa] px-5 text-sm font-black text-[#6E5A50] transition hover:border-[#F36B12] hover:bg-[#FFE0CA] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E]"
+                  className="inline-flex min-h-11 items-center justify-center rounded-full border border-[#C9D6CF] bg-[#FFFFFF] px-5 text-sm font-black text-[#5A635E] transition hover:border-[#1F5F4A] hover:bg-[#DFE9E3] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421]"
                 >
                   다시 고르기
                 </button>
@@ -2248,14 +2248,14 @@ export function PlanDetailView({
             {floatingChatOpen ? (
               <section
                 aria-label="세부 일정 수정 챗봇"
-                className="w-[380px] max-w-full overflow-hidden rounded-[22px] border border-white/65 bg-[#fffffa]/90 shadow-[0_24px_56px_-28px_rgba(51,39,30,0.28)] backdrop-blur-2xl"
+                className="w-[380px] max-w-full overflow-hidden rounded-[22px] border border-white/65 bg-[#FFFFFF]/90 shadow-[0_24px_56px_-28px_rgba(51,39,30,0.28)] backdrop-blur-2xl"
               >
-                <header className="flex items-center justify-between gap-3 border-b border-[#F3B489]/35 bg-[#FFF0E4]/80 px-5 py-4">
+                <header className="flex items-center justify-between gap-3 border-b border-[#C9D6CF]/35 bg-[#EEF3F0]/80 px-5 py-4">
                   <div className="flex min-w-0 items-center gap-3">
-                    <span className="flex size-11 shrink-0 items-center justify-center overflow-hidden rounded-full border border-[#F3B489] bg-[#fffffa] shadow-sm">
+                    <span className="flex size-11 shrink-0 items-center justify-center overflow-hidden rounded-full border border-[#C9D6CF] bg-[#FFFFFF] shadow-sm">
                       <img src={foxFaceImage} alt="" className="size-9 object-contain" />
                     </span>
-                    <h3 className="break-keep text-lg font-black leading-7 text-[#33271E]">
+                    <h3 className="break-keep text-lg font-black leading-7 text-[#1D2421]">
                       세부 일정 수정
                     </h3>
                   </div>
@@ -2263,13 +2263,13 @@ export function PlanDetailView({
                     type="button"
                     onClick={() => setFloatingChatOpen(false)}
                     aria-label="세부 일정 수정 챗봇 닫기"
-                    className="inline-flex size-9 items-center justify-center rounded-full border border-[#F3B489] bg-[#fffffa] text-sm font-black text-[#33271E] transition hover:border-[#F36B12] hover:bg-[#FFE0CA] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E]"
+                    className="inline-flex size-9 items-center justify-center rounded-full border border-[#C9D6CF] bg-[#FFFFFF] text-sm font-black text-[#1D2421] transition hover:border-[#1F5F4A] hover:bg-[#DFE9E3] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421]"
                   >
                     ×
                   </button>
                 </header>
                 <div className="max-h-[360px] overflow-y-auto px-5 py-4">
-                  <p className="break-keep text-[13px] font-semibold leading-6 text-[#6E5A50]">
+                  <p className="break-keep text-[13px] font-semibold leading-6 text-[#5A635E]">
                     현재는 특정 일차나 시간대 변경 요청을 확인 후 처리합니다. 전체 일정은 그대로 유지됩니다.
                   </p>
                   <div className="mt-4 flex flex-wrap gap-2" aria-label="현재 반영된 조건">
@@ -2278,7 +2278,7 @@ export function PlanDetailView({
                       .map((condition) => (
                         <span
                           key={condition}
-                          className="rounded-full bg-[#FFF0E4] px-3 py-1 text-[12px] font-black text-[#33271E]"
+                          className="rounded-full bg-[#EEF3F0] px-3 py-1 text-[12px] font-black text-[#1D2421]"
                         >
                           {condition}
                         </span>
@@ -2297,14 +2297,14 @@ export function PlanDetailView({
                             <p
                               className={`relative max-w-[74%] break-keep rounded-[16px] px-3 py-2 text-[12px] font-semibold leading-5 shadow-[0_10px_24px_-20px_rgba(51,39,30,0.35)] ${
                                 isAssistantMessage
-                                  ? 'rounded-bl-[6px] bg-[#FFF0E4] text-[#33271E]'
-                                  : 'rounded-br-[6px] bg-[#F36B12] text-[#33271E]'
+                                  ? 'rounded-bl-[6px] bg-[#EEF3F0] text-[#1D2421]'
+                                  : 'rounded-br-[6px] bg-[#1F5F4A] text-white'
                               }`}
                             >
                               <span
                                 aria-hidden="true"
                                 className={`absolute bottom-2 size-3 rotate-45 ${
-                                  isAssistantMessage ? '-left-1 bg-[#FFF0E4]' : '-right-1 bg-[#F36B12]'
+                                  isAssistantMessage ? '-left-1 bg-[#EEF3F0]' : '-right-1 bg-[#1F5F4A]'
                                 }`}
                               />
                               <span className="relative">{message.content}</span>
@@ -2317,7 +2317,7 @@ export function PlanDetailView({
                   {floatingChatNotice ? (
                     <p
                       role="status"
-                      className="mt-4 break-keep rounded-[14px] bg-[#FFF0E4] px-3 py-2 text-[12px] font-black leading-5 text-[#A92B10]"
+                      className="mt-4 break-keep rounded-[14px] bg-[#EEF3F0] px-3 py-2 text-[12px] font-black leading-5 text-[#174A3A]"
                     >
                       {floatingChatNotice}
                     </p>
@@ -2326,26 +2326,26 @@ export function PlanDetailView({
                     <div
                       role="group"
                       aria-label={`${pendingEdit.candidate.title} 장소 변경 확인`}
-                      className="mt-4 rounded-[14px] border border-[#F3B489] bg-[#FFF8F6] p-4"
+                      className="mt-4 rounded-[14px] border border-[#C9D6CF] bg-[#F7F8F7] p-4"
                     >
-                      <p className="break-keep text-sm font-black leading-6 text-[#33271E]">
+                      <p className="break-keep text-sm font-black leading-6 text-[#1D2421]">
                         {pendingEdit.candidate.title}(으)로 바꿀까요?
                       </p>
-                      <p className="mt-2 line-clamp-2 break-keep text-[12px] font-semibold leading-5 text-[#6E5A50]">
+                      <p className="mt-2 line-clamp-2 break-keep text-[12px] font-semibold leading-5 text-[#5A635E]">
                         {pendingEdit.candidate.body}
                       </p>
                       <div className="mt-3 flex gap-2">
                         <button
                           type="button"
                           onClick={applyPendingEdit}
-                          className="inline-flex min-h-10 flex-1 items-center justify-center rounded-full border border-[#A92B10] bg-[#F36B12] px-3 text-[12px] font-black text-[#33271E] transition hover:bg-[#FF8A2A] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E]"
+                          className="inline-flex min-h-10 flex-1 items-center justify-center rounded-full border border-[#174A3A] bg-[#1F5F4A] px-3 text-[12px] font-black text-white transition hover:bg-[#2F7A60] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421]"
                         >
                           바꾸기
                         </button>
                         <button
                           type="button"
                           onClick={() => setPendingEdit(null)}
-                          className="inline-flex min-h-10 items-center justify-center rounded-full border border-[#F3B489] bg-[#fffffa] px-3 text-[12px] font-black text-[#6E5A50] transition hover:border-[#F36B12] hover:bg-[#FFE0CA] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E]"
+                          className="inline-flex min-h-10 items-center justify-center rounded-full border border-[#C9D6CF] bg-[#FFFFFF] px-3 text-[12px] font-black text-[#5A635E] transition hover:border-[#1F5F4A] hover:bg-[#DFE9E3] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421]"
                         >
                           취소
                         </button>
@@ -2353,7 +2353,7 @@ export function PlanDetailView({
                     </div>
                   ) : null}
                 </div>
-                <form onSubmit={handleFloatingChatSubmit} className="border-t border-[#F3B489]/35 bg-[#FFF8F6]/80 p-4">
+                <form onSubmit={handleFloatingChatSubmit} className="border-t border-[#C9D6CF]/35 bg-[#F7F8F7]/80 p-4">
                   <label htmlFor="plan-detail-floating-chat" className="sr-only">
                     세부 일정 수정 요청
                   </label>
@@ -2363,11 +2363,11 @@ export function PlanDetailView({
                       value={floatingChatInput}
                       onChange={(event) => setFloatingChatInput(event.target.value)}
                       placeholder="예: 1일차 아침 일정 바꿔줘"
-                      className="min-h-11 rounded-full border border-[#F3B489] bg-[#fffffa] px-4 text-sm font-semibold text-[#33271E] outline-none transition placeholder:text-[#6E5A50]/65 focus:border-[#F36B12] focus:ring-2 focus:ring-[#F36B12]/20"
+                      className="min-h-11 rounded-full border border-[#C9D6CF] bg-[#FFFFFF] px-4 text-sm font-semibold text-[#1D2421] outline-none transition placeholder:text-[#5A635E]/65 focus:border-[#1F5F4A] focus:ring-2 focus:ring-[#1F5F4A]/20"
                     />
                     <button
                       type="submit"
-                      className="inline-flex min-h-11 items-center justify-center rounded-full border border-[#A92B10] bg-[#F36B12] px-4 text-sm font-black text-[#33271E] transition hover:bg-[#FF8A2A] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E]"
+                      className="inline-flex min-h-11 items-center justify-center rounded-full border border-[#174A3A] bg-[#1F5F4A] px-4 text-sm font-black text-white transition hover:bg-[#2F7A60] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421]"
                     >
                       확인
                     </button>
@@ -2382,7 +2382,7 @@ export function PlanDetailView({
               }}
               aria-label="Lovv 챗봇"
               aria-expanded={floatingChatOpen}
-              className="inline-flex size-16 items-center justify-center overflow-hidden rounded-full border-2 border-[#F36B12] bg-[#fffffa] shadow-[0_16px_34px_-20px_rgba(51,39,30,0.45)] transition hover:border-[#A92B10] hover:bg-[#FFF0E4] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E]"
+              className="inline-flex size-16 items-center justify-center overflow-hidden rounded-full border-2 border-[#1F5F4A] bg-[#FFFFFF] shadow-[0_16px_34px_-20px_rgba(51,39,30,0.45)] transition hover:border-[#174A3A] hover:bg-[#EEF3F0] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421]"
             >
               <img src={foxFaceImage} alt="" className="size-12 object-contain" />
             </button>
@@ -2393,33 +2393,33 @@ export function PlanDetailView({
             role="dialog"
             aria-modal="true"
             aria-labelledby="saved-plan-exit-feedback-title"
-            className="fixed inset-0 z-50 flex items-center justify-center bg-[#33271E]/35 px-5 backdrop-blur-sm"
+            className="fixed inset-0 z-50 flex items-center justify-center bg-[#1D2421]/35 px-5 backdrop-blur-sm"
           >
-            <div className="w-full max-w-[420px] rounded-[24px] border border-white/70 bg-[#fffffa] p-6 shadow-[0_24px_70px_-30px_rgba(51,39,30,0.45)]">
-              <p className="text-[12px] font-black uppercase tracking-[0.16em] text-[#F36B12]">
+            <div className="w-full max-w-[420px] rounded-[24px] border border-white/70 bg-[#FFFFFF] p-6 shadow-[0_24px_70px_-30px_rgba(51,39,30,0.45)]">
+              <p className="text-[12px] font-black tracking-normal text-[#1F5F4A]">
                 Feedback
               </p>
               <h2
                 id="saved-plan-exit-feedback-title"
-                className="mt-3 break-keep text-2xl font-black leading-8 text-[#33271E]"
+                className="mt-3 break-keep text-2xl font-black leading-8 text-[#1D2421]"
               >
                 이 일정이 마음에 드셨나요?
               </h2>
-              <p className="mt-3 break-keep text-sm font-semibold leading-6 text-[#6E5A50]">
+              <p className="mt-3 break-keep text-sm font-semibold leading-6 text-[#5A635E]">
                 저장된 일정을 둘러본 뒤 남긴 반응은 다음 추천과 인기 순위에 반영됩니다.
               </p>
               <div className="mt-6 grid grid-cols-2 gap-2 max-sm:grid-cols-1">
                 <button
                   type="button"
                   onClick={confirmSavedPlanExitWithFeedback}
-                  className="inline-flex min-h-11 items-center justify-center rounded-full border border-[#A92B10] bg-[#F36B12] px-4 text-sm font-black text-[#33271E] transition hover:bg-[#FF8A2A] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E]"
+                  className="inline-flex min-h-11 items-center justify-center rounded-full border border-[#174A3A] bg-[#1F5F4A] px-4 text-sm font-black text-white transition hover:bg-[#2F7A60] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421]"
                 >
                   반응 남기고 이동
                 </button>
                 <button
                   type="button"
                   onClick={continueSavedPlanExitWithoutFeedback}
-                  className="inline-flex min-h-11 items-center justify-center rounded-full border border-[#F3B489] bg-[#fffffa] px-4 text-sm font-black text-[#33271E] transition hover:border-[#F36B12] hover:bg-[#FFE0CA] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E]"
+                  className="inline-flex min-h-11 items-center justify-center rounded-full border border-[#C9D6CF] bg-[#FFFFFF] px-4 text-sm font-black text-[#1D2421] transition hover:border-[#1F5F4A] hover:bg-[#DFE9E3] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421]"
                 >
                   그냥 이동
                 </button>

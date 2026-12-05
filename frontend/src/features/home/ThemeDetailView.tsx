@@ -43,14 +43,14 @@ export function ThemeDetailView({
         <button
           type="button"
           onClick={goHome}
-          className="inline-flex min-h-10 items-center justify-center rounded-full border border-[#F3B489] bg-[#fffffa] px-5 text-sm font-bold text-[#33271E] transition hover:border-[#F36B12] hover:bg-[#FFE0CA] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E]"
+          className="inline-flex min-h-10 items-center justify-center rounded-full border border-[#C9D6CF] bg-[#FFFFFF] px-5 text-sm font-bold text-[#1D2421] transition hover:border-[#1F5F4A] hover:bg-[#DFE9E3] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421]"
         >
           ← 추천 카드로 돌아가기
         </button>
 
-        <div className="mt-5 overflow-hidden rounded-[24px] border border-transparent bg-[#fffffa] shadow-[0_18px_48px_-32px_rgba(51,39,30,0.35)]">
+        <div className="mt-5 overflow-hidden rounded-[24px] border border-transparent bg-[#FFFFFF] shadow-[0_18px_48px_-32px_rgba(51,39,30,0.35)]">
           <div className="grid min-h-[460px] grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)] max-lg:grid-cols-1">
-            <div className="relative min-h-[460px] overflow-hidden bg-[#33271E] max-sm:min-h-[320px]">
+            <div className="relative min-h-[460px] overflow-hidden bg-[#1D2421] max-sm:min-h-[320px]">
               <img
                 src={recommendationImage}
                 alt=""
@@ -59,10 +59,10 @@ export function ThemeDetailView({
                 }}
                 className="absolute inset-0 h-full w-full object-cover"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#1F1A17]/86 via-[#1F1A17]/18 to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#141A17]/86 via-[#141A17]/18 to-transparent" />
               <div className="relative z-10 flex h-full min-h-[inherit] flex-col justify-between p-8 text-white max-sm:p-5">
                 <div className="flex flex-wrap gap-2">
-                  <span className="rounded-[5px] bg-white/90 px-3 py-1 text-[12px] font-black text-[#33271E]">
+                  <span className="rounded-[5px] bg-white/90 px-3 py-1 text-[12px] font-black text-[#1D2421]">
                     {recommendation.badge}
                   </span>
                   <span className="rounded-[5px] bg-white/18 px-3 py-1 text-[12px] font-bold text-white backdrop-blur">
@@ -70,7 +70,7 @@ export function ThemeDetailView({
                   </span>
                 </div>
                 <div>
-                  <p className="text-[12px] font-bold uppercase tracking-[0.12em] text-white/80">
+                  <p className="text-[12px] font-bold tracking-normal text-white/80">
                     Theme detail
                   </p>
                   <h1
@@ -88,13 +88,13 @@ export function ThemeDetailView({
 
             <div className="flex min-w-0 flex-col justify-between gap-8 p-8 max-sm:p-5">
               <div>
-                <p className="text-sm font-black uppercase tracking-[0.16em] text-[#F36B12]">
+                <p className="text-sm font-black tracking-normal text-[#1F5F4A]">
                   Recommendation basis
                 </p>
-                <h2 className="mt-3 break-keep text-[30px] font-black leading-10 text-[#33271E] max-sm:text-2xl max-sm:leading-8">
+                <h2 className="mt-3 break-keep text-[30px] font-black leading-10 text-[#1D2421] max-sm:text-2xl max-sm:leading-8">
                   이 테마를 추천하는 기준
                 </h2>
-                <p className="mt-4 break-keep text-sm font-semibold leading-7 text-[#33271E]">
+                <p className="mt-4 break-keep text-sm font-semibold leading-7 text-[#1D2421]">
                   Lovv는 도시 이름보다 먼저 여행 분위기를 정리하고, 해당 테마와 가까운 소도시 후보를 일정 대화로 연결합니다.
                 </p>
               </div>
@@ -103,15 +103,15 @@ export function ThemeDetailView({
                 {detailFacts.map((fact) => (
                   <article
                     key={fact.label}
-                    className="rounded-[8px] border border-transparent bg-[#FFF0E4] p-5"
+                    className="rounded-[8px] border border-transparent bg-[#EEF3F0] p-5"
                   >
-                    <p className="text-[12px] font-black uppercase tracking-[0.14em] text-[#A92B10]">
+                    <p className="text-[12px] font-black tracking-normal text-[#174A3A]">
                       {fact.label}
                     </p>
-                    <h3 className="mt-2 break-keep text-lg font-black leading-7 text-[#33271E]">
+                    <h3 className="mt-2 break-keep text-lg font-black leading-7 text-[#1D2421]">
                       {fact.value}
                     </h3>
-                    <p className="mt-2 break-keep text-sm font-semibold leading-6 text-[#33271E]">
+                    <p className="mt-2 break-keep text-sm font-semibold leading-6 text-[#1D2421]">
                       {fact.body}
                     </p>
                   </article>
@@ -122,14 +122,14 @@ export function ThemeDetailView({
                 <button
                   type="button"
                   onClick={() => openMonthlyRecommendationPlan(preference)}
-                  className="inline-flex min-h-12 items-center justify-center rounded-[8px] border border-[#A92B10] bg-[#F36B12] px-6 text-sm font-black text-[#33271E] transition hover:bg-[#FF8A2A] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E] max-sm:w-full"
+                  className="inline-flex min-h-12 items-center justify-center rounded-[8px] border border-[#174A3A] bg-[#1F5F4A] px-6 text-sm font-black text-white transition hover:bg-[#2F7A60] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421] max-sm:w-full"
                 >
                   이 테마로 일정 계획하기
                 </button>
                 <button
                   type="button"
                   onClick={goHome}
-                  className="inline-flex min-h-12 items-center justify-center rounded-[8px] border border-[#F3B489] bg-[#fffffa] px-6 text-sm font-black text-[#33271E] transition hover:border-[#F36B12] hover:bg-[#FFE0CA] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E] max-sm:w-full"
+                  className="inline-flex min-h-12 items-center justify-center rounded-[8px] border border-[#C9D6CF] bg-[#FFFFFF] px-6 text-sm font-black text-[#1D2421] transition hover:border-[#1F5F4A] hover:bg-[#DFE9E3] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421] max-sm:w-full"
                 >
                   다른 추천 보기
                 </button>

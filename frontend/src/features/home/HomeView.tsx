@@ -74,10 +74,10 @@ export function HomeView({
           className="grid min-h-[126px] grid-cols-[1fr_auto] items-center gap-8 rounded-3xl border border-white/60 bg-white/18 px-[31px] py-7 shadow-[0_12px_28px_-14px_rgba(51,39,30,0.06)] backdrop-blur-2xl max-lg:grid-cols-1"
         >
           <div>
-            <h2 className="break-keep text-[22px] font-bold leading-7 text-[#33271E] max-sm:text-xl">
+            <h2 className="break-keep text-[22px] font-bold leading-7 text-[#1D2421] max-sm:text-xl">
               선택한 취향에 맞는 소도시
             </h2>
-            <p className="mt-2 break-keep text-sm leading-5 text-[#33271E]">
+            <p className="mt-2 break-keep text-sm leading-5 text-[#1D2421]">
               여행 기간을 정하면 조건에 맞는 후보를 먼저 보여드려요.
             </p>
           </div>
@@ -88,7 +88,7 @@ export function HomeView({
             {recommendationBasisHashtags.map((tag) => (
               <li key={tag}>
                 <span
-                  className="inline-flex min-h-[30px] items-center rounded-[999px] border border-[#E8DED4]/80 bg-transparent px-2.5 py-1 text-[12px] font-semibold leading-4 text-[#6E5A50]"
+                  className="inline-flex min-h-[30px] items-center rounded-[999px] border border-[#E8DED4]/80 bg-transparent px-2.5 py-1 text-[12px] font-semibold leading-4 text-[#5A635E]"
                 >
                   {tag}
                 </span>

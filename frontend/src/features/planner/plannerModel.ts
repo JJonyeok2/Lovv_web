@@ -506,26 +506,17 @@ export const getPreferenceProfileLabel = (profile: PreferenceProfile) =>
 
 export type PlannerStepTone = 'orange' | 'green' | 'brown' | 'teal' | 'blue' | 'purple'
 
-const completedPlannerStepStyle = 'border border-[#1F5F4A] bg-[#1F5F4A] text-[#FFFFFF]'
-const completedPlannerStepClassNames: Record<PlannerStepTone, string> = {
-  orange: completedPlannerStepStyle,
-  green: completedPlannerStepStyle,
-  brown: completedPlannerStepStyle,
-  teal: completedPlannerStepStyle,
-  blue: completedPlannerStepStyle,
-  purple: completedPlannerStepStyle,
-}
-
+// 단계는 테마와 상관없이 같은 색을 쓴다. 상태는 번호 원과 글자 굵기로만 구분한다.
 export const getPlannerStepClassName = (status: PlannerStepStatus, tone: PlannerStepTone = 'orange') => {
   if (status === 'completed') {
-    return completedPlannerStepClassNames[tone]
+    return 'text-lv-ink'
   }
 
   if (status === 'active') {
-    return `lovv-planner-step-active lovv-planner-step-tone-${tone} border border-[#1F5F4A] text-[#1D2421]`
+    return `lovv-planner-step-active lovv-planner-step-tone-${tone} text-lv-ink`
   }
 
-  return 'border border-[#DFE3E0] bg-white text-[#707A74]'
+  return 'text-lv-mute'
 }
 
 export const createSinglePreferenceProfile = (

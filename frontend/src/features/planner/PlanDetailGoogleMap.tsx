@@ -93,8 +93,8 @@ const createNumberedMarkerContent = (label: string, isSelected: boolean) => {
     'rounded-full',
     'border-2',
     'font-black',
-    'shadow-[0_14px_24px_-16px_rgba(51,39,30,0.55)]',
-    isSelected ? 'size-9 border-[#1D2421] bg-[#1F5F4A] text-white' : 'size-8 border-white bg-[#174A3A] text-white',
+    '',
+    isSelected ? 'size-9 border-[#33271E] bg-lv-brand text-white' : 'size-8 border-lv-line bg-[#A92B10] text-white',
   ].join(' ')
   marker.textContent = label
 
@@ -110,10 +110,10 @@ const createRestaurantMarkerContent = () => {
     'place-items-center',
     'rounded-full',
     'border-2',
-    'border-white',
+    'border-lv-line',
     'bg-[#10B981]',
     'text-[13px]',
-    'shadow-[0_14px_24px_-16px_rgba(51,39,30,0.55)]',
+    '',
   ].join(' ')
   marker.textContent = '식'
 
@@ -362,16 +362,16 @@ export function PlanDetailGoogleMap({
         clickable: true,
         label: {
           text: String(pt.index + 1),
-          color: isSelected ? '#1D2421' : '#FFFFFF',
+          color: isSelected ? '#33271E' : '#FFFFFF',
           fontSize: '12px',
           fontWeight: '900',
         },
         title: pt.stop.title,
         icon: {
           path: maps.SymbolPath?.CIRCLE ?? 0,
-          fillColor: isSelected ? '#1F5F4A' : '#174A3A',
+          fillColor: isSelected ? '#F36B12' : '#A92B10',
           fillOpacity: 1.0,
-          strokeColor: isSelected ? '#1D2421' : '#FFFFFF',
+          strokeColor: isSelected ? '#33271E' : '#FFFFFF',
           strokeWeight: 2,
           scale: isSelected ? 16 : 13,
         },
@@ -434,7 +434,7 @@ export function PlanDetailGoogleMap({
       const lineSymbol = {
         path: 'M 0,-1 0,1',
         strokeOpacity: 1,
-        strokeColor: '#1F5F4A',
+        strokeColor: '#F36B12',
         scale: 3,
       }
 
@@ -463,11 +463,11 @@ export function PlanDetailGoogleMap({
     >
       <div ref={mapContainerRef} className="absolute inset-0" aria-hidden={runtimeStatus !== 'ready'} />
       {runtimeStatus !== 'ready' && (
-        <div className="absolute inset-0 flex flex-col items-center justify-center bg-[#EEF3F0]/60 p-6 text-center">
-          <span className="text-sm font-black text-[#1F5F4A]">
+        <div className="absolute inset-0 flex flex-col items-center justify-center bg-lv-canvas p-6 text-center">
+          <span className="text-sm font-bold text-lv-brand-ink">
             {runtimeStatus === 'loading' ? '지도를 불러오고 있어요…' : '지도를 표시할 수 없습니다.'}
           </span>
-          <p className="mt-2 text-xs font-semibold text-[#5A635E]">
+          <p className="mt-2 text-xs font-semibold text-lv-sub">
             {runtimeStatus === 'loading'
               ? '구글 맵 API 설정을 확인하는 중입니다.'
               : 'Google Maps API 키 또는 연결 상태를 확인해 주세요.'}

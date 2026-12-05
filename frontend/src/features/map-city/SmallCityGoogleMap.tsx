@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { smallCityMapBounds, type SmallCityCountry, type SmallCityMapMarker } from './smallCities'
 
 type SmallCityGoogleMapProps = {
@@ -82,22 +82,20 @@ const createCityMarkerContent = (label: string, isSelected: boolean) => {
   marker.className = [
     'lovv-advanced-city-marker',
     'relative',
-    'inline-grid',
-    'h-8',
-    'min-w-8',
-    'place-items-center',
+    'inline-flex',
+    'h-7',
+    'items-center',
     'rounded-full',
     'border',
-    'px-2',
-    'text-[11px]',
-    'font-black',
+    'px-2.5',
+    'text-[12px]',
+    'font-bold',
     'leading-none',
-    'shadow-[0_14px_22px_-14px_rgba(51,39,30,0.55)]',
     isSelected
-      ? 'border-[#174A3A] bg-[#1F5F4A] text-white'
-      : 'border-[#174A3A] bg-[#C2452D] text-[#1D2421]',
+      ? 'border-[#f2661b] bg-[#f2661b] text-white'
+      : 'border-[#ebe4db] bg-white text-[#2a211b]',
   ].join(' ')
-  marker.textContent = label.slice(0, 2)
+  marker.textContent = label
 
   return marker
 }
@@ -205,10 +203,6 @@ export function SmallCityGoogleMap({
     googleMapsApiKey ? 'loading' : 'fallback',
   )
   const [mapInstanceVersion, setMapInstanceVersion] = useState(0)
-  const selectedMarkerLabel = useMemo(
-    () => markers.find((marker) => marker.cityId === selectedMarkerCityId)?.label,
-    [markers, selectedMarkerCityId],
-  )
 
   useEffect(() => {
     countryRef.current = country
@@ -318,7 +312,7 @@ export function SmallCityGoogleMap({
       const marker = new GoogleMarker({
         clickable: true,
         label: {
-          color: isSelected ? '#1D2421' : '#ffffff',
+          color: isSelected ? '#33271E' : '#ffffff',
           fontSize: '11px',
           fontWeight: '900',
           text: cityMarker.label.slice(0, 2),
@@ -328,9 +322,9 @@ export function SmallCityGoogleMap({
         title: cityMarker.label,
         icon: {
           path: maps.SymbolPath?.CIRCLE ?? 0,
-          fillColor: isSelected ? '#1F5F4A' : '#C2452D',
+          fillColor: isSelected ? '#F36B12' : '#E73323',
           fillOpacity: 1.0,
-          strokeColor: isSelected ? '#174A3A' : '#ffffff',
+          strokeColor: isSelected ? '#A92B10' : '#ffffff',
           strokeWeight: 2,
           scale: 14,
         },
@@ -356,16 +350,14 @@ export function SmallCityGoogleMap({
     >
       <div ref={mapContainerRef} className="absolute inset-0" aria-hidden={runtimeStatus !== 'ready'} />
       {runtimeStatus !== 'ready' ? (
-        <div className="lovv-google-map-fallback absolute inset-0 flex flex-col gap-4 p-5">
-          <div className="max-w-[360px] rounded-[8px] bg-white/88 px-3 py-2 text-[12px] font-black leading-5 text-[#1D2421] shadow-[0_12px_24px_-22px_rgba(51,39,30,0.35)] backdrop-blur">
-            <span>{runtimeStatus === 'loading' ? 'Google Maps loading' : 'Google Maps fallback'}</span>
-            <span className="ml-2 text-[#5A635E]">{markers.length} markers</span>
-            {selectedMarkerLabel ? <span className="ml-2 text-[#174A3A]">{selectedMarkerLabel}</span> : null}
-          </div>
+        <div className="lovv-google-map-fallback absolute inset-0 flex flex-col gap-2 p-4">
+          {runtimeStatus === 'loading' ? (
+            <p className="text-[12px] font-medium text-lv-mute">지도를 불러오는 중입니다.</p>
+          ) : null}
           <div
             role="list"
             aria-label={`${countryLabel} 지도 마커 대체 목록`}
-            className="relative min-h-0 flex-1 overflow-hidden rounded-[14px] border border-white/70 bg-white/24 shadow-[inset_0_0_0_1px_rgba(169,43,16,0.06)]"
+            className="relative min-h-0 flex-1 overflow-hidden"
           >
             {markers.length > 0 ? (
               markers.map((marker) => {
@@ -379,18 +371,30 @@ export function SmallCityGoogleMap({
                     aria-pressed={isSelected}
                     onClick={() => onSelectMarker(marker)}
                     style={getFallbackMarkerPosition(marker, country)}
-                    className={`absolute inline-grid h-8 min-w-8 -translate-x-1/2 -translate-y-[38px] place-items-center rounded-full border px-2 text-[11px] font-black leading-none shadow-[0_14px_22px_-14px_rgba(51,39,30,0.55)] transition after:absolute after:left-1/2 after:top-[25px] after:size-3 after:-translate-x-1/2 after:rotate-45 after:border-b after:border-r after:content-[''] hover:-translate-y-[40px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421] ${
-                      isSelected
-                        ? 'z-20 border-[#174A3A] bg-[#1F5F4A] text-white after:border-[#174A3A] after:bg-[#1F5F4A]'
-                        : 'z-10 border-[#174A3A] bg-[#C2452D] text-[#1D2421] after:border-[#174A3A] after:bg-[#C2452D] hover:bg-[#1F5F4A] hover:after:bg-[#1F5F4A]'
+                    className={`group absolute flex -translate-x-[5px] -translate-y-1/2 items-center gap-1.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-lv-ink ${
+                      isSelected ? 'z-20' : 'z-10 hover:z-30'
                     }`}
                   >
-                    <span className="relative z-10">{marker.label.slice(0, 2)}</span>
+                    <span
+                      aria-hidden="true"
+                      className={`size-[10px] shrink-0 rounded-full border-2 border-white ${
+                        isSelected ? 'bg-lv-brand ring-4 ring-lv-brand/20' : 'bg-lv-ink/70 group-hover:bg-lv-brand'
+                      }`}
+                    />
+                    <span
+                      className={`whitespace-nowrap rounded-[6px] px-1.5 py-0.5 text-[12px] leading-4 transition ${
+                        isSelected
+                          ? 'bg-lv-brand font-bold text-white'
+                          : 'bg-white/80 font-semibold text-lv-ink group-hover:bg-white'
+                      }`}
+                    >
+                      {marker.label}
+                    </span>
                   </button>
                 )
               })
             ) : (
-              <div className="absolute inset-0 grid place-items-center px-5 text-center text-[12px] font-black text-[#5A635E]">
+              <div className="absolute inset-0 grid place-items-center px-5 text-center text-[13px] font-medium text-lv-sub">
                 표시할 소도시 마커가 없습니다.
               </div>
             )}
@@ -401,7 +405,7 @@ export function SmallCityGoogleMap({
         <div
           role="group"
           aria-label={`${countryLabel} 지도 마커 키보드 선택`}
-          className="sr-only focus-within:not-sr-only focus-within:absolute focus-within:inset-x-4 focus-within:bottom-4 focus-within:z-10 focus-within:flex focus-within:max-h-28 focus-within:flex-wrap focus-within:gap-2 focus-within:overflow-y-auto focus-within:rounded-[8px] focus-within:bg-white/90 focus-within:p-2 focus-within:shadow-[0_16px_34px_-24px_rgba(51,39,30,0.42)] focus-within:backdrop-blur"
+          className="sr-only focus-within:not-sr-only focus-within:absolute focus-within:inset-x-4 focus-within:bottom-4 focus-within:z-10 focus-within:flex focus-within:max-h-28 focus-within:flex-wrap focus-within:gap-2 focus-within:overflow-y-auto focus-within:rounded-[8px] focus-within:border focus-within:border-lv-line focus-within:bg-white focus-within:p-2"
         >
           {markers.map((marker) => {
             const isSelected = marker.cityId === selectedMarkerCityId
@@ -413,10 +417,10 @@ export function SmallCityGoogleMap({
                 aria-label={`지도 마커: ${marker.label}`}
                 aria-pressed={isSelected}
                 onClick={() => onSelectMarker(marker)}
-                className={`inline-flex min-h-9 items-center justify-center rounded-[8px] border px-3 text-[12px] font-black transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421] ${
+                className={`inline-flex min-h-9 items-center justify-center rounded-[8px] border px-3 text-[12px] font-semibold transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-lv-ink ${
                   isSelected
-                    ? 'border-[#174A3A] bg-[#1F5F4A] text-white'
-                    : 'border-[#C9D6CF] bg-[#FFFFFF] text-[#1D2421] hover:border-[#1F5F4A] hover:bg-[#DFE9E3]'
+                    ? 'border-lv-brand bg-lv-brand text-white'
+                    : 'border-lv-line bg-white text-lv-ink hover:border-lv-ink'
                 }`}
               >
                 {marker.label}

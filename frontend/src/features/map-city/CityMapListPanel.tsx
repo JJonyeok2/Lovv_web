@@ -35,19 +35,14 @@ export function CityMapListPanel({
 
   return (
     <div className="flex h-full min-h-0 flex-col">
-      <div className="shrink-0 flex flex-wrap items-center justify-between gap-3 rounded-[14px] border border-white/70 bg-white/66 px-4 py-3 shadow-[0_14px_30px_-26px_rgba(51,39,30,0.2)] backdrop-blur-sm">
-        <div>
-          <p className="text-[12px] font-black tracking-normal text-[#174A3A]">
-            검색 결과
-          </p>
-          <h3
-            id="city-map-results-title"
-            className="mt-1 break-keep text-[22px] font-black leading-7 text-[#1D2421] max-sm:text-xl max-sm:leading-7"
-          >
-            표시된 소도시
-          </h3>
-        </div>
-        <span className="rounded-full border border-white/50 bg-[#FFFFFF]/80 px-3 py-1 text-[12px] font-black text-[#1D2421] shadow-sm">
+      <div className="flex shrink-0 items-baseline justify-between gap-3 border-b border-lv-line pb-3">
+        <h3
+          id="city-map-results-title"
+          className="break-keep text-[18px] font-bold leading-7 text-lv-ink"
+        >
+          검색 결과
+        </h3>
+        <span className="text-[13px] font-medium text-lv-mute">
           {firstVisibleResult}-{lastVisibleResult} / {filteredSmallCities.length}
           {filteredSmallCities.length !== activeCountryTotalCount ? ` (전체 ${activeCountryTotalCount})` : ''}
         </span>
@@ -57,7 +52,7 @@ export function CityMapListPanel({
         <ol
           aria-labelledby="city-map-results-title"
           data-testid="city-map-result-list"
-          className="mt-3 grid min-h-0 flex-1 content-start grid-cols-2 gap-2 overflow-y-auto pr-1 max-xl:overflow-visible max-sm:grid-cols-1"
+          className="min-h-0 flex-1 content-start divide-y divide-lv-line overflow-y-auto max-xl:overflow-visible"
         >
           {visibleCities.map((city) => {
             const isSelected = city.id === selectedSmallCity?.id
@@ -70,42 +65,40 @@ export function CityMapListPanel({
                   type="button"
                   aria-current={isSelected ? 'true' : undefined}
                   onClick={() => onSelectCityFromList(city)}
-                  className={`min-h-[88px] w-full rounded-[14px] border px-3 py-3 text-left transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421] ${
-                    isSelected
-                      ? 'border-[#C9D6CF]/70 bg-gradient-to-tr from-[#DFE9E3]/96 to-[#FFFFFF]/78 shadow-[0_16px_30px_-24px_rgba(51,39,30,0.3)]'
-                      : 'border-white/60 bg-white/58 shadow-sm hover:-translate-y-0.5 hover:border-[#C9D6CF]/60 hover:bg-[#FFFFFF]/78 hover:shadow-[0_14px_28px_-24px_rgba(51,39,30,0.24)]'
+                  className={`w-full px-2 py-3 text-left transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-lv-ink ${
+                    isSelected ? 'bg-lv-brand-soft' : 'hover:bg-lv-canvas'
                   }`}
                 >
                   <span className="grid grid-cols-[48px_minmax(0,1fr)] items-start gap-3">
-                    <span className="block size-12 overflow-hidden rounded-[10px] border border-white/70 bg-[#EEF3F0]">
+                    <span className="block size-12 overflow-hidden rounded-[8px] bg-lv-canvas">
                       {city.image ? (
                         <img src={city.image} alt="" className="h-full w-full object-cover" />
                       ) : (
-                        <span className="flex h-full w-full items-center justify-center text-[11px] font-black text-[#174A3A]">
+                        <span className="flex h-full w-full items-center justify-center text-[11px] font-semibold text-lv-mute">
                           {city.region}
                         </span>
                       )}
                     </span>
                     <span className="min-w-0">
                       <span className="flex min-w-0 items-center justify-between gap-2">
-                        <span className="truncate text-sm font-black leading-5 text-[#1D2421]">
+                        <span className="truncate text-[15px] font-bold leading-5 text-lv-ink">
                           {city.nameKo}
                         </span>
                         {festivalCount > 0 ? (
-                          <span className="shrink-0 rounded-[5px] bg-[#EEF3F0] px-1.5 py-0.5 text-[10px] font-black text-[#174A3A]">
+                          <span className="shrink-0 text-[12px] font-semibold text-lv-brand-ink">
                             행사 {festivalCount}
                           </span>
                         ) : null}
                       </span>
-                      <span className="mt-0.5 block truncate text-[12px] font-semibold leading-5 text-[#5A635E]">
+                      <span className="mt-0.5 block truncate text-[13px] font-medium leading-5 text-lv-sub">
                         {city.countryLabel} · {city.region}
                         {city.nameLocal ? ` · ${city.nameLocal}` : ''}
                       </span>
-                      <span className="mt-1 flex flex-wrap gap-1">
+                      <span className="mt-0.5 flex flex-wrap gap-2">
                         {visibleThemes.slice(0, 2).map((theme) => (
                           <span
                             key={`${city.id}-list-${theme}`}
-                            className="rounded-[5px] border border-white/60 bg-[#F7F8F7]/90 px-1.5 py-0.5 text-[10px] font-black text-[#5A635E]"
+                            className="text-[12px] font-medium text-lv-mute"
                           >
                             {theme}
                           </span>
@@ -119,11 +112,11 @@ export function CityMapListPanel({
           })}
         </ol>
       ) : (
-        <div className="mt-5 rounded-[12px] border border-white/40 bg-white/50 px-4 py-5 shadow-sm">
-          <p className="break-keep text-sm font-black leading-6 text-[#1D2421]">
+        <div className="mt-5 px-1 py-5">
+          <p className="break-keep text-[14px] font-bold leading-6 text-lv-ink">
             표시할 결과가 없습니다.
           </p>
-          <p className="mt-2 break-keep text-[12px] font-semibold leading-5 text-[#5A635E]">
+          <p className="mt-2 break-keep text-[13px] font-medium leading-5 text-lv-sub">
             검색어를 줄이거나 테마 필터를 초기화해 주세요.
           </p>
         </div>
@@ -132,18 +125,18 @@ export function CityMapListPanel({
       {filteredSmallCities.length > CITY_RESULTS_PER_PAGE ? (
         <nav
           aria-label="소도시 결과 페이지"
-          className="mt-3 flex min-h-12 shrink-0 items-center justify-center gap-4 rounded-[12px] border border-dashed border-[#C9D6CF]/60 bg-white/54 px-4 py-2 text-center shadow-sm"
+          className="flex min-h-12 shrink-0 items-center justify-center gap-4 border-t border-lv-line px-4 pt-3 text-center"
         >
           <button
             type="button"
             aria-label="이전 페이지"
             onClick={() => setPage(Math.max(1, currentPage - 1))}
             disabled={currentPage === 1}
-            className="inline-flex size-8 items-center justify-center rounded-full text-[#174A3A] transition hover:bg-[#DFE9E3] disabled:cursor-not-allowed disabled:opacity-30 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421]"
+            className="inline-flex size-8 items-center justify-center rounded-full text-lv-ink transition hover:bg-lv-canvas disabled:cursor-not-allowed disabled:opacity-30 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-lv-ink"
           >
             <ChevronLeft aria-hidden="true" size={18} strokeWidth={2.5} />
           </button>
-          <span className="min-w-16 text-center text-[12px] font-black text-[#5A635E]" aria-live="polite">
+          <span className="min-w-16 text-center text-[13px] font-medium text-lv-sub" aria-live="polite">
             {currentPage} / {totalPages}
           </span>
           <button
@@ -151,7 +144,7 @@ export function CityMapListPanel({
             aria-label="다음 페이지"
             onClick={() => setPage(Math.min(totalPages, currentPage + 1))}
             disabled={currentPage === totalPages}
-            className="inline-flex size-8 items-center justify-center rounded-full text-[#174A3A] transition hover:bg-[#DFE9E3] disabled:cursor-not-allowed disabled:opacity-30 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421]"
+            className="inline-flex size-8 items-center justify-center rounded-full text-lv-ink transition hover:bg-lv-canvas disabled:cursor-not-allowed disabled:opacity-30 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-lv-ink"
           >
             <ChevronRight aria-hidden="true" size={18} strokeWidth={2.5} />
           </button>

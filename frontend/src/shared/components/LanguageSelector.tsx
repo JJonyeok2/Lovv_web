@@ -45,9 +45,9 @@ export function LanguageSelector() {
         aria-expanded={isOpen}
         aria-label="언어 변경 / Change Language"
         onClick={toggleDropdown}
-        className="flex h-10 items-center gap-2 rounded-full border border-white/50 bg-[#FFFFFF]/60 px-4 text-sm font-bold text-[#1D2421] shadow-sm transition hover:scale-102 hover:border-[#C9D6CF] hover:bg-[#EEF3F0]/40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421]"
+        className="flex h-10 items-center gap-2 rounded-full border border-white/50 bg-[#fffffa]/60 px-4 text-sm font-bold text-[#33271E] shadow-sm transition hover:scale-102 hover:border-[#F3B489] hover:bg-[#FFF0E4]/40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E]"
       >
-        <Globe className="size-4 text-[#174A3A] animate-[spin_8s_linear_infinite]" />
+        <Globe className="size-4 text-[#A92B10] animate-[spin_8s_linear_infinite]" />
         <span>{activeLang.short}</span>
       </button>
 
@@ -66,12 +66,12 @@ export function LanguageSelector() {
                 role="option"
                 aria-selected={isSelected}
                 onClick={() => selectLanguage(lang.code)}
-                className={`flex min-h-10 w-full items-center justify-between gap-3 rounded-[14px] px-3.5 text-left text-sm font-bold text-[#1D2421] transition hover:bg-[#EEF3F0]/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#1D2421] ${
-                  isSelected ? 'bg-[#EEF3F0]/50 font-black' : ''
+                className={`flex min-h-10 w-full items-center justify-between gap-3 rounded-[14px] px-3.5 text-left text-sm font-bold text-[#33271E] transition hover:bg-[#FFF0E4]/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#33271E] ${
+                  isSelected ? 'bg-[#FFF0E4]/50 font-black' : ''
                 }`}
               >
                 <span>{lang.label}</span>
-                {isSelected && <Check className="size-4 text-[#174A3A] shrink-0" />}
+                {isSelected && <Check className="size-4 text-[#A92B10] shrink-0" />}
               </button>
             )
           })}

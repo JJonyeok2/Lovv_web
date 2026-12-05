@@ -60,18 +60,18 @@ const themeColors: Record<
     statusBarBg: 'bg-[#BEE3F8]',
   },
   history_tradition: {
-    selectedCard: 'border-[#174A3A] bg-[#EEF3F0] shadow-[0_18px_40px_-28px_rgba(169,43,16,0.55)]',
-    hoverBg: 'hover:bg-[#EEF3F0]',
-    badgeBgSelected: 'bg-[#EEF3F0]',
-    routeHintBgSelected: 'bg-[#F7F8F7] border border-[#FFDAD3]',
-    statusBarBg: 'bg-[#EEF3F0]',
+    selectedCard: 'border-[#A92B10] bg-[#FFF0E4] shadow-[0_18px_40px_-28px_rgba(169,43,16,0.55)]',
+    hoverBg: 'hover:bg-[#FFF0E4]',
+    badgeBgSelected: 'bg-[#FFF0E4]',
+    routeHintBgSelected: 'bg-[#FFF8F6] border border-[#FFDAD3]',
+    statusBarBg: 'bg-[#FFF0E4]',
   },
   food_local: {
-    selectedCard: 'border-[#DD6B20] bg-[#FAFBFA] shadow-[0_18px_40px_-28px_rgba(221,107,32,0.55)]',
-    hoverBg: 'hover:bg-[#FAFBFA]',
-    badgeBgSelected: 'bg-[#E8EFE9]',
-    routeHintBgSelected: 'bg-[#FAFBFA]/80 border border-[#E8EFE9]/50',
-    statusBarBg: 'bg-[#E8EFE9]',
+    selectedCard: 'border-[#DD6B20] bg-[#FFFAF0] shadow-[0_18px_40px_-28px_rgba(221,107,32,0.55)]',
+    hoverBg: 'hover:bg-[#FFFAF0]',
+    badgeBgSelected: 'bg-[#FEEBC8]',
+    routeHintBgSelected: 'bg-[#FFFAF0]/80 border border-[#FEEBC8]/50',
+    statusBarBg: 'bg-[#FEEBC8]',
   },
   nature_trekking: {
     selectedCard: 'border-[#38A169] bg-[#F0FFF4] shadow-[0_18px_40px_-28px_rgba(56,161,105,0.55)]',
@@ -130,7 +130,7 @@ export function OnboardingPreferenceView({
               type="button"
               onClick={onLogoHome}
               aria-label="홈으로 돌아가기"
-              className="inline-flex rounded-[14px] transition hover:scale-[1.02] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1D2421]"
+              className="inline-flex rounded-[14px] transition hover:scale-[1.02] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#33271E]"
             >
               <img src={logoImage} alt="Lovv" className="h-16 w-[116px] object-contain" />
             </button>
@@ -151,16 +151,16 @@ export function OnboardingPreferenceView({
               data-testid="onboarding-hero-panel"
               className="lovv-onboarding-hero-panel lovv-liquid-panel min-w-0 rounded-[28px] border border-white/60 p-7 shadow-[0_24px_70px_-48px_rgba(51,39,30,0.42)] max-sm:p-5"
             >
-              <p className="text-sm font-bold tracking-normal text-[#1D2421]">
+              <p className="text-sm font-bold uppercase tracking-[0.18em] text-[#33271E]">
                 {t('onboarding.hero_sub')}
               </p>
               <h1
                 id="onboarding-title"
-                className="mt-4 max-w-[820px] break-keep text-[56px] font-bold leading-[64px] text-[#1D2421] max-sm:text-[34px] max-sm:leading-[42px]"
+                className="mt-4 max-w-[820px] break-keep text-[56px] font-bold leading-[64px] text-[#33271E] max-sm:text-[34px] max-sm:leading-[42px]"
               >
                 {isPreferenceEditView ? t('onboarding.hero_title_edit') : t('onboarding.hero_title_new')}
               </h1>
-              <p className="mt-5 max-w-[680px] break-keep text-base leading-7 text-[#1D2421] max-sm:text-[15px] max-sm:leading-6">
+              <p className="mt-5 max-w-[680px] break-keep text-base leading-7 text-[#33271E] max-sm:text-[15px] max-sm:leading-6">
                 {isPreferenceEditView
                   ? t('onboarding.hero_desc_edit')
                   : t('onboarding.hero_desc_new')}
@@ -170,8 +170,8 @@ export function OnboardingPreferenceView({
             <section className="mt-9">
               <div className="flex items-end justify-between gap-5 max-md:block">
                 <div className="min-w-0">
-                  <p className="text-sm font-semibold text-[#1D2421]">{t('onboarding.choose_title')}</p>
-                  <h2 className="mt-2 break-keep text-[28px] font-bold leading-9 text-[#1D2421] max-sm:text-2xl max-sm:leading-8">
+                  <p className="text-sm font-semibold text-[#33271E]">{t('onboarding.choose_title')}</p>
+                  <h2 className="mt-2 break-keep text-[28px] font-bold leading-9 text-[#33271E] max-sm:text-2xl max-sm:leading-8">
                     {t('onboarding.choose_subtitle')}
                   </h2>
                 </div>
@@ -193,36 +193,36 @@ export function OnboardingPreferenceView({
                       aria-pressed={isSelected}
                       aria-disabled={isMaxed}
                       onClick={() => onToggleTheme(theme.id)}
-                      className={`flex h-full min-w-0 flex-col overflow-hidden rounded-[22px] border p-5 text-left transition hover:-translate-y-0.5 ${colors.hoverBg} focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421] max-lg:min-h-[196px] ${
+                      className={`flex h-full min-w-0 flex-col overflow-hidden rounded-[22px] border p-5 text-left transition hover:-translate-y-0.5 ${colors.hoverBg} focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E] max-lg:min-h-[196px] ${
                         isSelected
                           ? `lovv-onboarding-theme-card lovv-onboarding-theme-card-selected ${colors.selectedCard}`
                           : isMaxed
-                            ? 'lovv-onboarding-theme-card border-transparent bg-[#FFFFFF] opacity-55'
-                            : 'lovv-onboarding-theme-card border-transparent bg-[#FFFFFF] shadow-[0_10px_28px_-26px_rgba(51,39,30,0.24)]'
+                            ? 'lovv-onboarding-theme-card border-transparent bg-[#fffffa] opacity-55'
+                            : 'lovv-onboarding-theme-card border-transparent bg-[#fffffa] shadow-[0_10px_28px_-26px_rgba(51,39,30,0.24)]'
                       }`}
                     >
                       <span className="flex shrink-0 items-center justify-between gap-3">
-                        <span className="text-[11px] font-bold tracking-normal text-[#1D2421]">
+                        <span className="text-[11px] font-bold uppercase tracking-[0.16em] text-[#33271E]">
                           NO. {String(index + 1).padStart(2, '0')}
                         </span>
                         <span
-                          className={`inline-flex h-[30px] shrink-0 items-center rounded-full px-3 text-[12px] font-bold text-[#1D2421] ${
-                            isSelected ? colors.badgeBgSelected : 'bg-[#EEF3F0]'
+                          className={`inline-flex h-[30px] shrink-0 items-center rounded-full px-3 text-[12px] font-bold text-[#33271E] ${
+                            isSelected ? colors.badgeBgSelected : 'bg-[#FFF0E4]'
                           }`}
                         >
                           {t('themes.' + theme.id + '.shortLabel')}
                         </span>
                       </span>
                       <span className="mt-5 min-h-0">
-                        <span className="block break-keep text-[23px] font-bold leading-8 text-[#1D2421] max-sm:text-xl max-sm:leading-7">
+                        <span className="block break-keep text-[23px] font-bold leading-8 text-[#33271E] max-sm:text-xl max-sm:leading-7">
                           {t('themes.' + theme.id + '.label')}
                         </span>
-                        <span className="mt-2 block line-clamp-2 break-keep text-sm leading-6 text-[#1D2421] max-sm:text-[13px] max-sm:leading-5">
+                        <span className="mt-2 block line-clamp-2 break-keep text-sm leading-6 text-[#33271E] max-sm:text-[13px] max-sm:leading-5">
                           {t('themes.' + theme.id + '.description')}
                         </span>
                       </span>
-                      <span className={`mt-auto block w-full shrink-0 rounded-[12px] px-3 py-2 line-clamp-2 break-keep text-[12px] font-semibold leading-5 text-[#1D2421] ${
-                        isSelected ? colors.routeHintBgSelected : 'bg-[#F7F8F7]'
+                      <span className={`mt-auto block w-full shrink-0 rounded-[12px] px-3 py-2 line-clamp-2 break-keep text-[12px] font-semibold leading-5 text-[#33271E] ${
+                        isSelected ? colors.routeHintBgSelected : 'bg-[#FFF8F6]'
                       }`}>
                         {t('preferences.' + theme.id + '.routeHint')}
                       </span>
@@ -242,14 +242,14 @@ export function OnboardingPreferenceView({
                       return (
                         <span
                           key={themeId}
-                          className={`inline-flex h-auto min-h-[32px] max-w-full items-center justify-center rounded-full px-4 py-1 text-center text-[12px] font-semibold leading-5 text-[#1D2421] ${colors.statusBarBg}`}
+                          className={`inline-flex h-auto min-h-[32px] max-w-full items-center justify-center rounded-full px-4 py-1 text-center text-[12px] font-semibold leading-5 text-[#33271E] ${colors.statusBarBg}`}
                         >
                           #{t('themes.' + themeId + '.shortLabel')}
                         </span>
                       )
                     })
                   ) : (
-                    <span className="inline-flex h-auto min-h-[32px] max-w-full items-center justify-center rounded-full bg-[#F7F8F7] px-4 py-1 text-center text-[12px] font-semibold leading-5 text-[#1D2421]">
+                    <span className="inline-flex h-auto min-h-[32px] max-w-full items-center justify-center rounded-full bg-[#FFF8F6] px-4 py-1 text-center text-[12px] font-semibold leading-5 text-[#33271E]">
                       {t('onboarding.action_notice')}
                     </span>
                   )}
@@ -259,7 +259,7 @@ export function OnboardingPreferenceView({
                     <button
                       type="button"
                       onClick={onCancelPreferenceEdit}
-                      className="inline-flex h-auto min-h-[48px] items-center justify-center rounded-full border border-[#C9D6CF] bg-[#FFFFFF] px-5 text-center text-sm font-semibold leading-5 text-[#1D2421] transition hover:border-[#1F5F4A] hover:bg-[#DFE9E3] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421]"
+                      className="inline-flex h-auto min-h-[48px] items-center justify-center rounded-full border border-[#F3B489] bg-[#fffffa] px-5 text-center text-sm font-semibold leading-5 text-[#33271E] transition hover:border-[#F36B12] hover:bg-[#FFE0CA] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E]"
                     >
                       {t('onboarding.cancel_edit')}
                     </button>
@@ -268,7 +268,7 @@ export function OnboardingPreferenceView({
                     type="button"
                     onClick={isPreferenceEditView ? onSavePreferenceEdit : onEnterMainWithPreference}
                     disabled={!hasValidThemeSelection || isPreferenceSaving}
-                    className="inline-flex h-auto min-h-[48px] w-[220px] items-center justify-center rounded-full border border-[#174A3A] bg-[#1F5F4A] px-5 text-center text-sm font-semibold leading-5 text-white shadow-[0_2px_3px_rgba(0,0,0,0.04)] transition hover:border-[#174A3A] hover:bg-[#2F7A60] disabled:cursor-not-allowed disabled:opacity-45 disabled:hover:bg-[#1F5F4A] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421] max-md:w-full"
+                    className="inline-flex h-auto min-h-[48px] w-[220px] items-center justify-center rounded-full border border-[#A92B10] bg-[#F36B12] px-5 text-center text-sm font-semibold leading-5 text-[#33271E] shadow-[0_2px_3px_rgba(0,0,0,0.04)] transition hover:border-[#A92B10] hover:bg-[#FF8A2A] disabled:cursor-not-allowed disabled:opacity-45 disabled:hover:bg-[#F36B12] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E] max-md:w-full"
                   >
                     {isPreferenceSaving
                       ? t('onboarding.saving')
@@ -279,7 +279,7 @@ export function OnboardingPreferenceView({
                 </div>
               </div>
               {themeSelectionNotice ? (
-                <p role="status" className="mt-3 break-keep text-sm font-bold leading-6 text-[#174A3A]">
+                <p role="status" className="mt-3 break-keep text-sm font-bold leading-6 text-[#A92B10]">
                   {themeSelectionNotice}
                 </p>
               ) : null}
@@ -293,10 +293,10 @@ export function OnboardingPreferenceView({
             >
               <div className="lovv-onboarding-preview-media group relative overflow-hidden rounded-[24px] border border-white/50">
                 <div className="absolute left-5 right-5 top-5 z-10 flex items-center justify-between gap-3">
-                  <span className="text-[11px] font-bold tracking-normal text-[#1D2421]">
+                  <span className="text-[11px] font-bold uppercase tracking-[0.16em] text-[#33271E]">
                     {t('onboarding.selected_theme_label')}
                   </span>
-                  <span className="rounded-full bg-[#EEF3F0] px-3 py-1 text-[12px] font-bold text-[#1D2421] shadow-[0_10px_24px_-22px_rgba(51,39,30,0.28)]">
+                  <span className="rounded-full bg-[#FFF0E4] px-3 py-1 text-[12px] font-bold text-[#33271E] shadow-[0_10px_24px_-22px_rgba(51,39,30,0.28)]">
                     {selectedPreviewThemePosition} · {t('themes.' + selectedPreviewPreference.themeId + '.label')}
                   </span>
                 </div>
@@ -305,8 +305,8 @@ export function OnboardingPreferenceView({
                   alt={t('onboarding.featured_label', { city: selectedPreviewPrimaryImage.city })}
                   className="h-[360px] w-full object-cover max-lg:h-[260px] max-sm:h-[200px]"
                 />
-                <div className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-3 bg-gradient-to-t from-[#1D2421]/80 via-[#1D2421]/24 to-transparent p-5">
-                  <span className="min-w-0 rounded-full bg-[#FFFFFF]/95 px-4 py-2 text-[12px] font-bold text-[#1D2421] shadow-[0_10px_30px_-22px_rgba(0,0,0,0.5)]">
+                <div className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-3 bg-gradient-to-t from-[#33271E]/80 via-[#33271E]/24 to-transparent p-5">
+                  <span className="min-w-0 rounded-full bg-[#fffffa]/95 px-4 py-2 text-[12px] font-bold text-[#33271E] shadow-[0_10px_30px_-22px_rgba(0,0,0,0.5)]">
                     {t('onboarding.current_display', { city: selectedPreviewPrimaryImage.city })}
                   </span>
                   {selectedPreviewTrayCover && !isPreviewTrayOpen ? (
@@ -315,7 +315,7 @@ export function OnboardingPreferenceView({
                       aria-label={t('onboarding.list_open_label', { city: selectedPreviewTrayCover.city, count: selectedPreviewThumbnails.length })}
                       aria-expanded={false}
                       onClick={() => onPreviewTrayOpenChange(true)}
-                      className="w-[98px] shrink-0 overflow-hidden rounded-[14px] bg-[#FFFFFF]/95 p-1 text-[#1D2421] shadow-[0_18px_36px_-24px_rgba(0,0,0,0.5)] transition hover:-translate-y-0.5 hover:bg-[#DFE9E3] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FFFFFF] max-sm:w-[86px]"
+                      className="w-[98px] shrink-0 overflow-hidden rounded-[14px] bg-[#fffffa]/95 p-1 text-[#33271E] shadow-[0_18px_36px_-24px_rgba(0,0,0,0.5)] transition hover:-translate-y-0.5 hover:bg-[#FFE0CA] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#fffffa] max-sm:w-[86px]"
                     >
                       <img
                         src={selectedPreviewTrayCover.image}
@@ -331,7 +331,7 @@ export function OnboardingPreferenceView({
                     <div
                       role="group"
                       aria-label="선택한 테마 이미지 목록"
-                      className="grid max-w-[194px] shrink-0 grid-cols-2 gap-2 rounded-[16px] bg-[#FFFFFF]/92 p-2 shadow-[0_18px_36px_-24px_rgba(0,0,0,0.5)] max-sm:max-w-[calc(100%-8rem)] max-sm:auto-cols-[76px] max-sm:grid-flow-col max-sm:grid-cols-none max-sm:overflow-x-auto"
+                      className="grid max-w-[194px] shrink-0 grid-cols-2 gap-2 rounded-[16px] bg-[#fffffa]/92 p-2 shadow-[0_18px_36px_-24px_rgba(0,0,0,0.5)] max-sm:max-w-[calc(100%-8rem)] max-sm:auto-cols-[76px] max-sm:grid-flow-col max-sm:grid-cols-none max-sm:overflow-x-auto"
                     >
                       {selectedPreviewThumbnails.map((previewImage) => (
                         <button
@@ -339,7 +339,7 @@ export function OnboardingPreferenceView({
                           type="button"
                           aria-label={t('onboarding.view_larger_label', { city: previewImage.city })}
                           onClick={() => onSelectPreviewImage(previewImage.key)}
-                          className="w-[86px] overflow-hidden rounded-[12px] bg-[#EEF3F0] p-1 text-[#1D2421] transition hover:-translate-y-0.5 hover:bg-[#DFE9E3] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FFFFFF] max-sm:w-[76px]"
+                          className="w-[86px] overflow-hidden rounded-[12px] bg-[#FFF0E4] p-1 text-[#33271E] transition hover:-translate-y-0.5 hover:bg-[#FFE0CA] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#fffffa] max-sm:w-[76px]"
                         >
                           <img
                             src={previewImage.image}
@@ -357,11 +357,11 @@ export function OnboardingPreferenceView({
               </div>
 
               <div className="px-2 pb-2 pt-5">
-                <p className="text-sm font-semibold text-[#1D2421]">{t('onboarding.route_note_sub')}</p>
-                <h2 className="mt-2 break-keep text-[34px] font-bold leading-10 text-[#1D2421] max-sm:text-3xl max-sm:leading-9">
+                <p className="text-sm font-semibold text-[#33271E]">{t('onboarding.route_note_sub')}</p>
+                <h2 className="mt-2 break-keep text-[34px] font-bold leading-10 text-[#33271E] max-sm:text-3xl max-sm:leading-9">
                   {activeThemeIds.map(themeId => t('themes.' + themeId + '.label')).join(' · ')}
                 </h2>
-                <p className="mt-4 line-clamp-3 break-keep text-sm leading-6 text-[#1D2421]">
+                <p className="mt-4 line-clamp-3 break-keep text-sm leading-6 text-[#33271E]">
                   {activeThemePreferences
                     .map((preference) => t('preferences.' + preference.themeId + '.editorialNote'))
                     .slice(0, 2)
@@ -369,10 +369,10 @@ export function OnboardingPreferenceView({
                 </p>
 
                 <div className="lovv-onboarding-route-note mt-5 rounded-[18px] border border-white/55 p-4">
-                  <p className="text-[12px] font-bold tracking-normal text-[#1D2421]">
+                  <p className="text-[12px] font-bold uppercase tracking-[0.14em] text-[#33271E]">
                     {t('onboarding.route_note_title')}
                   </p>
-                  <p className="mt-2 line-clamp-2 break-keep text-sm font-bold leading-6 text-[#1D2421]">
+                  <p className="mt-2 line-clamp-2 break-keep text-sm font-bold leading-6 text-[#33271E]">
                     {activeThemePreferences
                       .map((preference) => t('preferences.' + preference.themeId + '.routeHint'))
                       .slice(0, 2)
@@ -380,7 +380,7 @@ export function OnboardingPreferenceView({
                   </p>
                 </div>
 
-                <p className="mt-5 line-clamp-3 break-keep text-[13px] leading-6 text-[#1D2421]">
+                <p className="mt-5 line-clamp-3 break-keep text-[13px] leading-6 text-[#33271E]">
                   {isPreferenceEditView
                     ? t('onboarding.limitations_notice_edit')
                     : t('onboarding.limitations_notice')}

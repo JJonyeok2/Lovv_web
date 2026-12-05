@@ -32,7 +32,7 @@ export function MonthlyRecommendationMedia({ image, altText }: MonthlyRecommenda
 
   if (!imageSource || hasImageError) {
     return (
-      <div className="absolute inset-0 flex h-full w-full items-center justify-center bg-[#EEF3F0] px-6 text-center text-sm font-black text-[#4F5A54]">
+      <div className="absolute inset-0 flex h-full w-full items-center justify-center bg-[#FFF0E4] px-6 text-center text-sm font-black text-[#7A5A45]">
         이미지 준비 중입니다.
       </div>
     )
@@ -159,19 +159,19 @@ export function HomeRecommendationSlider({
   const sectionHeader = (
     <div className="mb-6 flex items-end justify-between gap-6 max-md:flex-col max-md:items-start">
       <div className="min-w-0">
-        <p className="text-sm font-bold tracking-normal text-[#1F5F4A]">
+        <p className="text-sm font-bold uppercase tracking-[0.16em] text-[#F36B12]">
           FOR YOU
         </p>
         <h2
           id="monthly-recommendations-title"
           aria-label="이번 달 추천 소도시"
-          className="mt-3 break-keep text-[34px] font-black leading-10 text-[#1D2421] max-sm:text-[28px] max-sm:leading-9"
+          className="mt-3 break-keep text-[34px] font-black leading-10 text-[#33271E] max-sm:text-[28px] max-sm:leading-9"
         >
           {currentUser?.name
             ? `${currentUser.name.split(' ')[0]} 님을 위한 추천`
             : '수아 님을 위한 추천'}
         </h2>
-        <p className="mt-3 max-w-[660px] break-keep text-sm font-semibold leading-6 text-[#1D2421]">
+        <p className="mt-3 max-w-[660px] break-keep text-sm font-semibold leading-6 text-[#33271E]">
           {isPersonalized
             ? '지난번 다녀오신 소도시의 분위기를 기억해, 비슷한 곳을 골랐어요'
             : isPersonalizedRecommendationsLoading && hasPersonalizationSignal
@@ -190,16 +190,16 @@ export function HomeRecommendationSlider({
         className="mx-auto max-w-[1440px] px-[55px] pb-0 max-sm:px-5"
       >
         {sectionHeader}
-        <div className="grid gap-3 rounded-[26px] border border-white/60 bg-[#FFFFFF]/20 p-4 shadow-[0_18px_54px_-44px_rgba(51,39,30,0.15)] backdrop-blur-xl md:grid-cols-3 lg:grid-cols-6">
+        <div className="grid gap-3 rounded-[26px] border border-white/60 bg-[#fffffa]/20 p-4 shadow-[0_18px_54px_-44px_rgba(51,39,30,0.15)] backdrop-blur-xl md:grid-cols-3 lg:grid-cols-6">
           {Array.from({ length: 6 }, (_, index) => (
             <div
               key={`monthly-empty-${index}`}
               className="flex min-h-[220px] flex-col justify-between rounded-[18px] border border-white/60 bg-white/45 p-4 shadow-sm"
             >
-              <span className="h-6 w-20 rounded-full bg-[#EEF3F0]" />
+              <span className="h-6 w-20 rounded-full bg-[#FFF0E4]" />
               <div>
-                <p className="text-sm font-black text-[#1D2421]">추천 대기 중</p>
-                <p className="mt-2 break-keep text-[12px] font-semibold leading-5 text-[#4F5A54]">
+                <p className="text-sm font-black text-[#33271E]">추천 대기 중</p>
+                <p className="mt-2 break-keep text-[12px] font-semibold leading-5 text-[#7A5A45]">
                   {currentRecommendationMonth}월 추천 데이터가 준비되면 이 칸에 표시됩니다.
                 </p>
               </div>
@@ -261,7 +261,7 @@ export function HomeRecommendationSlider({
       {/* 2. Premium Grid Card Slot layouts (6 cards or 7 cards based on personalization) */}
       <div
         data-testid="monthly-recommendation-grid-visible"
-        className={`flex gap-3 overflow-x-auto pb-3 lg:grid lg:gap-3 lg:pb-0 rounded-[26px] border border-white/60 bg-[#FFFFFF]/20 p-4 shadow-[0_18px_54px_-44px_rgba(51,39,30,0.15)] backdrop-blur-xl ${
+        className={`flex gap-3 overflow-x-auto pb-3 lg:grid lg:gap-3 lg:pb-0 rounded-[26px] border border-white/60 bg-[#fffffa]/20 p-4 shadow-[0_18px_54px_-44px_rgba(51,39,30,0.15)] backdrop-blur-xl ${
           isPersonalized 
             ? 'lg:grid-cols-7' 
             : 'lg:grid-cols-6'
@@ -273,17 +273,17 @@ export function HomeRecommendationSlider({
           const isTimingCard = card.cardType === 'timing'
           const isDiscoveryCard = card.cardType === 'discovery'
 
-          let tagClass = 'bg-[#DFE9E3] border-white/60 text-[#1D2421]'
+          let tagClass = 'bg-[#FFE0CA] border-white/60 text-[#33271E]'
           if (isPersonalizedCard) {
             tagClass = 'bg-[#F0E8FF] border-[#D8B4FE] text-[#5B21B6]'
           } else if (isTimingCard) {
-            tagClass = 'bg-gradient-to-tr from-[#1F5F4A] to-[#2F7A60] text-white border-transparent'
+            tagClass = 'bg-gradient-to-tr from-[#F36B12] to-[#FF8A2A] text-white border-transparent'
           } else if (isDiscoveryCard) {
             tagClass = 'bg-[#E8F0E8] border-[#A7F3D0] text-[#2D5A3D]'
           }
 
-          let cardBorderClass = 'border-white/20 bg-[#1D2421]/95 shadow-sm'
-          let gradientClass = 'from-[#141A17]/95 via-[#141A17]/35 to-transparent'
+          let cardBorderClass = 'border-white/20 bg-[#33271E]/95 shadow-sm'
+          let gradientClass = 'from-[#1F1A17]/95 via-[#1F1A17]/35 to-transparent'
           const textTitleClass = 'text-white font-black'
           const textSubtitleClass = 'text-white/70 font-bold'
 
@@ -298,7 +298,7 @@ export function HomeRecommendationSlider({
               key={`${card.cardType}-${idx}-${rec.id}`}
               type="button"
               onClick={() => onOpenMonthlyRecommendationDetail(rec)}
-              className={`group/card relative flex flex-col justify-between overflow-hidden rounded-[18px] border p-3.5 text-left transition-all duration-300 ease-out hover:-translate-y-1 hover:shadow-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#1F5F4A] min-h-[260px] max-lg:min-h-[260px] max-lg:w-[240px] max-lg:shrink-0 max-lg:snap-start ${cardBorderClass} hover:border-[#1F5F4A]`}
+              className={`group/card relative flex flex-col justify-between overflow-hidden rounded-[18px] border p-3.5 text-left transition-all duration-300 ease-out hover:-translate-y-1 hover:shadow-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#F36B12] min-h-[260px] max-lg:min-h-[260px] max-lg:w-[240px] max-lg:shrink-0 max-lg:snap-start ${cardBorderClass} hover:border-[#F36B12]`}
             >
               <div className="absolute inset-0 z-0 opacity-85 transition-opacity duration-300 group-hover/card:opacity-100">
                 <MonthlyRecommendationMedia
@@ -314,7 +314,7 @@ export function HomeRecommendationSlider({
                     {card.timingTag}
                   </span>
                   {card.isCurrent && (
-                    <span className="rounded-full bg-gradient-to-tr from-[#1F5F4A] to-[#2F7A60] px-2 py-0.5 text-[9px] font-black text-white shadow-sm border border-transparent">
+                    <span className="rounded-full bg-gradient-to-tr from-[#F36B12] to-[#FF8A2A] px-2 py-0.5 text-[9px] font-black text-white shadow-sm border border-transparent">
                       현재 기준
                     </span>
                   )}
@@ -325,7 +325,7 @@ export function HomeRecommendationSlider({
               </div>
 
               <div className="relative z-10 w-full mt-auto pt-3 border-t border-white/15">
-                <p className={`text-[9px] tracking-normal ${textSubtitleClass}`}>
+                <p className={`text-[9px] uppercase tracking-[0.12em] ${textSubtitleClass}`}>
                   {card.subtitle}
                 </p>
                 <h3 className={`mt-1 break-keep text-[13px] leading-snug ${textTitleClass} line-clamp-2`}>
@@ -363,7 +363,7 @@ export function HomeRecommendationSlider({
           aria-label="이전 추천 보기"
           disabled={monthlyRecommendationMotion !== 'idle'}
           onClick={() => moveMonthlyRecommendation(-1)}
-          className="absolute left-7 top-1/2 z-20 flex size-12 -translate-y-1/2 items-center justify-center rounded-full border border-white/80 bg-white/90 text-2xl font-black text-[#1D2421] opacity-0 shadow-[0_16px_34px_-22px_rgba(51,39,30,0.48)] transition hover:bg-[#EEF3F0] focus-visible:opacity-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421] disabled:cursor-not-allowed disabled:opacity-40 group-hover/carousel:opacity-100 max-md:left-6 max-md:top-[45%]"
+          className="absolute left-7 top-1/2 z-20 flex size-12 -translate-y-1/2 items-center justify-center rounded-full border border-white/80 bg-white/90 text-2xl font-black text-[#33271E] opacity-0 shadow-[0_16px_34px_-22px_rgba(51,39,30,0.48)] transition hover:bg-[#FFF0E4] focus-visible:opacity-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E] disabled:cursor-not-allowed disabled:opacity-40 group-hover/carousel:opacity-100 max-md:left-6 max-md:top-[45%]"
         >
           ‹
         </button>
@@ -372,7 +372,7 @@ export function HomeRecommendationSlider({
           aria-label="다음 추천 보기"
           disabled={monthlyRecommendationMotion !== 'idle'}
           onClick={() => moveMonthlyRecommendation(1)}
-          className="absolute right-7 top-1/2 z-20 flex size-12 -translate-y-1/2 items-center justify-center rounded-full border border-white/80 bg-white/90 text-2xl font-black text-[#1D2421] opacity-0 shadow-[0_16px_34px_-22px_rgba(51,39,30,0.48)] transition hover:bg-[#EEF3F0] focus-visible:opacity-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421] disabled:cursor-not-allowed disabled:opacity-40 group-hover/carousel:opacity-100 max-md:right-6 max-md:top-[45%]"
+          className="absolute right-7 top-1/2 z-20 flex size-12 -translate-y-1/2 items-center justify-center rounded-full border border-white/80 bg-white/90 text-2xl font-black text-[#33271E] opacity-0 shadow-[0_16px_34px_-22px_rgba(51,39,30,0.48)] transition hover:bg-[#FFF0E4] focus-visible:opacity-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#33271E] disabled:cursor-not-allowed disabled:opacity-40 group-hover/carousel:opacity-100 max-md:right-6 max-md:top-[45%]"
         >
           ›
         </button>
@@ -398,7 +398,7 @@ export function HomeRecommendationSlider({
                   ? onOpenMonthlyRecommendationDetail(recommendation)
                   : moveMonthlyRecommendation(placement === 'previous' ? -1 : 1)
               }
-              className={`lovv-monthly-card group/card relative min-w-0 overflow-hidden rounded-[18px] border border-transparent bg-[#1D2421] text-left shadow-[0_18px_50px_-34px_rgba(51,39,30,0.45)] transition-[border-color,box-shadow,transform] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-1 hover:border-[#174A3A] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1D2421] motion-reduce:transform-none motion-reduce:transition-none ${
+              className={`lovv-monthly-card group/card relative min-w-0 overflow-hidden rounded-[18px] border border-transparent bg-[#33271E] text-left shadow-[0_18px_50px_-34px_rgba(51,39,30,0.45)] transition-[border-color,box-shadow,transform] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-1 hover:border-[#A92B10] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#33271E] motion-reduce:transform-none motion-reduce:transition-none ${
                 isFeatured
                   ? 'min-h-[500px] max-md:min-h-[430px]'
                   : 'min-h-[330px] opacity-[0.78] max-md:min-h-[230px]'
@@ -410,21 +410,21 @@ export function HomeRecommendationSlider({
                 image={recommendation.image}
                 altText={`${recommendation.preference.cityPair} 추천 소도시 이미지`}
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#141A17]/88 via-[#141A17]/28 to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#1F1A17]/88 via-[#1F1A17]/28 to-transparent" />
               <div className="relative z-10 flex h-full min-h-[inherit] flex-col justify-between gap-5 p-7 text-white max-sm:p-5">
                 <div className="flex flex-wrap items-center gap-2">
-                  <span className="rounded-[5px] border border-white/60 bg-white/80 px-3 py-1 text-[12px] font-black text-[#1D2421] shadow-sm">
+                  <span className="rounded-[5px] border border-white/60 bg-white/80 px-3 py-1 text-[12px] font-black text-[#33271E] shadow-sm">
                     {recommendation.badge}
                   </span>
                   {isCurrentRecommendation ? (
-                    <span className="rounded-[5px] border border-white/40 bg-gradient-to-tr from-[#1F5F4A] to-[#2F7A60] px-3 py-1 text-[12px] font-black text-[#1D2421] shadow-sm">
+                    <span className="rounded-[5px] border border-white/40 bg-gradient-to-tr from-[#F36B12] to-[#FF8A2A] px-3 py-1 text-[12px] font-black text-[#33271E] shadow-sm">
                       현재 기준
                     </span>
                   ) : null}
                 </div>
 
                 <div>
-                  <p className="text-[12px] font-bold tracking-normal text-white/80">
+                  <p className="text-[12px] font-bold uppercase tracking-[0.12em] text-white/80">
                     {recommendation.preference.cityPair}
                   </p>
                   <h3

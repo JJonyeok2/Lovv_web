@@ -48,28 +48,21 @@ export function CityMapFilters({
   const hasActiveFilters = cityMapQuery.trim().length > 0 || selectedSmallCityThemes.length > 0
 
   return (
-    <>
-      <div className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-4 rounded-[18px] border border-white/70 bg-white/62 px-5 py-4 shadow-[0_14px_34px_-30px_rgba(51,39,30,0.18)] backdrop-blur-md max-lg:grid-cols-1 max-sm:p-4">
+    <div className="border-b border-lv-line pb-5">
+      <div className="flex items-end justify-between gap-6 max-lg:flex-col max-lg:items-start">
         <div className="min-w-0">
-          <p className="text-[12px] font-bold tracking-normal text-[#174A3A]">
-            지도에서 고르기
-          </p>
           <h2
             id="city-map-discovery-title"
-            className="mt-2 break-keep text-[28px] font-black leading-9 text-[#1D2421] max-sm:text-[24px] max-sm:leading-8"
+            className="break-keep text-[26px] font-black leading-9 tracking-[-0.02em] text-lv-ink max-sm:text-[22px] max-sm:leading-8"
           >
             가고 싶은 곳 찾아보기
           </h2>
-          <p className="mt-2 max-w-[720px] break-keep text-[13px] font-semibold leading-5 text-[#5E4B42]">
-            검색어와 테마로 후보를 좁힌 뒤 지도에서 소도시를 고릅니다.
+          <p className="mt-1 break-keep text-[14px] font-medium leading-6 text-lv-sub">
+            검색어와 테마로 후보를 좁히고, 지도에서 도시를 누르면 오른쪽에 정보가 열립니다.
           </p>
         </div>
 
-        <div
-          role="group"
-          aria-label="국가 선택"
-          className="relative isolate inline-grid min-w-[128px] grid-cols-1 overflow-hidden rounded-full border border-white/70 bg-[#FFFFFF]/54 p-1 shadow-[inset_0_0_0_1px_rgba(255,255,255,0.54),0_12px_28px_-24px_rgba(51,39,30,0.3)] backdrop-blur-sm max-sm:min-w-0"
-        >
+        <div role="group" aria-label="국가 선택" className="flex shrink-0 gap-1">
           {visibleCountryOptions.map((option) => {
             const isSelected = option.country === cityMapCountry
 
@@ -79,10 +72,10 @@ export function CityMapFilters({
                 type="button"
                 aria-pressed={isSelected}
                 onClick={() => onSelectCountry(option.country)}
-                className={`relative z-10 min-h-11 rounded-full border border-transparent bg-transparent px-4 text-sm font-black transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421] ${
+                className={`min-h-9 rounded-full border px-4 text-[13px] font-bold transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-lv-ink ${
                   isSelected
-                    ? 'cursor-default bg-gradient-to-tr from-[#1F5F4A] to-[#2F7A60] text-[#1D2421] shadow-[0_6px_14px_-8px_rgba(243,107,18,0.5)]'
-                    : 'text-[#5A635E] hover:bg-white/30 hover:text-[#1D2421]'
+                    ? 'cursor-default border-lv-ink bg-lv-ink text-white'
+                    : 'border-lv-line bg-white text-lv-sub hover:border-lv-ink hover:text-lv-ink'
                 }`}
               >
                 {option.label}
@@ -92,59 +85,57 @@ export function CityMapFilters({
         </div>
       </div>
 
-      <div className="mb-4 mt-4 rounded-[18px] border border-white/70 bg-white/64 p-3 shadow-[0_12px_28px_-26px_rgba(51,39,30,0.18)] backdrop-blur-md">
-        <div className="grid grid-cols-[minmax(0,1fr)_auto] gap-3 max-md:grid-cols-1">
-          <label className="min-w-0">
-            <span className="sr-only">소도시 검색어</span>
-            <input
-              value={cityMapQuery}
-              onChange={(event) => {
-                onQueryChange(event.target.value)
-                onSetPanelMode('list')
-              }}
-              disabled={!canUseSmallCityCatalog}
-              placeholder="도시, 지역, 테마 검색"
-              className="min-h-11 w-full rounded-[14px] border border-white/70 bg-[#FFFFFF]/82 px-4 text-sm font-bold text-[#1D2421] outline-none transition-all placeholder:text-[#707A74] disabled:cursor-not-allowed disabled:opacity-60 focus:border-[#1F5F4A] focus:bg-white focus:ring-4 focus:ring-[#1F5F4A]/10"
-            />
-          </label>
-          <button
-            type="button"
-            onClick={onClearFilters}
-            disabled={!hasActiveFilters || !canUseSmallCityCatalog}
-            className="inline-flex min-h-11 items-center justify-center rounded-[14px] border border-white/70 bg-[#FFFFFF]/72 px-5 text-sm font-black text-[#1D2421] shadow-sm transition hover:-translate-y-0.5 hover:bg-[#DFE9E3] disabled:cursor-default disabled:opacity-45 disabled:hover:translate-y-0 disabled:hover:bg-[#FFFFFF]/60 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421]"
-          >
-            필터 초기화
-          </button>
-        </div>
-
-        <div className="mt-3 flex flex-wrap items-center justify-between gap-3">
-          <div className="flex flex-wrap gap-2" role="group" aria-label="소도시 테마 필터">
-            {mapFilterThemes.map((theme) => {
-              const isSelected = selectedSmallCityThemes.includes(theme)
-
-              return (
-                <button
-                  key={theme}
-                  type="button"
-                  aria-pressed={isSelected}
-                  disabled={!canUseSmallCityCatalog}
-                  onClick={() => onToggleThemeFilter(theme)}
-                  className={`inline-flex min-h-9 items-center rounded-full border px-3 py-1 text-[12px] font-black leading-4 text-[#1D2421] transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D2421] ${
-                    isSelected
-                      ? 'border-white/40 bg-gradient-to-tr from-[#1F5F4A] to-[#2F7A60] text-[#1D2421] shadow-sm'
-                      : 'border-white/70 bg-[#FFFFFF]/72 hover:-translate-y-0.5 hover:bg-[#DFE9E3] disabled:cursor-not-allowed disabled:opacity-50 disabled:hover:translate-y-0'
-                  }`}
-                >
-                  {theme}
-                </button>
-              )
-            })}
-          </div>
-          <p className="shrink-0 break-keep text-[12px] font-black text-[#5A635E]">
-            {selectedCountryOption.label} {filteredSmallCities.length}곳 / 전체 {activeCountryTotalCount}곳
-          </p>
-        </div>
+      <div className="mt-5 flex items-center gap-2 max-md:flex-col max-md:items-stretch">
+        <label className="min-w-0 flex-1">
+          <span className="sr-only">소도시 검색어</span>
+          <input
+            value={cityMapQuery}
+            onChange={(event) => {
+              onQueryChange(event.target.value)
+              onSetPanelMode('list')
+            }}
+            disabled={!canUseSmallCityCatalog}
+            placeholder="도시, 지역, 테마 검색"
+            className="min-h-11 w-full rounded-[10px] border border-lv-line bg-white px-4 text-[14px] font-medium text-lv-ink outline-none transition placeholder:text-lv-mute disabled:cursor-not-allowed disabled:opacity-60 focus:border-lv-ink"
+          />
+        </label>
+        <button
+          type="button"
+          onClick={onClearFilters}
+          disabled={!hasActiveFilters || !canUseSmallCityCatalog}
+          className="min-h-11 rounded-[10px] px-4 text-[13px] font-bold text-lv-sub transition hover:text-lv-ink disabled:cursor-default disabled:opacity-40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-lv-ink"
+        >
+          필터 초기화
+        </button>
       </div>
-    </>
+
+      <div className="mt-3 flex flex-wrap items-center justify-between gap-3">
+        <div className="flex flex-wrap gap-1.5" role="group" aria-label="소도시 테마 필터">
+          {mapFilterThemes.map((theme) => {
+            const isSelected = selectedSmallCityThemes.includes(theme)
+
+            return (
+              <button
+                key={theme}
+                type="button"
+                aria-pressed={isSelected}
+                disabled={!canUseSmallCityCatalog}
+                onClick={() => onToggleThemeFilter(theme)}
+                className={`min-h-8 rounded-full border px-3 text-[13px] font-semibold transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-lv-ink disabled:cursor-not-allowed disabled:opacity-50 ${
+                  isSelected
+                    ? 'border-lv-brand bg-lv-brand-soft text-lv-brand-ink'
+                    : 'border-lv-line bg-white text-lv-sub hover:border-lv-ink hover:text-lv-ink'
+                }`}
+              >
+                {theme}
+              </button>
+            )
+          })}
+        </div>
+        <p className="shrink-0 text-[13px] font-medium text-lv-mute">
+          {selectedCountryOption.label} {filteredSmallCities.length}곳 / 전체 {activeCountryTotalCount}곳
+        </p>
+      </div>
+    </div>
   )
 }

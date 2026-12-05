@@ -26,9 +26,9 @@ type TagStyle = { bg: string; fg: string }
 
 // Tag -> color. [AUTH] deep red, [PLAN] Lovv orange, [DB] green, etc.
 const TAG_STYLES: Record<LogTag, TagStyle> = {
-  AUTH: { bg: '#174A3A', fg: '#FFFFFF' }, // deep red
+  AUTH: { bg: '#A92B10', fg: '#FFFFFF' }, // deep red
   PREF: { bg: '#7A4DD6', fg: '#FFFFFF' }, // purple
-  PLAN: { bg: '#1F5F4A', fg: '#FFFFFF' }, // Lovv orange
+  PLAN: { bg: '#F36B12', fg: '#FFFFFF' }, // Lovv orange
   CITY: { bg: '#0E7490', fg: '#FFFFFF' }, // teal
   DB: { bg: '#2E7D32', fg: '#FFFFFF' }, // green
   SYSTEM: { bg: '#374151', fg: '#FFFFFF' }, // slate

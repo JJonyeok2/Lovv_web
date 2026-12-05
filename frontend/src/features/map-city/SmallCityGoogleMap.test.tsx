@@ -77,7 +77,7 @@ describe('SmallCityGoogleMap', () => {
 
     expect(mapRegion).toHaveAttribute('data-runtime-status', 'fallback')
     expect(mapRegion).toHaveAttribute('data-marker-count', '2')
-    expect(mapRegion).toHaveTextContent('Google Maps fallback')
+    expect(within(mapRegion).getAllByRole('button').length).toBeGreaterThan(0)
     expect(within(mapRegion).getAllByRole('button', { name: /지도 마커:/ })).toHaveLength(2)
     expect(mapRegion).toHaveClass('lovv-google-map')
 

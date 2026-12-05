@@ -509,7 +509,7 @@ describe('MVP main entry screen', () => {
     expect(screen.getByTestId('auth-scroll-panel')).toHaveClass('lovv-auth-story-panel')
     expect(screen.getByTestId('auth-scroll-panel')).toHaveClass('lovv-liquid-panel')
     expect(screen.queryByRole('img', { name: '손을 흔드는 오렌지색 캐리어 캐릭터' })).not.toBeInTheDocument()
-    expect(screen.getByText('간편 로그인')).toHaveClass('text-[#1F5F4A]')
+    expect(screen.getByText('간편 로그인')).toHaveClass('text-[#F36B12]')
     fireEvent.click(screen.getByRole('button', { name: '문의하기' }))
     expect(screen.getByRole('dialog', { name: '문의하기' })).toBeInTheDocument()
     expect(screen.getByText('문의가 필요한 경우 joramong711@gmail.com 으로 연락해 주세요.')).toBeInTheDocument()
@@ -1500,14 +1500,13 @@ describe('MVP main entry screen', () => {
     ;['온천', '바다', '미식', '전통', '자연', '예술'].forEach((themeLabel) => {
       expect(within(cityThemeFilter).getByRole('button', { name: themeLabel })).toBeInTheDocument()
     })
-    expect(within(cityThemeFilter).queryByRole('button', { name: '축제' })).not.toBeInTheDocument()
-    expect(within(cityThemeFilter).queryByRole('button', { name: '산책' })).not.toBeInTheDocument()
+    expect(within(cityThemeFilter).queryByRole('button', { name: '#축제' })).not.toBeInTheDocument()
+    expect(within(cityThemeFilter).queryByRole('button', { name: '#산책' })).not.toBeInTheDocument()
     expect(within(cityMapSection).getByText('한국 40곳 / 전체 40곳')).toBeInTheDocument()
     const googleMap = within(cityMapSection).getByTestId('city-map-google-map')
 
     expect(googleMap).toHaveAttribute('data-marker-count', '40')
     expect(['fallback', 'loading', 'ready']).toContain(googleMap.getAttribute('data-runtime-status'))
-    expect(googleMap).toHaveTextContent(/Google Maps (fallback|loading)/)
     expect(within(googleMap).getAllByRole('button', { name: /지도 마커:/ })).toHaveLength(40)
     expect(within(screen.getByTestId('city-map-result-list')).getAllByRole('button')).toHaveLength(10)
     expect(within(cityMapSection).getByText('1-10 / 40')).toBeInTheDocument()
@@ -1550,7 +1549,7 @@ describe('MVP main entry screen', () => {
     expect(kakaoPlaceLinks[0]).toHaveAttribute('href', expect.stringContaining('https://map.kakao.com/link/search/'))
     fireEvent.click(within(filteredGoogleMap).getByRole('button', { name: '지도 마커: 경주' }))
     expect(filteredGoogleMap).toHaveAttribute('data-selected-city-id', '')
-    expect(within(cityMapSection).getByTestId('city-map-detail-panel')).toHaveTextContent('표시된 소도시')
+    expect(within(cityMapSection).getByTestId('city-map-detail-panel')).toHaveTextContent('검색 결과')
     expect(within(cityMapSection).getByTestId('city-map-detail-panel')).not.toHaveTextContent('장소 정보')
     fireEvent.click(within(filteredGoogleMap).getByRole('button', { name: '지도 마커: 경주' }))
     fireEvent.click(within(cityMapSection).getByRole('button', { name: '← 목록으로' }))
@@ -1588,7 +1587,7 @@ describe('MVP main entry screen', () => {
     expect(within(cityMapSection).getByText('한국 1곳 / 전체 40곳')).toBeInTheDocument()
     expect(within(cityMapSection).getByTestId('city-map-google-map')).toHaveAttribute('data-marker-count', '1')
     expect(within(cityMapSection).getByTestId('city-map-detail-panel')).toHaveTextContent('경주')
-    expect(within(cityMapSection).getByTestId('city-map-detail-panel')).toHaveTextContent('표시된 소도시')
+    expect(within(cityMapSection).getByTestId('city-map-detail-panel')).toHaveTextContent('검색 결과')
     fireEvent.click(
       within(within(cityMapSection).getByTestId('city-map-result-list')).getByRole('button', { name: /경주/ }),
     )
@@ -1602,7 +1601,7 @@ describe('MVP main entry screen', () => {
     expect(gyeongjuListButton).toHaveAttribute('aria-current', 'true')
     fireEvent.click(gyeongjuListButton)
     expect(within(cityMapSection).getByTestId('city-map-google-map')).toHaveAttribute('data-selected-city-id', '')
-    expect(within(cityMapSection).getByTestId('city-map-detail-panel')).toHaveTextContent('표시된 소도시')
+    expect(within(cityMapSection).getByTestId('city-map-detail-panel')).toHaveTextContent('검색 결과')
 
     fireEvent.click(within(cityMapSection).getByRole('button', { name: '온천' }))
 
@@ -2044,8 +2043,8 @@ describe('MVP main entry screen', () => {
 
     const summary = screen.getByTestId('chat-planner-summary')
 
-    expect(summary).toHaveClass('rounded-[18px]')
-    expect(summary.querySelector('ol')).toHaveClass('grid-cols-3')
+    expect(summary).toHaveClass('border-b')
+    expect(summary.querySelector('ol')).toHaveClass('flex')
     const initialStepItems = within(summary).getAllByRole('listitem')
     expect(initialStepItems[0]).not.toHaveClass('lovv-planner-step-active')
     expect(initialStepItems[1]).toHaveClass('lovv-planner-step-active', 'lovv-planner-step-tone-green')
@@ -2105,18 +2104,18 @@ describe('MVP main entry screen', () => {
     seedPreference()
     renderApp()
 
-    expect(screen.getByRole('button', { name: '현재 세션: Google 메뉴 열기' })).toHaveClass('bg-[#1F5F4A]')
+    expect(screen.getByRole('button', { name: '현재 세션: Google 메뉴 열기' })).toHaveClass('bg-[#F36B12]')
     expect(screen.getByRole('link', { name: '여행지 찾아보기' })).toHaveClass(
-      'from-[#174A3A]',
-      'to-[#1F5F4A]',
+      'from-[#B64A00]',
+      'to-[#F36B12]',
       'border-white/40',
       'text-white',
     )
     expect(screen.getByRole('link', { name: 'AI 일정 짜기' })).toHaveClass(
       'bg-white/80',
       'border-white/70',
-      'text-[#174A3A]',
-      'hover:bg-[#EEF3F0]',
+      'text-[#B64A00]',
+      'hover:bg-[#FFF0E4]',
     )
 
     const recommendationBasis = screen.getByRole('list', { name: '추천 근거 해시태그' })
@@ -2125,13 +2124,13 @@ describe('MVP main entry screen', () => {
     expect(within(recommendationBasis).getByText('#온천')).toHaveClass(
       'rounded-[999px]',
       'bg-transparent',
-      'text-[#5A635E]',
+      'text-[#6E5A50]',
     )
     expect(within(recommendationBasis).getByText('#온천')).not.toHaveClass('rounded-full')
     expect(within(recommendationBasis).getByText('#휴양')).toHaveClass(
       'rounded-[999px]',
       'bg-transparent',
-      'text-[#5A635E]',
+      'text-[#6E5A50]',
     )
     expect(within(recommendationBasis).getByText('#휴양')).not.toHaveClass('rounded-full')
   })
@@ -2144,7 +2143,7 @@ describe('MVP main entry screen', () => {
     expect(appRoot).toHaveClass('lovv-app-shell')
     expect(appRoot).toHaveClass('lovv-warm-pattern')
     expect(appRoot).toHaveClass('lovv-ambient-background')
-    expect(appRoot).toHaveClass('text-[#1D2421]')
+    expect(appRoot).toHaveClass('text-[#33271E]')
     expect(appRoot.firstElementChild).toHaveClass('lovv-app-content')
   })
 
@@ -2342,7 +2341,7 @@ describe('MVP main entry screen', () => {
     expect(screen.getByRole('heading', { name: '일정 생성하기' })).toBeInTheDocument()
     expect(screen.getByRole('button', { name: '← 이전으로 돌아가기' })).toBeInTheDocument()
     expect(screen.getByTestId('chat-workspace')).toHaveClass('space-y-5')
-    expect(screen.getByTestId('chat-planner-summary')).toHaveClass('rounded-[18px]')
+    expect(screen.getByTestId('chat-planner-summary')).toHaveClass('border-b')
     expect(screen.getByTestId('chat-top-grid')).toHaveClass('grid-cols-[minmax(0,1.6fr)_minmax(360px,0.74fr)]')
     expect(screen.getByRole('region', { name: 'Planner State' })).toBeInTheDocument()
     expect(screen.getByTestId('chat-conversation-panel')).toBeInTheDocument()

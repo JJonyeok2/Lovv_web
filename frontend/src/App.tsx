@@ -145,18 +145,18 @@ function AuthLoadingView() {
       aria-labelledby="auth-loading-title"
       className="grid min-h-dvh place-items-center px-6 py-16 text-center"
     >
-      <div className="w-full max-w-[420px] rounded-[24px] border border-[#C9D6CF]/45 bg-[#FFFFFF]/90 px-8 py-8 shadow-[0_24px_60px_-42px_rgba(51,39,30,0.45)] backdrop-blur">
+      <div className="w-full max-w-[420px] rounded-[24px] border border-[#F3B489]/45 bg-[#fffffa]/90 px-8 py-8 shadow-[0_24px_60px_-42px_rgba(51,39,30,0.45)] backdrop-blur">
         <span
           aria-hidden="true"
-          className="mx-auto block size-9 animate-spin rounded-full border-4 border-[#C9D6CF]/45 border-t-[#1F5F4A]"
+          className="mx-auto block size-9 animate-spin rounded-full border-4 border-[#F3B489]/45 border-t-[#F36B12]"
         />
         <h1
           id="auth-loading-title"
-          className="mt-6 break-keep text-2xl font-black leading-8 text-[#1D2421]"
+          className="mt-6 break-keep text-2xl font-black leading-8 text-[#33271E]"
         >
           로그인 정보를 확인하고 있어요
         </h1>
-        <p className="mt-3 break-keep text-sm font-bold leading-6 text-[#5A635E]">
+        <p className="mt-3 break-keep text-sm font-bold leading-6 text-[#6E5A50]">
           잠시만 기다려주세요
         </p>
       </div>
@@ -724,7 +724,7 @@ function App() {
   const shouldShowAuthLoadingView = isAuthCallbackLoading || isProtectedRouteAuthSessionLoading
 
   return (
-    <main className={`lovv-app-shell lovv-warm-pattern lovv-ambient-background min-h-dvh bg-[#fff8ee] text-[#1D2421] ${activeView === 'planDetail' ? 'lovv-plan-detail-app-shell' : ''}`}>
+    <main className={`lovv-app-shell lovv-warm-pattern lovv-ambient-background min-h-dvh bg-[#fff8ee] text-[#33271E] ${activeView === 'planDetail' ? 'lovv-plan-detail-app-shell' : ''}`}>
       <div className="lovv-app-content">
         {shouldShowAuthLoadingView ? (
           <AuthLoadingView />

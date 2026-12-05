@@ -73,7 +73,7 @@ function AuthButtonSpinner() {
     <span
       aria-hidden="true"
       data-testid="auth-button-spinner"
-      className="size-4 shrink-0 animate-spin rounded-full border-2 border-[#1D2421]/25 border-t-[#1D2421]"
+      className="size-4 shrink-0 animate-spin rounded-full border-2 border-[#33271E]/25 border-t-[#33271E]"
     />
   )
 }
@@ -148,7 +148,7 @@ export function AuthView({
           <p className="text-lovv-gray text-sm mb-8 leading-relaxed">
             Google 또는 Kakao 계정으로 안전하게 로그인합니다.
             <br />
-            <span className="block text-[#1F5F4A] text-gradient mt-2 font-bold font-display">간편 로그인</span>
+            <span className="block text-[#F36B12] text-gradient mt-2 font-bold font-display">간편 로그인</span>
           </p>
 
           <div className="space-y-3">
@@ -193,7 +193,7 @@ export function AuthView({
           </div>
 
           {!authExceptionNotice ? (
-            <p className="mt-4 max-w-[340px] break-keep text-[12px] font-bold leading-5 text-[#1D2421]/70 mx-auto">
+            <p className="mt-4 max-w-[340px] break-keep text-[12px] font-bold leading-5 text-[#33271E]/70 mx-auto">
               {authNotice ??
                 '현재는 로컬 세션으로 로그인 흐름을 확인합니다. 실제 OAuth 연동 시에도 같은 버튼으로 시작합니다.'}
             </p>
@@ -202,36 +202,36 @@ export function AuthView({
           {authExceptionNotice ? (
             <div
               role="alert"
-              className="lovv-liquid-alert mt-6 max-w-[340px] rounded-[18px] border border-[#174A3A]/35 px-5 py-4 shadow-[0_16px_34px_-28px_rgba(51,39,30,0.38)] mx-auto"
+              className="lovv-liquid-alert mt-6 max-w-[340px] rounded-[18px] border border-[#A92B10]/35 px-5 py-4 shadow-[0_16px_34px_-28px_rgba(51,39,30,0.38)] mx-auto"
             >
-              <p className="break-keep text-sm font-black text-[#174A3A]">
+              <p className="break-keep text-sm font-black text-[#A92B10]">
                 {authExceptionNotice.title}
               </p>
-              <p className="mt-2 break-keep text-[12px] font-bold leading-5 text-[#1D2421]/75">
+              <p className="mt-2 break-keep text-[12px] font-bold leading-5 text-[#33271E]/75">
                 {authExceptionNotice.description}
               </p>
             </div>
           ) : null}
 
-          <div className="mt-6 flex flex-wrap justify-center gap-x-4 gap-y-2 text-[12px] font-bold text-[#1D2421]/80">
+          <div className="mt-6 flex flex-wrap justify-center gap-x-4 gap-y-2 text-[12px] font-bold text-[#33271E]/80">
             <button
               type="button"
               onClick={() => onOpenLegalNotice?.('terms')}
-              className="rounded-full transition hover:text-[#1F5F4A] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4"
+              className="rounded-full transition hover:text-[#F36B12] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4"
             >
               이용약관
             </button>
             <button
               type="button"
               onClick={() => onOpenLegalNotice?.('privacy')}
-              className="rounded-full transition hover:text-[#1F5F4A] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4"
+              className="rounded-full transition hover:text-[#F36B12] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4"
             >
               개인정보처리방침
             </button>
             <button
               type="button"
               onClick={() => onOpenLegalNotice?.('contact')}
-              className="rounded-full transition hover:text-[#1F5F4A] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4"
+              className="rounded-full transition hover:text-[#F36B12] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4"
             >
               문의하기
             </button>
@@ -250,7 +250,7 @@ export function AuthView({
             <img src={logoImage} alt="Lovv" className="h-8 w-auto object-contain" />
             <button
               onClick={() => setIsModalOpen(true)}
-              className="bg-[#1F5F4A] text-white px-6 py-2.5 rounded-full font-semibold text-sm hover:bg-[#2F7A60] transition-all hover:shadow-lg hover:shadow-[#1F5F4A]/20 active:scale-95"
+              className="bg-[#FF6B1A] text-white px-6 py-2.5 rounded-full font-semibold text-sm hover:bg-[#FF8C42] transition-all hover:shadow-lg hover:shadow-[#FF6B1A]/20 active:scale-95"
             >
               시작하기
             </button>
@@ -281,7 +281,7 @@ export function AuthView({
             </div>
 
             <h1
-              className="text-5xl md:text-7xl font-black mb-6 leading-tight text-[#1D2421]"
+              className="text-5xl md:text-7xl font-black mb-6 leading-tight text-[#33271E]"
             >
               소도시 여행의<br />
               <span className="text-gradient">새로운 기준</span>
@@ -314,7 +314,7 @@ export function AuthView({
 
             <button
               onClick={() => setIsModalOpen(true)}
-              className="btn-shine bg-[#1F5F4A] text-white px-10 py-4 rounded-full font-bold text-lg hover:bg-[#2F7A60] transition-all hover:shadow-2xl hover:shadow-[#1F5F4A]/30 active:scale-95"
+              className="btn-shine bg-[#FF6B1A] text-white px-10 py-4 rounded-full font-bold text-lg hover:bg-[#FF8C42] transition-all hover:shadow-2xl hover:shadow-[#FF6B1A]/30 active:scale-95"
             >
               회원가입하고 Lovv 시작하기
             </button>
@@ -338,7 +338,7 @@ export function AuthView({
           <div className="max-w-6xl mx-auto">
             <div className="text-center mb-16">
               <div className="divider mx-auto mb-6"></div>
-              <h2 className="text-3xl md:text-4xl font-black mb-4 text-[#1D2421]">Lovv의 3단계 여정</h2>
+              <h2 className="text-3xl md:text-4xl font-black mb-4 text-[#33271E]">Lovv의 3단계 여정</h2>
               <p className="text-[#6B7280] font-semibold">3단계로 완성되는 나만의 소도시 여행</p>
             </div>
 
@@ -346,7 +346,7 @@ export function AuthView({
             <h2 className="sr-only">Lovv의 여정</h2>
             <ul
               aria-label="Lovv 서비스 설명"
-              className="sr-only mt-8 space-y-3 pl-5 text-sm font-bold leading-7 text-[#1D2421]"
+              className="sr-only mt-8 space-y-3 pl-5 text-sm font-bold leading-7 text-[#33271E]"
               style={{ listStyleType: 'square' }}
             >
               {authServiceBullets.map((item) => (
@@ -359,10 +359,10 @@ export function AuthView({
             <div className="grid md:grid-cols-3 gap-8">
               <div className="step-card step-card-orange p-8 border rounded-[20px]">
                 <div className="step-number step-number-orange mb-6">01</div>
-                <span className="text-xs font-bold text-[#1F5F4A] tracking-wider mb-2 block">
+                <span className="text-xs font-bold text-[#FF6B1A] uppercase tracking-wider mb-2 block">
                   Step 01
                 </span>
-                <h3 className="text-xl font-bold mb-3 text-[#1D2421]">여행 분위기 선택</h3>
+                <h3 className="text-xl font-bold mb-3 text-[#33271E]">여행 분위기 선택</h3>
                 <p className="text-[#6B7280] text-sm leading-relaxed font-semibold">
                   도시 이름이 아닌, 여행의 테마를 고릅니다.
                   <br className="max-sm:hidden" />  
@@ -384,10 +384,10 @@ export function AuthView({
 
               <div className="step-card step-card-green p-8 border rounded-[20px]">
                 <div className="step-number step-number-green mb-6">02</div>
-                <span className="text-xs font-bold text-[#2D5A3D] tracking-wider mb-2 block">
+                <span className="text-xs font-bold text-[#2D5A3D] uppercase tracking-wider mb-2 block">
                   Step 02
                 </span>
-                <h3 className="text-xl font-bold mb-3 text-[#1D2421]">AI 일정 대화</h3>
+                <h3 className="text-xl font-bold mb-3 text-[#33271E]">AI 일정 대화</h3>
                 <p className="text-[#6B7280] text-sm leading-relaxed font-semibold">
                   추가적인 요구사항은 채팅으로 좁힙니다. 
                   <br className="max-sm:hidden" />
@@ -414,10 +414,10 @@ export function AuthView({
 
               <div className="step-card step-card-brown p-8 border rounded-[20px]">
                 <div className="step-number step-number-brown mb-6">03</div>
-                <span className="text-xs font-bold text-[#7A4D2A] tracking-wider mb-2 block">
+                <span className="text-xs font-bold text-[#7A4D2A] uppercase tracking-wider mb-2 block">
                   Step 03
                 </span>
-                <h3 className="text-xl font-bold mb-3 text-[#1D2421]">소도시 일정 저장</h3>
+                <h3 className="text-xl font-bold mb-3 text-[#33271E]">소도시 일정 저장</h3>
                 <p className="text-[#6B7280] text-sm leading-relaxed font-semibold">
                   마음에 드는 추천 일정은 마이페이지에 저장합니다.
                   <br className="max-sm:hidden" />
@@ -446,9 +446,9 @@ export function AuthView({
         </section>
 
         {/* CTA Section */}
-        <section className="lovv-landing-section lovv-landing-cta py-24 px-6 relative overflow-hidden border-t border-[#E1E5E2]">
+        <section className="lovv-landing-section lovv-landing-cta py-24 px-6 relative overflow-hidden border-t border-[#E8E4DC]">
           <div className="max-w-3xl mx-auto text-center relative z-10">
-            <h2 className="text-3xl md:text-5xl font-black mb-6 text-[#1D2421]">
+            <h2 className="text-3xl md:text-5xl font-black mb-6 text-[#33271E]">
               지금 바로<br />
               <span className="text-gradient">Lovv를 시작하세요</span>
             </h2>
@@ -457,7 +457,7 @@ export function AuthView({
             </p>
             <button
               onClick={() => setIsModalOpen(true)}
-              className="btn-shine bg-[#1F5F4A] text-white px-12 py-4 rounded-full font-bold text-lg hover:bg-[#2F7A60] transition-all hover:shadow-2xl hover:shadow-[#1F5F4A]/30 active:scale-95"
+              className="btn-shine bg-[#FF6B1A] text-white px-12 py-4 rounded-full font-bold text-lg hover:bg-[#FF8C42] transition-all hover:shadow-2xl hover:shadow-[#FF6B1A]/30 active:scale-95"
             >
               무료로 시작하기
             </button>
@@ -469,23 +469,23 @@ export function AuthView({
           <div className="grid gap-6 rounded-[24px] border border-white/70 bg-white/20 px-8 py-6 shadow-[0_22px_56px_-32px_rgba(51,39,30,0.15)] backdrop-blur-xl md:grid-cols-[minmax(0,1fr)_auto] md:items-center">
             <div className="min-w-0">
               <div className="flex items-center gap-2">
-                <span className="text-xl font-black tracking-wider text-[#1D2421]">Lovv</span>
+                <span className="text-xl font-black tracking-wider text-[#33271E]">Lovv</span>
               </div>
-              <p className="mt-2.5 break-keep text-[11px] font-semibold leading-5 text-[#1D2421]/60">
+              <p className="mt-2.5 break-keep text-[11px] font-semibold leading-5 text-[#33271E]/60">
                 © 2026 Lovv. All rights reserved. 소도시 여행의 낭만을 전달합니다.
               </p>
             </div>
             {/* Anchors avoid duplicate button names while the login modal is open. */}
-            <div className="flex flex-wrap gap-x-6 gap-y-3 text-xs font-bold text-[#1D2421]/90">
+            <div className="flex flex-wrap gap-x-6 gap-y-3 text-xs font-bold text-[#33271E]/90">
               <a
                 href="#"
                 onClick={(e) => {
                   e.preventDefault()
                   onOpenLegalNotice?.('terms')
                 }}
-                className="inline-flex items-center gap-1.5 rounded-full transition-colors hover:text-[#1F5F4A] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1D2421]"
+                className="inline-flex items-center gap-1.5 rounded-full transition-colors hover:text-[#F36B12] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#33271E]"
               >
-                <FileText className="size-3.5 text-[#1D2421]/50" />
+                <FileText className="size-3.5 text-[#33271E]/50" />
                 이용약관
               </a>
               <a
@@ -494,9 +494,9 @@ export function AuthView({
                   e.preventDefault()
                   onOpenLegalNotice?.('privacy')
                 }}
-                className="inline-flex items-center gap-1.5 rounded-full transition-colors hover:text-[#1F5F4A] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1D2421]"
+                className="inline-flex items-center gap-1.5 rounded-full transition-colors hover:text-[#F36B12] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#33271E]"
               >
-                <ShieldCheck className="size-3.5 text-[#1D2421]/50" />
+                <ShieldCheck className="size-3.5 text-[#33271E]/50" />
                 개인정보처리방침
               </a>
               <a
@@ -505,9 +505,9 @@ export function AuthView({
                   e.preventDefault()
                   onOpenLegalNotice?.('contact')
                 }}
-                className="inline-flex items-center gap-1.5 rounded-full transition-colors hover:text-[#1F5F4A] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1D2421]"
+                className="inline-flex items-center gap-1.5 rounded-full transition-colors hover:text-[#F36B12] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#33271E]"
               >
-                <Mail className="size-3.5 text-[#1D2421]/50" />
+                <Mail className="size-3.5 text-[#33271E]/50" />
                 문의하기
               </a>
             </div>
